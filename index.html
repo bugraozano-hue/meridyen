@@ -126,6 +126,7 @@
         <div class="hud-actions">
           <button type="button" id="toggle-sound-btn" class="btn-secondary" aria-pressed="false">Ses Açık</button>
           <button type="button" id="open-rules-btn" class="btn-secondary">Kurallar</button>
+          <button type="button" id="open-lobby-confirmation-btn" class="btn-secondary btn-leave-lobby" aria-label="Lobiye dön">Lobi</button>
         </div>
       </div>
     </header>
@@ -252,6 +253,18 @@
         <div><strong>4. Üç Pul Kuralı:</strong> Her oyuncu her kartın başında taze 3 pul alır; Bölge, 1. Sayısal ve 2. Sayısal sorularının her birinde en fazla 1 pul kullanır. Pas geçilen veya puan getirmeyen pullar geri gelmez; yeni kartta herkes yeniden 3 pul alır.</div>
       </div>
       <button type="button" id="close-rules-btn" class="btn-primary">Anladım</button>
+    </div>
+  </div>
+
+  <!-- LOBİYE DÖNÜŞ ONAYI -->
+  <div id="leave-lobby-modal" class="overlay-backdrop leave-lobby-overlay hidden">
+    <div class="modal-card leave-lobby-card" role="dialog" aria-modal="true" aria-labelledby="leave-lobby-title" aria-describedby="leave-lobby-description">
+      <h3 id="leave-lobby-title">Lobiye Dönülsün mü?</h3>
+      <p id="leave-lobby-description">Devam eden maç sonlandırılacak ve ayarlar ekranına dönülecek.</p>
+      <div class="leave-lobby-actions">
+        <button type="button" id="cancel-leave-lobby-btn" class="btn-secondary">Oyuna Devam Et</button>
+        <button type="button" id="confirm-leave-lobby-btn" class="btn-leave-confirm">Lobiye Dön</button>
+      </div>
     </div>
   </div>
 

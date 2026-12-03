@@ -1,4 +1,4 @@
-const CACHE_NAME = "meridyen-static-v2";
+const CACHE_NAME = "meridyen-static-v3";
 const IMG_CACHE = "meridyen-images-v1";
 const APP_SHELL = [
   "./index.html",

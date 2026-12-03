@@ -341,6 +341,18 @@ select, input[type="text"] {
   align-items: center;
   gap: 8px;
 }
+.btn-leave-lobby {
+  min-height: 40px;
+  margin-left: 4px;
+  padding: 8px 11px;
+  border-color: rgba(248, 113, 113, 0.45);
+  color: #fecaca;
+  font-size: 0.82rem;
+}
+.btn-leave-lobby:hover:not(:disabled) {
+  border-color: #f87171;
+  background: rgba(127, 29, 29, 0.28);
+}
 
 .round-badge {
   background: var(--bg-card);
@@ -1386,6 +1398,38 @@ select, input[type="text"] {
   font-size: 1.25rem;
   margin-bottom: 14px;
 }
+.leave-lobby-overlay { z-index: 110; }
+.leave-lobby-card {
+  max-width: 440px;
+  text-align: center;
+}
+.leave-lobby-card p {
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+.leave-lobby-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 22px;
+}
+.leave-lobby-actions button {
+  min-height: 44px;
+}
+.btn-leave-confirm {
+  border: 1px solid #ef4444;
+  border-radius: 10px;
+  padding: 10px 16px;
+  background: #b91c1c;
+  color: #fff;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+.btn-leave-confirm:hover {
+  background: #dc2626;
+}
 .modal-footer-actions {
   display: grid;
   grid-template-columns: 1fr 1.5fr;
@@ -1672,6 +1716,8 @@ select, input[type="text"] {
   }
   .hud-left { flex-wrap: wrap; }
   .hud-right { gap: 6px; }
+  .hud-actions { gap: 6px; }
+  .btn-leave-lobby { margin-left: 2px; padding-right: 9px; padding-left: 9px; }
   .mini-scoreboard { gap: 4px; }
   .scoreboard-heading { width: 100%; }
   .mini-score-chip { padding: 3px 5px; font-size: 0.7rem; }
@@ -1701,6 +1747,10 @@ select, input[type="text"] {
   .active-question-text { flex-basis: 100%; font-size: 0.86rem; }
   .turn-timer { min-width: auto; }
   .ruler-direction { font-size: 0.62rem; }
+}
+
+@media (max-width: 380px) {
+  .leave-lobby-actions { grid-template-columns: 1fr; }
 }
 
 @media (prefers-reduced-motion: reduce) {
