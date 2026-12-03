@@ -12,6 +12,7 @@
   <link rel="icon" type="image/svg+xml" href="./icons/favicon.svg" />
   <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
   <link rel="stylesheet" href="./style.css" />
+  <script src="./socket.io/socket.io.js" defer></script>
 </head>
 <body>
   <div id="toast-message" class="toast-message"></div>
@@ -33,6 +34,12 @@
         <p>Önce bölge, sonra sırayla iki sayısal tahmin — her soru tek tek açılır!</p>
       </div>
 
+      <div class="lobby-tabs" role="tablist" aria-label="Oyun modu">
+        <button type="button" id="local-mode-tab" class="lobby-tab is-active" role="tab" aria-selected="true" aria-controls="local-lobby-panel">Tek Cihaz (Yerel)</button>
+        <button type="button" id="online-mode-tab" class="lobby-tab" role="tab" aria-selected="false" aria-controls="online-lobby-panel">Online Oda</button>
+      </div>
+
+      <div id="local-lobby-panel" class="lobby-mode-panel" role="tabpanel" aria-labelledby="local-mode-tab">
       <div class="setup-section">
         <label>1. Harita Modu Seçin</label>
         <div class="mode-grid">
@@ -111,6 +118,96 @@
         <button type="button" id="install-app-btn" class="pwa-install-btn" hidden>Uygulamayı Yükle</button>
         <p id="ios-install-hint" class="ios-install-hint" hidden>iPhone'da: Paylaş → Ana Ekrana Ekle</p>
       </div>
+      </div>
+
+      <section id="online-lobby-panel" class="online-lobby-panel hidden" role="tabpanel" aria-labelledby="online-mode-tab" hidden>
+        <div id="online-status" class="online-status" role="status" aria-live="polite" hidden></div>
+
+        <div id="online-entry-panel" class="online-entry-panel">
+          <div class="online-entry-grid">
+            <div class="online-field">
+              <label for="online-player-name">Oyuncu Adı</label>
+              <input id="online-player-name" type="text" maxlength="16" autocomplete="nickname" placeholder="Adınızı girin" />
+            </div>
+            <button type="button" id="create-online-room-btn" class="btn-primary">Yeni Oda Kur</button>
+          </div>
+          <div class="online-join-row">
+            <div class="online-field">
+              <label for="online-room-code-input">4 Haneli Oda Kodu</label>
+              <input id="online-room-code-input" type="text" maxlength="4" inputmode="text" autocomplete="off" placeholder="Örn. K7M4" aria-describedby="room-code-help" />
+              <small id="room-code-help">I, O, 0 ve 1 kullanılmaz.</small>
+            </div>
+            <button type="button" id="join-online-room-btn" class="btn-secondary">Odaya Katıl</button>
+          </div>
+        </div>
+
+        <div id="online-room-panel" class="online-room-panel hidden" hidden>
+          <div class="online-room-header">
+            <div>
+              <span class="online-room-eyebrow">BEKLEME ODASI</span>
+              <strong id="online-room-code" class="online-room-code"></strong>
+            </div>
+            <button type="button" id="copy-room-link-btn" class="btn-secondary">Davet Linkini Kopyala</button>
+          </div>
+
+          <section class="online-room-section" aria-labelledby="online-players-heading">
+            <h2 id="online-players-heading">Oyuncular</h2>
+            <ul id="online-player-list" class="online-player-list"></ul>
+          </section>
+
+          <section class="online-room-section" aria-labelledby="online-settings-heading">
+            <h2 id="online-settings-heading">Oda Ayarları</h2>
+            <div class="online-settings-grid">
+              <div class="online-field">
+                <label for="online-mode-select">Harita Modu</label>
+                <select id="online-mode-select">
+                  <option value="turkey">Türkiye Haritası</option>
+                  <option value="world">Dünya Haritası</option>
+                </select>
+              </div>
+              <div class="online-field">
+                <label for="online-rounds-select">Tur Sayısı</label>
+                <select id="online-rounds-select">
+                  <option value="5">5 Tur</option>
+                  <option value="10" selected>10 Tur</option>
+                  <option value="15">15 Tur</option>
+                  <option value="20">20 Tur</option>
+                  <option value="30">30 Tur</option>
+                  <option value="all">Maraton (Tüm Deste)</option>
+                </select>
+              </div>
+              <div class="online-field">
+                <label for="online-duration-select">Hamle Süresi</label>
+                <select id="online-duration-select">
+                  <option value="0">Süresiz</option>
+                  <option value="15">15 Saniye</option>
+                  <option value="20" selected>20 Saniye</option>
+                  <option value="30">30 Saniye</option>
+                </select>
+              </div>
+              <div class="online-field">
+                <label for="online-difficulty-select">Başlangıç Zorluğu</label>
+                <select id="online-difficulty-select">
+                  <option value="green">Yeşil • Kolay</option>
+                  <option value="yellow">Sarı • Orta</option>
+                  <option value="blue">Mavi • Zor</option>
+                  <option value="red">Kırmızı • Uzman</option>
+                </select>
+              </div>
+              <label class="online-progression-toggle">
+                <input id="online-progression-checkbox" type="checkbox" checked />
+                <span>Renk ilerlemesi</span>
+              </label>
+            </div>
+            <small id="online-settings-hint" class="online-settings-hint"></small>
+          </section>
+
+          <div class="online-room-actions">
+            <button type="button" id="leave-online-room-btn" class="btn-secondary">Odadan Ayrıl</button>
+            <button type="button" id="start-online-match-btn" class="btn-primary" disabled>Online Maçı Başlat</button>
+          </div>
+        </div>
+      </section>
     </div>
   </section>
 
@@ -124,6 +221,10 @@
       <div class="hud-right">
         <div id="mini-scoreboard" class="mini-scoreboard"></div>
         <div class="hud-actions">
+          <button type="button" id="pause-online-match-btn" class="btn-secondary btn-pause-match" aria-label="Online maçı duraklat" hidden>
+            <span class="pause-button-icon" aria-hidden="true">⏸</span>
+            <span class="pause-button-label">Duraklat</span>
+          </button>
           <button type="button" id="toggle-sound-btn" class="btn-secondary" aria-pressed="false">Ses Açık</button>
           <button type="button" id="open-rules-btn" class="btn-secondary">Kurallar</button>
           <button type="button" id="open-lobby-confirmation-btn" class="btn-secondary btn-leave-lobby" aria-label="Lobiye dön">
@@ -135,6 +236,8 @@
         </div>
       </div>
     </header>
+
+    <div id="online-turn-status" class="online-turn-status" role="status" aria-live="polite" hidden></div>
 
     <!-- KONU BAŞLIĞI VE 3 AŞAMALI SIRALI İLERLEME ÇUBUĞU -->
     <div class="question-banner">
@@ -269,7 +372,18 @@
       <div class="leave-lobby-actions">
         <button type="button" id="cancel-leave-lobby-btn" class="btn-secondary">Oyuna Devam Et</button>
         <button type="button" id="confirm-leave-lobby-btn" class="btn-leave-confirm">Lobiye Dön</button>
+        <button type="button" id="return-to-online-room-btn" class="btn-secondary" hidden>Bekleme Odasına Dön</button>
+        <button type="button" id="leave-online-match-btn" class="btn-leave-confirm" hidden>Odadan Ayrıl</button>
       </div>
+    </div>
+  </div>
+
+  <div id="online-pause-overlay" class="overlay-backdrop online-pause-overlay hidden">
+    <div class="modal-card online-pause-card" role="dialog" aria-modal="true" aria-labelledby="online-pause-title" aria-describedby="online-pause-message">
+      <h3 id="online-pause-title" tabindex="-1">Maç Duraklatıldı</h3>
+      <p id="online-pause-message"></p>
+      <button type="button" id="resume-online-match-btn" class="btn-primary" hidden>Oyuna Devam Et</button>
+      <p id="online-pause-waiting" class="online-pause-waiting" hidden>Devam etmesi bekleniyor...</p>
     </div>
   </div>
 
@@ -300,13 +414,14 @@
   </section>
 
   <!-- Sıfır kurulum veri ve motor dosyaları -->
-  <script src="./data/turkey-map.js"></script>
-  <script src="./data/world-map.js"></script>
-  <script src="./data/questions-turkey.js"></script>
-  <script src="./data/questions-world.js"></script>
-  <script src="./js/map-engine.js"></script>
-  <script src="./js/sound.js"></script>
-  <script src="./js/game.js"></script>
+  <script src="./data/turkey-map.js" defer></script>
+  <script src="./data/world-map.js" defer></script>
+  <script src="./data/questions-turkey.js" defer></script>
+  <script src="./data/questions-world.js" defer></script>
+  <script src="./js/map-engine.js" defer></script>
+  <script src="./js/sound.js" defer></script>
+  <script src="./js/online-client.js" defer></script>
+  <script src="./js/game.js" defer></script>
   <script>
     (() => {
       const preview = document.getElementById("card-image-preview");

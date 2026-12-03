@@ -1,10 +1,11 @@
-const CACHE_NAME = "meridyen-static-v3";
+const CACHE_NAME = "meridyen-static-v7";
 const IMG_CACHE = "meridyen-images-v1";
 const APP_SHELL = [
   "./index.html",
   "./style.css",
   "./manifest.json",
   "./sw.js",
+  "./js/online-client.js",
   "./js/game.js",
   "./js/map-engine.js",
   "./js/sound.js",
@@ -103,9 +104,13 @@ async function networkFirstLocal(request) {
 
 self.addEventListener("fetch", event => {
   const request = event.request;
-  if (request.method !== "GET") return;
-
   const url = new URL(request.url);
+  if (
+    request.method !== "GET" ||
+    url.pathname.includes("/socket.io/") ||
+    url.pathname.includes("/health")
+  ) return;
+
   if (isWikimediaImage(request, url)) {
     event.respondWith(cacheFirstImage(request));
     return;
