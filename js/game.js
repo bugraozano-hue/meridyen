@@ -16,6 +16,17 @@ const DIFFICULTY_LABELS = {
 };
 const PLAYER_NAMES_STORAGE_KEY = "meridyen_player_names";
 
+function createSeededRandom(seed) {
+  let state = seed >>> 0;
+  return () => {
+    state += 0x6D2B79F5;
+    let value = state;
+    value = Math.imul(value ^ (value >>> 15), value | 1);
+    value ^= value + Math.imul(value ^ (value >>> 7), value | 61);
+    return ((value ^ (value >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
 function escapeHTML(value) {
   return String(value).replace(/[&<>"']/g, character => ({
     "&": "&amp;",
@@ -24,6 +35,108 @@ function escapeHTML(value) {
     "\"": "&quot;",
     "'": "&#39;"
   })[character]);
+}
+
+function parseRulerNumber(value) {
+  const original = String(value).trim();
+  const eraMatch = /(?:^|\s)(MÖ|MS)(?=\s|$)/i.exec(original);
+  const text = original
+    .replace(/\([^)]*\)/g, "")
+    .replace(/[~≈+]/g, "")
+    .replace(/yaklaşık|civarında|üzeri|üstü|fazla|en az/gi, "")
+    .replace(/MÖ|MS/gi, "")
+    .replace(/\b(?:yy|yüzyıl)\b/gi, "")
+    .replace(/[%‰]/g, "")
+    .trim();
+
+  const parseLocaleNumber = token => {
+    let number = token.trim().replace(/\s/g, "");
+    if (!/^[+-]?\d[\d.,]*$/.test(number)) {
+      throw new Error(`Cetvel seçeneği sayısal değil: "${value}"`);
+    }
+    const sign = number.startsWith("-") ? -1 : 1;
+    number = number.replace(/^[+-]/, "");
+    if (number.includes(",")) {
+      const decimalIndex = number.lastIndexOf(",");
+      const integerPart = number.slice(0, decimalIndex).replace(/[.,]/g, "");
+      const fractionPart = number.slice(decimalIndex + 1).replace(/[.,]/g, "");
+      return sign * Number(`${integerPart || "0"}.${fractionPart || "0"}`);
+    }
+    if (number.includes(".")) {
+      const groups = number.split(".");
+      const thousandsGrouped = groups.length > 1 &&
+        groups.slice(1).every(group => group.length === 3) &&
+        groups[0].length <= 3;
+      if (thousandsGrouped) return sign * Number(groups.join(""));
+      const decimalIndex = number.lastIndexOf(".");
+      return sign * Number(`${number.slice(0, decimalIndex).replace(/\./g, "")}.${number.slice(decimalIndex + 1)}`);
+    }
+    return sign * Number(number);
+  };
+
+  const range = /^\s*([+-]?\d[\d.,]*)\s*[-–—−]\s*([+-]?\d[\d.,]*)/.exec(text);
+  const number = /^\s*([+-]?\d[\d.,]*)/.exec(text);
+  if (!range && !number) throw new Error(`Cetvel seçeneği çözümlenemedi: "${value}"`);
+
+  const parsed = range
+    ? (parseLocaleNumber(range[1]) + parseLocaleNumber(range[2])) / 2
+    : parseLocaleNumber(number[1]);
+  if (!Number.isFinite(parsed)) throw new Error(`Cetvel seçeneği geçersiz: "${value}"`);
+  if (eraMatch && eraMatch[1].toLocaleUpperCase("tr-TR") === "MÖ") return -Math.abs(parsed);
+  if (eraMatch && eraMatch[1].toLocaleUpperCase("tr-TR") === "MS") return Math.abs(parsed);
+  return parsed;
+}
+
+function getRulerPrecision(bar) {
+  if (Number.isInteger(bar.displayPrecision) && bar.displayPrecision >= 0 && bar.displayPrecision <= 6) {
+    return bar.displayPrecision;
+  }
+  const counts = new Map();
+  bar.ranges.forEach(value => {
+    const parsed = parseRulerNumber(value);
+    const precision = (String(parsed).split(".")[1] || "").length;
+    counts.set(precision, (counts.get(precision) || 0) + 1);
+  });
+  return [...counts.entries()]
+    .sort((left, right) => right[1] - left[1] || left[0] - right[0])[0]?.[0] || 0;
+}
+
+function formatRulerValue(bar, value) {
+  const numericValue = parseRulerNumber(value);
+  const precision = getRulerPrecision(bar);
+  const rawUnit = String(bar.unit || "").trim();
+  const unitKey = rawUnit.toLocaleLowerCase("tr-TR");
+  const isCentury = unitKey === "yüzyıl" || unitKey === "yy";
+  const isDateScale = bar.dateScale === true || isCentury || unitKey === "mö" || unitKey === "ms";
+  const formattedNumber = new Intl.NumberFormat("tr-TR", {
+    minimumFractionDigits: precision,
+    maximumFractionDigits: precision
+  }).format(isDateScale ? Math.abs(numericValue) : numericValue);
+
+  if (isDateScale) {
+    const era = numericValue < 0 || unitKey === "mö" ? "MÖ" : "MS";
+    return isCentury ? `${era} ${formattedNumber}. yy` : `${era} ${formattedNumber}`;
+  }
+  if (!rawUnit) return formattedNumber;
+  const displayUnit = ({
+    metre: "m",
+    meter: "m",
+    kilometre: "km",
+    kilometer: "km",
+    centimetre: "cm",
+    centimeter: "cm",
+    milimetre: "mm",
+    millimeter: "mm",
+    derece: "°",
+    dakika: "dk",
+    saniye: "sn",
+    yıl: "yıl",
+    yil: "yıl"
+  })[unitKey] || rawUnit;
+  if (displayUnit === "%" || displayUnit === "‰" || displayUnit === "°") {
+    return `${formattedNumber}${displayUnit}`;
+  }
+  return `${formattedNumber} ${displayUnit}`;
 }
 
 function assignPlayerInitials(players) {
@@ -95,6 +208,18 @@ class MeridyenGame {
     this.scheduledTimeouts = new Set();
     this.scheduledTimeoutsPaused = false;
     this.toastTimer = null;
+    this.onlineMatch = false;
+    this.onlineRoom = null;
+    this.onlineSeed = null;
+    this.onlineRandom = null;
+    this.onlineActionPending = false;
+    this.onlinePaused = false;
+    this.onlinePauseInfo = null;
+    this.onlinePauseTimerWasArmed = false;
+    this.onlinePauseWasInputLocked = true;
+    this.isApplyingOnlineAction = false;
+    this.isReplaying = false;
+    this.onlineLastSeq = 0;
     this.lobbyPlayerDraft = this._loadLobbyPlayerPreferences();
 
     this.mapEngine = new MapEngine(
@@ -357,6 +482,12 @@ class MeridyenGame {
     // Hamle onayı & Pas
     document.getElementById("confirm-move-btn").addEventListener("click", () => this.confirmPendingMove());
     document.getElementById("pass-turn-btn").addEventListener("click", () => this.passCurrentStage());
+    document.getElementById("pause-online-match-btn").addEventListener("click", () => {
+      this._requestOnlinePause();
+    });
+    document.getElementById("resume-online-match-btn").addEventListener("click", () => {
+      this._requestOnlineResume();
+    });
     document.getElementById("toggle-sound-btn").addEventListener("click", () => {
       window.SoundFX.toggleMuted();
       this._updateSoundButton();
@@ -373,7 +504,7 @@ class MeridyenGame {
     // Kurallar modalı
     document.getElementById("open-rules-btn").addEventListener("click", () => {
       document.getElementById("rules-modal").classList.remove("hidden");
-      this._pauseTurnTimer();
+      if (!this.onlineMatch) this._pauseTurnTimer();
     });
     document.getElementById("close-rules-btn").addEventListener("click", () => {
       document.getElementById("rules-modal").classList.add("hidden");
@@ -386,7 +517,9 @@ class MeridyenGame {
       this._openLobbyConfirmation();
     });
     document.getElementById("cancel-leave-lobby-btn").addEventListener("click", closeLeaveLobbyModal);
-    document.getElementById("confirm-leave-lobby-btn").addEventListener("click", () => this.returnToLobby());
+    document.getElementById("confirm-leave-lobby-btn").addEventListener("click", () => this._confirmLobbyExit());
+    document.getElementById("return-to-online-room-btn").addEventListener("click", () => this._returnOnlineToRoom());
+    document.getElementById("leave-online-match-btn").addEventListener("click", () => this._leaveOnlineMatch());
     leaveLobbyModal.addEventListener("click", event => {
       if (event.target === leaveLobbyModal) closeLeaveLobbyModal();
     });
@@ -397,8 +530,15 @@ class MeridyenGame {
     });
 
     // Lobi / Tekrar oyna
-    document.getElementById("back-to-lobby-btn").addEventListener("click", () => this.returnToLobby());
+    document.getElementById("back-to-lobby-btn").addEventListener("click", () => {
+      if (this.onlineMatch) this._openLobbyConfirmation();
+      else this.returnToLobby();
+    });
     document.getElementById("play-again-btn").addEventListener("click", () => {
+      if (this.onlineMatch) {
+        this._openLobbyConfirmation();
+        return;
+      }
       this.returnToLobby();
       this.startGame();
     });
@@ -406,9 +546,35 @@ class MeridyenGame {
 
   _openLobbyConfirmation() {
     const modal = document.getElementById("leave-lobby-modal");
+    const title = document.getElementById("leave-lobby-title");
+    const description = document.getElementById("leave-lobby-description");
+    const localConfirm = document.getElementById("confirm-leave-lobby-btn");
+    const returnToRoom = document.getElementById("return-to-online-room-btn");
+    const leaveOnline = document.getElementById("leave-online-match-btn");
+    const cancel = document.getElementById("cancel-leave-lobby-btn");
+    const isOnline = this.onlineMatch;
+    const isHost = isOnline && window.onlineClient?.isCurrentHost();
+
+    title.textContent = isOnline
+      ? (isHost ? "Online Maçtan Çıkılsın mı?" : "Odadan Ayrılınsın mı?")
+      : "Lobiye Dönülsün mü?";
+    description.textContent = isOnline
+      ? (isHost
+        ? "Bekleme odasına dönerek maçtaki tüm oyuncuları bekleme odasına alabilir veya odadan tamamen ayrılabilirsiniz."
+        : "Odadan ayrılırsanız devam eden online maçtaki oyunculuğunuz sona erer.")
+      : "Devam eden maç sonlandırılacak ve ayarlar ekranına dönülecek.";
+    localConfirm.hidden = isOnline;
+    returnToRoom.hidden = !isHost;
+    leaveOnline.hidden = !isOnline;
+    localConfirm.disabled = false;
+    returnToRoom.disabled = false;
+    leaveOnline.disabled = false;
+    cancel.disabled = false;
     modal.classList.remove("hidden");
-    this._pauseTurnTimer();
-    this._pauseScheduledTimeouts();
+    if (!isOnline) {
+      this._pauseTurnTimer();
+      this._pauseScheduledTimeouts();
+    }
     document.getElementById("cancel-leave-lobby-btn").focus();
   }
 
@@ -416,13 +582,55 @@ class MeridyenGame {
     const modal = document.getElementById("leave-lobby-modal");
     if (modal.classList.contains("hidden")) return;
     modal.classList.add("hidden");
-    this._resumeScheduledTimeouts();
-    this._resumeTurnTimer();
+    if (!this.onlineMatch) {
+      this._resumeScheduledTimeouts();
+      this._resumeTurnTimer();
+    }
     document.getElementById("open-lobby-confirmation-btn").focus();
+  }
+
+  _confirmLobbyExit() {
+    if (this.onlineMatch) {
+      this._leaveOnlineMatch();
+      return;
+    }
+    this.returnToLobby();
+  }
+
+  _returnOnlineToRoom() {
+    const button = document.getElementById("return-to-online-room-btn");
+    button.disabled = true;
+    window.onlineClient?.returnToRoomFromMatch(message => {
+      button.disabled = false;
+      this._showToast(message);
+    });
+  }
+
+  _leaveOnlineMatch() {
+    document.getElementById("leave-lobby-modal").classList.add("hidden");
+    this.returnToLobby();
+    window.onlineClient?.leaveRoomFromMatch();
   }
 
   returnToLobby() {
     this._clearAllTimers();
+    this.onlineMatch = false;
+    this.onlineRoom = null;
+    this.onlineSeed = null;
+    this.onlineRandom = null;
+    this.onlineActionPending = false;
+    this.onlinePaused = false;
+    this.onlinePauseInfo = null;
+    this.onlinePauseTimerWasArmed = false;
+    this.onlinePauseWasInputLocked = true;
+    this.isApplyingOnlineAction = false;
+    this.isReplaying = false;
+    this.onlineLastSeq = 0;
+    const lobbyButton = document.getElementById("open-lobby-confirmation-btn");
+    lobbyButton.querySelector("span").textContent = "Lobi";
+    lobbyButton.setAttribute("aria-label", "Lobiye dön");
+    document.getElementById("pause-online-match-btn").hidden = true;
+    document.getElementById("online-pause-overlay").classList.add("hidden");
     this.gameEnded = false;
     this.totalRounds = 0;
     this.currentRound = 0;
@@ -458,6 +666,7 @@ class MeridyenGame {
     document.getElementById("pending-selection-label").textContent = "Haritadan bir bölge seçin";
     document.getElementById("confirm-move-btn").disabled = true;
     document.getElementById("pass-turn-btn").disabled = true;
+    document.getElementById("online-turn-status").hidden = true;
     document.getElementById("round-indicator").textContent = "Tur 1";
     document.getElementById("card-category").textContent = "";
     document.getElementById("card-title").textContent = "";
@@ -493,6 +702,23 @@ class MeridyenGame {
 
   startGame() {
     this._clearAllTimers();
+    this.onlineMatch = false;
+    this.onlineRoom = null;
+    this.onlineSeed = null;
+    this.onlineRandom = null;
+    this.onlineActionPending = false;
+    this.onlinePaused = false;
+    this.onlinePauseInfo = null;
+    this.onlinePauseTimerWasArmed = false;
+    this.onlinePauseWasInputLocked = true;
+    this.isApplyingOnlineAction = false;
+    this.isReplaying = false;
+    this.onlineLastSeq = 0;
+    const lobbyButton = document.getElementById("open-lobby-confirmation-btn");
+    lobbyButton.querySelector("span").textContent = "Lobi";
+    lobbyButton.setAttribute("aria-label", "Lobiye dön");
+    document.getElementById("pause-online-match-btn").hidden = true;
+    document.getElementById("online-pause-overlay").classList.add("hidden");
     this.gameEnded = false;
     const roundSelection = document.getElementById("round-count").value;
     this.turnDurationSeconds = Number(document.getElementById("turn-duration").value);
@@ -542,6 +768,378 @@ class MeridyenGame {
 
     this.showScreen("game-screen");
     this.nextRound();
+  }
+
+  startOnlineMatch(match) {
+    if (
+      !match ||
+      !Array.isArray(match.players) ||
+      match.players.length < 2 ||
+      !Number.isInteger(match.matchSeed)
+    ) {
+      console.error("Online maç başlangıç bilgileri geçersiz.");
+      return false;
+    }
+
+    if (
+      this.onlineMatch ||
+      this.players.length > 0 ||
+      !document.getElementById("lobby-screen").classList.contains("active")
+    ) {
+      this.returnToLobby();
+    } else {
+      this._clearAllTimers();
+    }
+    this.onlineMatch = true;
+    this.onlineRoom = match.room || window.onlineClient?.room || null;
+    this.onlineSeed = match.matchSeed >>> 0;
+    this.onlineRandom = createSeededRandom(this.onlineSeed);
+    this.onlineActionPending = false;
+    this.onlinePaused = false;
+    this.onlinePauseInfo = null;
+    this.onlinePauseTimerWasArmed = false;
+    this.onlinePauseWasInputLocked = true;
+    this.isApplyingOnlineAction = false;
+    this.isReplaying = true;
+    this.onlineLastSeq = 0;
+    const lobbyButton = document.getElementById("open-lobby-confirmation-btn");
+    lobbyButton.querySelector("span").textContent = "Çıkış";
+    lobbyButton.setAttribute("aria-label", "Online maçtan çık");
+    document.getElementById("pause-online-match-btn").hidden = false;
+    document.getElementById("online-pause-overlay").classList.add("hidden");
+
+    const settings = match.settings;
+    this.mode = settings.mode;
+    this.turnDurationSeconds = settings.turnDurationSeconds;
+    this.startingDifficulty = settings.startingDifficulty;
+    this.colorProgression = settings.colorProgression;
+    const requestedRounds = settings.rounds === "all" ? null : Number(settings.rounds);
+    this.players = match.players.map(player => ({
+      id: player.id,
+      name: player.name,
+      isBot: false,
+      color: player.color.hex,
+      score: 0,
+      tokensInHand: 3,
+      lastRoundGain: 0
+    }));
+    assignPlayerInitials(this.players);
+    this.mapEngine.loadMap(window.GAME_MAPS[this.mode]);
+
+    const rawQuestions = this._getQuestionCardsForMode(this.mode);
+    this.deck = this._buildDifficultyDeck(rawQuestions, requestedRounds);
+    if (this.deck.length === 0) {
+      this.isReplaying = false;
+      this.returnToLobby();
+      console.error(`"${this.mode}" modu için online maç soru destesi oluşturulamadı.`);
+      return false;
+    }
+    this.totalRounds = requestedRounds === null ? this.deck.length : requestedRounds;
+    this.currentRound = 0;
+    this.roundStartPlayerIndex = 0;
+    this.showScreen("game-screen");
+    this._advanceRound();
+
+    const actionLog = Array.isArray(match.actionLog) ? match.actionLog : [];
+    for (const entry of actionLog) {
+      if (!this.applyOnlineAction(entry)) {
+        this.isReplaying = false;
+        console.error("Online maç geçmişi bu cihazda uygulanamadı.", entry);
+        return false;
+      }
+      this.onlineLastSeq = entry.seq;
+    }
+
+    this.isReplaying = false;
+    this._updateHUD();
+    if (!this.roundResolved && !this.gameEnded) {
+      this.isInputLocked = !this._isLocalOnlinePlayerTurn();
+      this._updateHUD();
+      const active = this.players[this.activePlayerIndex];
+      if (active && !active.isBot) this._startTurnTimer();
+    }
+    const pauseState = match.room;
+    if (pauseState?.paused) {
+      this.handleOnlineMatchPaused({
+        pausedBy: pauseState.pausedBy,
+        pausedByName: pauseState.pausedByName,
+        remainingSec: pauseState.pausedRemainingSec
+      });
+    }
+    return true;
+  }
+
+  updateOnlineRoom(room) {
+    if (!this.onlineMatch || !room || room.code !== this.onlineRoom?.code) return;
+    this.onlineRoom = room;
+    if (room.paused && !this.onlinePaused) {
+      this.handleOnlineMatchPaused({
+        pausedBy: room.pausedBy,
+        pausedByName: room.pausedByName,
+        remainingSec: room.pausedRemainingSec
+      });
+    }
+    if (room.paused) this._updateOnlinePauseOverlay();
+    this._updateOnlineTurnStatus();
+    this._updateOnlineRoundControls();
+  }
+
+  _requestOnlinePause() {
+    if (!this.onlineMatch || this.onlinePaused) return;
+    const button = document.getElementById("pause-online-match-btn");
+    button.disabled = true;
+    window.onlineClient?.pauseMatch(this._getOnlineRemainingSeconds(), message => {
+      button.disabled = false;
+      this._showToast(message);
+    });
+  }
+
+  _requestOnlineResume() {
+    if (!this.onlineMatch || !this.onlinePaused) return;
+    const button = document.getElementById("resume-online-match-btn");
+    button.disabled = true;
+    window.onlineClient?.resumeMatch(message => {
+      button.disabled = false;
+      this._showToast(message);
+    });
+  }
+
+  _getOnlineRemainingSeconds() {
+    if (this.turnTimerArmed) {
+      const remainingMs = this.turnTimerInterval === null
+        ? this.turnTimerRemainingMs
+        : Math.max(0, this.turnTimerDeadline - performance.now());
+      return Math.ceil(remainingMs / 1000);
+    }
+    const active = this.players[this.activePlayerIndex];
+    if (
+      this.turnDurationSeconds > 0 &&
+      active &&
+      !active.isBot &&
+      !this.roundResolved &&
+      document.getElementById("game-screen").classList.contains("active")
+    ) return this.turnDurationSeconds;
+    return null;
+  }
+
+  handleOnlineMatchPaused(payload) {
+    if (!this.onlineMatch || !payload) return;
+    if (!this.onlinePaused) {
+      this.onlinePauseTimerWasArmed = this.turnTimerArmed;
+      this.onlinePauseWasInputLocked = this.isInputLocked;
+      this.onlinePaused = true;
+      this.onlinePauseInfo = {
+        pausedBy: payload.pausedBy || null,
+        pausedByName: payload.pausedByName || "Bir oyuncu",
+        remainingSec: Number.isFinite(payload.remainingSec)
+          ? Math.max(0, payload.remainingSec)
+          : null
+      };
+      this._pauseScheduledTimeouts();
+      this._pauseTurnTimer(
+        Number.isFinite(payload.remainingSec) ? Math.max(0, payload.remainingSec) * 1000 : null,
+        true
+      );
+    }
+
+    this.isInputLocked = true;
+    this._hideTurnSpotlight();
+    this._updateOnlinePauseOverlay();
+    this._updateHUD();
+  }
+
+  handleOnlineMatchResumed(payload) {
+    if (!this.onlineMatch) return;
+    const remainingSec = Number.isFinite(payload?.remainingSec)
+      ? Math.max(0, payload.remainingSec)
+      : this.onlinePauseInfo?.remainingSec;
+    const resumeTimer = this.onlinePauseTimerWasArmed;
+    this.onlinePaused = false;
+    this.onlinePauseInfo = null;
+    document.getElementById("online-pause-overlay").classList.add("hidden");
+    document.getElementById("resume-online-match-btn").disabled = false;
+    const pauseButton = document.getElementById("pause-online-match-btn");
+    pauseButton.hidden = false;
+    pauseButton.disabled = false;
+    const leaveModal = document.getElementById("leave-lobby-modal");
+    if (leaveModal.classList.contains("hidden")) pauseButton.focus();
+    else document.getElementById("cancel-leave-lobby-btn").focus();
+    this.isInputLocked = this.onlinePauseWasInputLocked;
+    this._resumeScheduledTimeouts();
+
+    if (resumeTimer) {
+      if (Number.isFinite(remainingSec)) {
+        this.turnTimerRemainingMs = remainingSec * 1000;
+        this.turnTimerLastSecond = null;
+      }
+      this._resumeTurnTimer();
+    }
+    this.onlinePauseTimerWasArmed = false;
+    this._updateHUD();
+  }
+
+  _updateOnlinePauseOverlay() {
+    const overlay = document.getElementById("online-pause-overlay");
+    const message = document.getElementById("online-pause-message");
+    const resumeButton = document.getElementById("resume-online-match-btn");
+    const waiting = document.getElementById("online-pause-waiting");
+    const pauseButton = document.getElementById("pause-online-match-btn");
+    if (!this.onlineMatch || !this.onlinePaused || !this.onlinePauseInfo) {
+      overlay.classList.add("hidden");
+      pauseButton.hidden = !this.onlineMatch;
+      return;
+    }
+
+    const canResume = this.onlinePauseInfo.pausedBy === window.onlineClient?.playerId ||
+      window.onlineClient?.isCurrentHost();
+    const wasHidden = overlay.classList.contains("hidden");
+    overlay.classList.remove("hidden");
+    message.textContent = `${this.onlinePauseInfo.pausedByName} oyunu duraklattı.`;
+    resumeButton.hidden = !canResume;
+    resumeButton.disabled = false;
+    waiting.hidden = canResume;
+    pauseButton.hidden = true;
+    if (wasHidden) {
+      (canResume ? resumeButton : document.getElementById("online-pause-title")).focus();
+    }
+  }
+
+  handleOnlinePlayerLeft(payload) {
+    if (!this.onlineMatch || !payload || !payload.name) return;
+    if (!this.isReplaying) this._showToast(`${payload.name} maçtan ayrıldı.`);
+    this._updateOnlineTurnStatus();
+  }
+
+  _isLocalOnlinePlayerTurn() {
+    if (!this.onlineMatch) return true;
+    const active = this.players[this.activePlayerIndex];
+    return Boolean(active && active.id === window.onlineClient?.playerId);
+  }
+
+  _submitOnlineAction(action) {
+    if (!this.onlineMatch || this.onlinePaused || this.onlineActionPending) return;
+    this.onlineActionPending = true;
+    this.isInputLocked = true;
+    this._updateHUD();
+    window.onlineClient?.sendGameAction(action, message => {
+      this.onlineActionPending = false;
+      this.isInputLocked = !this._isLocalOnlinePlayerTurn();
+      this._updateHUD();
+      this._showToast(message);
+    });
+  }
+
+  applyOnlineAction(entry) {
+    if (!this.onlineMatch) return true;
+    if (!entry || !Number.isInteger(entry.seq) || !entry.action) return false;
+
+    const action = entry.action;
+    const activePlayer = this.players[this.activePlayerIndex];
+    this.isApplyingOnlineAction = true;
+    this.onlineActionPending = false;
+    try {
+      if (action.type === "place_region") {
+        if (!activePlayer || activePlayer.id !== entry.playerId) return false;
+        const region = this.mapEngine.regionsById[action.regionId];
+        if (!region || this.mapPlacements.some(placement => placement.regionId === action.regionId)) return false;
+        this.pendingMove = {
+          type: "map",
+          regionId: action.regionId,
+          label: `Bölge: ${region.name}`
+        };
+        this.confirmPendingMove();
+      } else if (action.type === "place_numeric") {
+        if (!activePlayer || activePlayer.id !== entry.playerId) return false;
+        const bar = this.currentCard?.bars[action.barIndex];
+        if (!bar || !bar.ranges[action.rangeIndex]) return false;
+        if (this.barPlacements[action.barIndex].some(placement => placement.rangeIndex === action.rangeIndex)) return false;
+        this.pendingMove = {
+          type: "bar",
+          barIndex: action.barIndex,
+          rangeIndex: action.rangeIndex,
+          label: `${bar.label}: ${formatRulerValue(bar, bar.ranges[action.rangeIndex])}`
+        };
+        this.confirmPendingMove();
+      } else if (action.type === "pass") {
+        this.passCurrentStage(
+          action.reason === "timeout"
+            ? "Süre doldu! Pas geçildi."
+            : action.reason === "player_left"
+              ? "Oyuncu ayrıldığı için pas geçildi."
+              : null,
+          true
+        );
+      } else if (action.type === "next_round") {
+        if (!this.roundResolved && this.stageIndex === 2 && this.stageTurnQueue.length === 0) {
+          this.resolveRound();
+        }
+        this._advanceRound();
+      } else if (action.type !== "return_to_room") {
+        return false;
+      }
+      return true;
+    } finally {
+      this.isApplyingOnlineAction = false;
+      this._updateHUD();
+    }
+  }
+
+  _updateOnlineTurnStatus() {
+    const status = document.getElementById("online-turn-status");
+    if (!this.onlineMatch || this.players.length === 0) {
+      status.hidden = true;
+      return;
+    }
+
+    status.hidden = false;
+    if (this.onlinePaused && this.onlinePauseInfo) {
+      status.dataset.state = "waiting";
+      status.textContent = `${this.onlinePauseInfo.pausedByName} oyunu duraklattı.`;
+      return;
+    }
+    if (this.roundResolved || this.gameEnded) {
+      const isHost = window.onlineClient?.isCurrentHost();
+      status.dataset.state = isHost ? "your-turn" : "waiting";
+      status.textContent = isHost
+        ? "Tur tamamlandı — sonraki turu sen başlatabilirsin."
+        : "Tur tamamlandı — Host sonraki turu başlatıyor...";
+      return;
+    }
+
+    const active = this.players[this.activePlayerIndex];
+    const roomPlayer = this.onlineRoom?.players.find(player => player.id === active?.id);
+    if (roomPlayer && !roomPlayer.connected) {
+      status.dataset.state = "disconnected";
+      status.textContent = this.turnDurationSeconds > 0
+        ? `Sıra: ${active.name} — bağlantı bekleniyor; Host süre dolunca pas geçecek.`
+        : `Sıra: ${active.name} — bağlantı bekleniyor; 60 saniye sonra otomatik pas geçilecek.`;
+    } else if (this.onlineActionPending) {
+      status.dataset.state = "waiting";
+      status.textContent = "Hamle sunucuya gönderiliyor...";
+    } else if (this.isInputLocked) {
+      status.dataset.state = "waiting";
+      status.textContent = `Sıra: ${active.name} — hamle hazırlığı...`;
+    } else if (this._isLocalOnlinePlayerTurn()) {
+      status.dataset.state = "your-turn";
+      status.textContent = "Senin sıran! Haritada veya cetvelde seçim yap.";
+    } else {
+      status.dataset.state = "waiting";
+      status.textContent = `Sıra: ${active.name} — hamle bekleniyor...`;
+    }
+  }
+
+  _updateOnlineRoundControls() {
+    if (!this.onlineMatch) return;
+    const isHost = window.onlineClient?.isCurrentHost() || false;
+    const finalRound = this.currentRound >= this.totalRounds;
+    const nextLabel = finalRound ? "Final Sıralamasını Gör" : "Sonraki Tura Geç";
+    const waitingLabel = "Host sonraki turu başlatıyor...";
+    const nextButton = document.getElementById("next-round-btn");
+    const reviewButton = document.getElementById("review-next-round-btn");
+    [nextButton, reviewButton].forEach(button => {
+      button.textContent = isHost ? nextLabel : waitingLabel;
+      button.disabled = !isHost || this.onlineActionPending || this.onlinePaused;
+    });
   }
 
   _getQuestionCardsForMode(mode) {
@@ -637,6 +1235,16 @@ class MeridyenGame {
   }
 
   nextRound() {
+    if (this.onlineMatch && !this.isApplyingOnlineAction && !this.isReplaying) {
+      if (this.onlinePaused || !this.roundResolved || !window.onlineClient?.isCurrentHost()) return;
+      this._submitOnlineAction({ type: "next_round" });
+      return;
+    }
+
+    this._advanceRound();
+  }
+
+  _advanceRound() {
     document.getElementById("round-summary-overlay").classList.add("hidden");
     document.getElementById("review-action-dock").classList.add("hidden");
     document.getElementById("play-action-dock").classList.remove("hidden");
@@ -669,12 +1277,13 @@ class MeridyenGame {
 
     // Daima Aşama 0 (Bölge Sorusu) ile başla — diğer 2 soru tamamen gizli!
     this.startStage(0);
+    this._updateOnlineRoundControls();
   }
 
   startStage(stageIdx) {
     this._stopTurnTimer();
     this.turnTimerExpired = false;
-    if (stageIdx > 0) window.SoundFX.stageChange();
+    if (stageIdx > 0 && !this.isReplaying) window.SoundFX.stageChange();
 
     this.stageIndex = stageIdx;
     this.isInputLocked = true;
@@ -771,21 +1380,22 @@ class MeridyenGame {
       const cellsWrapper = card.querySelector(".bar-cells");
       bar.ranges.forEach((rangeLabel, rangeIdx) => {
         const cell = document.createElement("button");
+        const displayLabel = formatRulerValue(bar, rangeLabel);
         cell.type = "button";
         cell.className = "bar-cell";
         cell.disabled = showAllForReview;
-        cell.setAttribute("aria-label", `${rangeLabel}, ${bar.label}`);
+        cell.setAttribute("aria-label", `${displayLabel}, ${bar.label}`);
 
         const existing = this.barPlacements[barIdx].find(x => x.rangeIndex === rangeIdx);
         if (existing) {
           const pl = this.players.find(p => p.id === existing.playerId);
           cell.classList.add("is-occupied");
           cell.innerHTML = `
-            <span class="range-text">${rangeLabel}</span>
+            <span class="range-text">${escapeHTML(displayLabel)}</span>
             <span class="bar-token" style="--token-color:${pl.color}">${escapeHTML(pl.initials)}</span>
           `;
         } else {
-          cell.innerHTML = `<span class="range-text">${rangeLabel}</span>`;
+          cell.innerHTML = `<span class="range-text">${escapeHTML(displayLabel)}</span>`;
         }
 
         if (this.roundResolved) {
@@ -818,7 +1428,7 @@ class MeridyenGame {
             type: "bar",
             barIndex: barIdx,
             rangeIndex: rangeIdx,
-            label: `${bar.label}: ${rangeLabel}`
+            label: `${bar.label}: ${displayLabel}`
           };
           window.SoundFX.select();
           this._renderBars(false);
@@ -833,7 +1443,7 @@ class MeridyenGame {
   }
 
   handleMapRegionPreview(region) {
-    if (this.roundResolved || this.isInputLocked || this.stageIndex !== 0) return;
+    if (this.onlinePaused || this.roundResolved || this.isInputLocked || this.stageIndex !== 0) return;
     const activePlayer = this.players[this.activePlayerIndex];
     if (activePlayer.isBot) return;
 
@@ -853,9 +1463,27 @@ class MeridyenGame {
   }
 
   confirmPendingMove() {
-    if (!this.pendingMove || this.roundResolved || this.isInputLocked) return;
+    if (
+      !this.pendingMove ||
+      this.roundResolved ||
+      (this.isInputLocked && !this.isApplyingOnlineAction)
+    ) return;
     const player = this.players[this.activePlayerIndex];
     if (player.tokensInHand <= 0) return;
+
+    if (this.onlineMatch && !this.isApplyingOnlineAction) {
+      if (!this._isLocalOnlinePlayerTurn()) return;
+      const action = this.pendingMove.type === "map"
+        ? { type: "place_region", regionId: this.pendingMove.regionId }
+        : {
+          type: "place_numeric",
+          barIndex: this.pendingMove.barIndex,
+          rangeIndex: this.pendingMove.rangeIndex
+        };
+      this._submitOnlineAction(action);
+      return;
+    }
+
     this._stopTurnTimer();
 
     if (this.stageIndex === 0 && this.pendingMove.type === "map") {
@@ -873,7 +1501,7 @@ class MeridyenGame {
       this._renderBars(false);
     }
 
-    window.SoundFX.placeToken();
+    if (!this.isReplaying) window.SoundFX.placeToken();
     player.tokensInHand -= 1;
     this.actedInCurrentStage.add(player.id);
     this.pendingMove = null;
@@ -882,9 +1510,19 @@ class MeridyenGame {
   }
 
   passCurrentStage(reason = null, internal = false) {
-    if (this.roundResolved || (this.isInputLocked && !internal)) return;
+    if (
+      this.roundResolved ||
+      (this.isInputLocked && !internal && !this.isApplyingOnlineAction)
+    ) return;
+
+    if (this.onlineMatch && !this.isApplyingOnlineAction && !internal) {
+      if (!this._isLocalOnlinePlayerTurn()) return;
+      this._submitOnlineAction({ type: "pass" });
+      return;
+    }
+
     this._stopTurnTimer();
-    window.SoundFX.pass();
+    if (!this.isReplaying) window.SoundFX.pass();
     const player = this.players[this.activePlayerIndex];
     this.actedInCurrentStage.add(player.id);
     this.pendingMove = null;
@@ -903,11 +1541,16 @@ class MeridyenGame {
       if (this.stageIndex < 2) {
         const nextStage = this.stageIndex + 1;
         this._showToast(`Soru ${nextStage + 1} / 3 açılıyor...`);
-        this._scheduleTimeout(() => {
-          if (!this.roundResolved) this.startStage(nextStage);
-        }, 700);
+        if (this.isReplaying) {
+          this.startStage(nextStage);
+        } else {
+          this._scheduleTimeout(() => {
+            if (!this.roundResolved) this.startStage(nextStage);
+          }, 700);
+        }
       } else {
-        this._scheduleTimeout(() => this.resolveRound(), 550);
+        if (this.isReplaying) this.resolveRound();
+        else this._scheduleTimeout(() => this.resolveRound(), 550);
       }
       return;
     }
@@ -916,7 +1559,7 @@ class MeridyenGame {
     const player = this.players[this.activePlayerIndex];
     this.stageTurnOrdinal += 1;
     this.isInputLocked = true;
-    this._showTurnSpotlight(player, this.stageTurnOrdinal === 1);
+    if (!this.isReplaying) this._showTurnSpotlight(player, this.stageTurnOrdinal === 1);
 
     // Oyuncunun elinde pul kalmadıysa bu aşamayı otomatik pas geç
     if (player.tokensInHand <= 0) {
@@ -925,11 +1568,13 @@ class MeridyenGame {
       this.actedInCurrentStage.add(player.id);
       this._showToast(`${player.name} elinde pul kalmadığı için pas geçildi.`);
       this._updateHUD();
-      this._scheduleTimeout(() => this._nextTurnInStage(), 550);
+      if (this.isReplaying) this._nextTurnInStage();
+      else this._scheduleTimeout(() => this._nextTurnInStage(), 550);
       return;
     }
 
     this._updateHUD();
+    if (this.isReplaying) return;
     if (player.isBot) {
       this._stopTurnTimer();
       this._checkBotTurn();
@@ -941,13 +1586,13 @@ class MeridyenGame {
       const expectedPlayerIndex = this.activePlayerIndex;
       this._scheduleTimeout(() => {
         if (this.roundResolved || this.activePlayerIndex !== expectedPlayerIndex) return;
-        this.isInputLocked = false;
+        this.isInputLocked = !this._isLocalOnlinePlayerTurn();
         this._hideTurnSpotlight();
         this._updateHUD();
         this._startTurnTimer();
       }, 1200);
     } else {
-      this.isInputLocked = false;
+      this.isInputLocked = !this._isLocalOnlinePlayerTurn();
       this._updateHUD();
       this._startTurnTimer();
     }
@@ -968,16 +1613,16 @@ class MeridyenGame {
         const allIds = this.mapEngine.mapData.regions.map(r => r.id);
 
         let chosenId = null;
-        if (Math.random() < 0.68) {
+        if (this._random() < 0.68) {
           const freeSmart = smartPool.filter(id => !this.mapPlacements.some(p => p.regionId === id));
           if (freeSmart.length > 0) {
-            chosenId = freeSmart[Math.floor(Math.random() * freeSmart.length)];
+            chosenId = freeSmart[Math.floor(this._random() * freeSmart.length)];
           }
         }
         if (!chosenId) {
           const freeAll = allIds.filter(id => !this.mapPlacements.some(p => p.regionId === id));
           if (freeAll.length > 0) {
-            chosenId = freeAll[Math.floor(Math.random() * freeAll.length)];
+            chosenId = freeAll[Math.floor(this._random() * freeAll.length)];
           }
         }
 
@@ -999,7 +1644,7 @@ class MeridyenGame {
         const smartOffsets = [0, -1, 1, -2, 2];
         let chosenRange = null;
 
-        if (Math.random() < 0.72) {
+        if (this._random() < 0.72) {
           for (const off of this._shuffle(smartOffsets)) {
             const idx = bar.answerIndex + off;
             if (idx >= 0 && idx < bar.ranges.length && !occupied.has(idx)) {
@@ -1014,7 +1659,7 @@ class MeridyenGame {
             if (!occupied.has(i)) free.push(i);
           }
           if (free.length > 0) {
-            chosenRange = free[Math.floor(Math.random() * free.length)];
+            chosenRange = free[Math.floor(this._random() * free.length)];
           }
         }
 
@@ -1024,7 +1669,7 @@ class MeridyenGame {
           this.actedInCurrentStage.add(player.id);
           window.SoundFX.placeToken();
           this._renderBars(false);
-          this._showToast(`${player.name}: ${bar.ranges[chosenRange]}`);
+          this._showToast(`${player.name}: ${formatRulerValue(bar, bar.ranges[chosenRange])}`);
           this._nextTurnInStage();
           return;
         }
@@ -1042,6 +1687,8 @@ class MeridyenGame {
       : `SORU ${this.stageIndex + 1}/3 • SIRA DEĞİŞTİ`;
     const message = player.isBot
       ? "Akıllı bot düşünüyor…"
+      : this.onlineMatch && !this._isLocalOnlinePlayerTurn()
+        ? "Sıra bu oyuncuda — hamlesi bekleniyor."
       : multipleHumans
         ? "Sıran hazır — başlayabilirsin."
         : "Tahminini yap veya pas geç.";
@@ -1070,7 +1717,7 @@ class MeridyenGame {
 
   _syncInteractionLocks() {
     const active = this.players[this.activePlayerIndex];
-    const unavailable = this.isInputLocked || this.roundResolved || !active || active.isBot;
+    const unavailable = this.onlinePaused || this.isInputLocked || this.roundResolved || !active || active.isBot;
     const mapWrapper = document.getElementById("map-viewport-wrapper");
     mapWrapper.classList.toggle("is-input-locked", unavailable || this.stageIndex !== 0);
 
@@ -1149,7 +1796,7 @@ class MeridyenGame {
       s.player.lastRoundGain = s.gained;
     });
 
-    window.SoundFX.roundReveal(roundSummary.some(s => s.gained > 0));
+    if (!this.isReplaying) window.SoundFX.roundReveal(roundSummary.some(s => s.gained > 0));
     this._renderStageLayout();
     this._updateHUD();
     this._showRoundSummaryModal(roundSummary, [...correctIds]);
@@ -1162,6 +1809,7 @@ class MeridyenGame {
     document.getElementById("review-action-dock").classList.remove("hidden");
     document.getElementById("review-next-round-btn").textContent =
       this.currentRound >= this.totalRounds ? "Final Sıralamasını Gör" : "Sonraki Tura Geç";
+    this._updateOnlineRoundControls();
   }
 
   _showRoundSummaryModal(summary, correctIds) {
@@ -1172,9 +1820,15 @@ class MeridyenGame {
     const answersHtml = `
       <div class="answer-box">
         <div><strong>1. Bölge Cevabı:</strong> <span class="badge-green">${correctNames}</span></div>
-        ${this.currentCard.bars.map((b, i) => `
-          <div><strong>${i + 2}. ${b.label}:</strong> <span class="badge-green">${b.ranges[b.answerIndex]}</span></div>
-        `).join("")}
+        ${this.currentCard.bars.map((b, i) => {
+          const answer = formatRulerValue(b, b.ranges[b.answerIndex]);
+          const exactAnswer = b.exactAnswer
+            ? `<small>Asıl bilgi: ${escapeHTML(b.exactAnswer)}</small>`
+            : "";
+          return `
+            <div><strong>${i + 2}. ${escapeHTML(b.label)}:</strong> <span class="badge-green">${escapeHTML(answer)}</span> ${exactAnswer}</div>
+          `;
+        }).join("")}
         <p class="fact-text">${this.currentCard.fact}</p>
       </div>
     `;
@@ -1211,13 +1865,14 @@ class MeridyenGame {
       this.currentRound >= this.totalRounds ? "Final Sıralamasını Gör" : "Sonraki Tura Geç";
 
     document.getElementById("round-summary-overlay").classList.remove("hidden");
+    this._updateOnlineRoundControls();
   }
 
   endGame() {
     if (this.gameEnded) return;
     this.gameEnded = true;
     this._clearAllTimers();
-    window.SoundFX.victory();
+    if (!this.isReplaying) window.SoundFX.victory();
     const sorted = [...this.players].sort((a, b) => b.score - a.score);
     const podiumContainer = document.getElementById("final-podium-list");
     podiumContainer.innerHTML = sorted.map((p, idx) => `
@@ -1265,6 +1920,8 @@ class MeridyenGame {
 
     this._syncInteractionLocks();
     this._updateActionDock();
+    this._updateOnlineTurnStatus();
+    this._updateOnlineRoundControls();
   }
 
   _updateSoundButton() {
@@ -1276,6 +1933,7 @@ class MeridyenGame {
   }
 
   _animateStageReveal() {
+    if (this.isReplaying) return;
     const strip = document.querySelector(".active-question-strip");
     strip.classList.remove("is-stage-opening");
     void strip.offsetWidth;
@@ -1287,13 +1945,20 @@ class MeridyenGame {
     return this.turnDurationSeconds > 0 &&
       player &&
       !player.isBot &&
+      !this.onlinePaused &&
       !this.roundResolved &&
       document.getElementById("game-screen").classList.contains("active") &&
-      document.getElementById("rules-modal").classList.contains("hidden") &&
-      document.getElementById("leave-lobby-modal").classList.contains("hidden");
+      (this.onlineMatch || (
+        document.getElementById("rules-modal").classList.contains("hidden") &&
+        document.getElementById("leave-lobby-modal").classList.contains("hidden")
+      ));
   }
 
-  _startTurnTimer() {
+  _startTurnTimer(remainingMs = null) {
+    if (this.onlinePaused) {
+      this._pauseTurnTimer(null, true);
+      return;
+    }
     this._stopTurnTimer();
     const player = this.players[this.activePlayerIndex];
     if (
@@ -1306,11 +1971,15 @@ class MeridyenGame {
 
     this.turnTimerArmed = true;
     this.turnTimerExpired = false;
-    this.turnTimerRemainingMs = this.turnDurationSeconds * 1000;
+    this.turnTimerRemainingMs = Number.isFinite(remainingMs)
+      ? Math.max(0, remainingMs)
+      : this.turnDurationSeconds * 1000;
     this.turnTimerLastSecond = Math.ceil(this.turnTimerRemainingMs / 1000);
     if (
-      document.getElementById("rules-modal").classList.contains("hidden") &&
-      document.getElementById("leave-lobby-modal").classList.contains("hidden")
+      (this.onlineMatch || (
+        document.getElementById("rules-modal").classList.contains("hidden") &&
+        document.getElementById("leave-lobby-modal").classList.contains("hidden")
+      ))
     ) {
       this._resumeTurnTimer();
     } else {
@@ -1335,17 +2004,26 @@ class MeridyenGame {
     }, 100);
   }
 
-  _pauseTurnTimer() {
-    if (this.turnTimerInterval === null) return;
-    this.turnTimerRemainingMs = Math.max(0, this.turnTimerDeadline - performance.now());
-    window.clearInterval(this.turnTimerInterval);
-    this.turnTimerInterval = null;
+  _pauseTurnTimer(remainingMs = null, suppressExpiry = false) {
+    const hasOverride = Number.isFinite(remainingMs) && remainingMs >= 0;
+    if (this.turnTimerInterval !== null) {
+      if (!hasOverride) {
+        this.turnTimerRemainingMs = Math.max(0, this.turnTimerDeadline - performance.now());
+      }
+      window.clearInterval(this.turnTimerInterval);
+      this.turnTimerInterval = null;
+    } else if (!this.turnTimerArmed && !hasOverride) {
+      return;
+    }
+    if (hasOverride) this.turnTimerRemainingMs = remainingMs;
     this.turnTimerDeadline = 0;
-    if (this.turnTimerRemainingMs <= 0) {
+    if (this.turnTimerRemainingMs <= 0 && !suppressExpiry) {
       this._expireTurn();
       return;
     }
-    this._updateTurnTimerDisplay(this.turnTimerRemainingMs);
+    if (this.turnTimerArmed || hasOverride) {
+      this._updateTurnTimerDisplay(this.turnTimerRemainingMs);
+    }
   }
 
   _stopTurnTimer() {
@@ -1381,7 +2059,7 @@ class MeridyenGame {
   }
 
   _expireTurn() {
-    if (this.turnTimerExpired || this.roundResolved) return;
+    if (this.onlinePaused || this.turnTimerExpired || this.roundResolved) return;
     const player = this.players[this.activePlayerIndex];
     if (!player || player.isBot) {
       this._stopTurnTimer();
@@ -1390,6 +2068,17 @@ class MeridyenGame {
 
     this.turnTimerExpired = true;
     this._stopTurnTimer();
+    if (this.onlineMatch) {
+      const localPlayerId = window.onlineClient?.playerId;
+      const roomPlayer = this.onlineRoom?.players.find(candidate => candidate.id === player.id);
+      const isTurnOwner = player.id === localPlayerId;
+      const isHostProxy = !roomPlayer?.connected &&
+        window.onlineClient?.isCurrentHost();
+      if (isTurnOwner || isHostProxy) {
+        this._submitOnlineAction({ type: "pass", reason: "timeout" });
+      }
+      return;
+    }
     this.passCurrentStage("Süre doldu! Pas geçildi.");
   }
 
@@ -1406,6 +2095,11 @@ class MeridyenGame {
   }
 
   _armScheduledTimeout(timeout) {
+    if (timeout.id !== null) {
+      window.clearTimeout(timeout.id);
+      timeout.id = null;
+    }
+    if (this.scheduledTimeoutsPaused) return;
     timeout.deadline = performance.now() + timeout.remainingMs;
     timeout.id = window.setTimeout(() => {
       this.scheduledTimeouts.delete(timeout);
@@ -1504,13 +2198,18 @@ class MeridyenGame {
   _shuffle(arr) {
     const copy = [...arr];
     for (let i = copy.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
+      const j = Math.floor(this._random() * (i + 1));
       [copy[i], copy[j]] = [copy[j], copy[i]];
     }
     return copy;
+  }
+
+  _random() {
+    return this.onlineRandom ? this.onlineRandom() : Math.random();
   }
 }
 
 window.addEventListener("DOMContentLoaded", () => {
   window.gameApp = new MeridyenGame();
+  window.onlineClient?.consumePendingMatch();
 });
