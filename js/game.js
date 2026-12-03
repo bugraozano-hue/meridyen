@@ -93,6 +93,7 @@ class MeridyenGame {
     this.turnTimerArmed = false;
     this.turnTimerExpired = false;
     this.scheduledTimeouts = new Set();
+    this.scheduledTimeoutsPaused = false;
     this.toastTimer = null;
     this.lobbyPlayerDraft = this._loadLobbyPlayerPreferences();
 
@@ -379,9 +380,109 @@ class MeridyenGame {
       this._resumeTurnTimer();
     });
 
+    const leaveLobbyModal = document.getElementById("leave-lobby-modal");
+    const closeLeaveLobbyModal = () => this._closeLobbyConfirmation();
+    document.getElementById("open-lobby-confirmation-btn").addEventListener("click", () => {
+      this._openLobbyConfirmation();
+    });
+    document.getElementById("cancel-leave-lobby-btn").addEventListener("click", closeLeaveLobbyModal);
+    document.getElementById("confirm-leave-lobby-btn").addEventListener("click", () => this.returnToLobby());
+    leaveLobbyModal.addEventListener("click", event => {
+      if (event.target === leaveLobbyModal) closeLeaveLobbyModal();
+    });
+    document.addEventListener("keydown", event => {
+      if (event.key !== "Escape" || leaveLobbyModal.classList.contains("hidden")) return;
+      event.preventDefault();
+      closeLeaveLobbyModal();
+    });
+
     // Lobi / Tekrar oyna
-    document.getElementById("back-to-lobby-btn").addEventListener("click", () => this.showScreen("lobby-screen"));
-    document.getElementById("play-again-btn").addEventListener("click", () => this.startGame());
+    document.getElementById("back-to-lobby-btn").addEventListener("click", () => this.returnToLobby());
+    document.getElementById("play-again-btn").addEventListener("click", () => {
+      this.returnToLobby();
+      this.startGame();
+    });
+  }
+
+  _openLobbyConfirmation() {
+    const modal = document.getElementById("leave-lobby-modal");
+    modal.classList.remove("hidden");
+    this._pauseTurnTimer();
+    this._pauseScheduledTimeouts();
+    document.getElementById("cancel-leave-lobby-btn").focus();
+  }
+
+  _closeLobbyConfirmation() {
+    const modal = document.getElementById("leave-lobby-modal");
+    if (modal.classList.contains("hidden")) return;
+    modal.classList.add("hidden");
+    this._resumeScheduledTimeouts();
+    this._resumeTurnTimer();
+    document.getElementById("open-lobby-confirmation-btn").focus();
+  }
+
+  returnToLobby() {
+    this._clearAllTimers();
+    this.gameEnded = false;
+    this.totalRounds = 0;
+    this.currentRound = 0;
+    this.players = [];
+    this.deck = [];
+    this.currentCard = null;
+    this.stageIndex = 0;
+    this.roundStartPlayerIndex = 0;
+    this.currentRoundStarter = 0;
+    this.stageTurnQueue = [];
+    this.stageTurnOrdinal = 0;
+    this.activePlayerIndex = 0;
+    this.actedInCurrentStage = new Set();
+    this.isInputLocked = true;
+    this.spotlightSequence += 1;
+    this.mapPlacements = [];
+    this.barPlacements = [[], []];
+    this.pendingMove = null;
+    this.roundResolved = false;
+    this.turnTimerExpired = false;
+
+    document.querySelectorAll(".overlay-backdrop").forEach(overlay => overlay.classList.add("hidden"));
+    const lightbox = document.getElementById("card-image-lightbox");
+    if (lightbox.open) lightbox.close();
+    document.getElementById("review-action-dock").classList.add("hidden");
+    document.getElementById("play-action-dock").classList.remove("hidden");
+    document.getElementById("bars-container").replaceChildren();
+    document.getElementById("active-player-banner").replaceChildren();
+    document.getElementById("mini-scoreboard").replaceChildren();
+    document.getElementById("final-podium-list").replaceChildren();
+    document.getElementById("summary-answers").replaceChildren();
+    document.getElementById("summary-scores").replaceChildren();
+    document.getElementById("pending-selection-label").textContent = "Haritadan bir bölge seçin";
+    document.getElementById("confirm-move-btn").disabled = true;
+    document.getElementById("pass-turn-btn").disabled = true;
+    document.getElementById("round-indicator").textContent = "Tur 1";
+    document.getElementById("card-category").textContent = "";
+    document.getElementById("card-title").textContent = "";
+    document.getElementById("active-stage-badge").textContent = "SORU 1 / 3 • BÖLGE TAHMİNİ";
+    document.getElementById("active-question-text").textContent = "Aktif soru burada görünecek.";
+    document.getElementById("active-question-card").dataset.difficulty = "green";
+    document.getElementById("card-difficulty-badge").textContent = DIFFICULTY_LABELS.green;
+    document.getElementById("card-image").hidden = true;
+    document.getElementById("card-image").removeAttribute("src");
+    document.getElementById("card-image-preview").hidden = true;
+    document.getElementById("card-art-fallback").hidden = false;
+    document.getElementById("board-workspace").className = "board-workspace stage-mode-map";
+    document.querySelector(".question-banner").classList.remove("is-numeric-card");
+    document.getElementById("region-search-input").value = "";
+    document.getElementById("region-search-results").classList.add("hidden");
+    document.getElementById("region-search-results").replaceChildren();
+    document.querySelectorAll("#stage-stepper .stage-pill").forEach((pill, index) => {
+      pill.classList.toggle("active", index === 0);
+      pill.classList.toggle("completed", false);
+      pill.classList.toggle("locked", index !== 0);
+    });
+    this.mapEngine.clearPreviewSelection();
+    this.mapEngine.renderPlacements([], this.players, null);
+    this.showScreen("lobby-screen");
+    document.getElementById("start-game-btn").focus();
   }
 
   showScreen(screenId) {
@@ -1188,7 +1289,8 @@ class MeridyenGame {
       !player.isBot &&
       !this.roundResolved &&
       document.getElementById("game-screen").classList.contains("active") &&
-      document.getElementById("rules-modal").classList.contains("hidden");
+      document.getElementById("rules-modal").classList.contains("hidden") &&
+      document.getElementById("leave-lobby-modal").classList.contains("hidden");
   }
 
   _startTurnTimer() {
@@ -1206,7 +1308,10 @@ class MeridyenGame {
     this.turnTimerExpired = false;
     this.turnTimerRemainingMs = this.turnDurationSeconds * 1000;
     this.turnTimerLastSecond = Math.ceil(this.turnTimerRemainingMs / 1000);
-    if (document.getElementById("rules-modal").classList.contains("hidden")) {
+    if (
+      document.getElementById("rules-modal").classList.contains("hidden") &&
+      document.getElementById("leave-lobby-modal").classList.contains("hidden")
+    ) {
       this._resumeTurnTimer();
     } else {
       this._updateTurnTimerDisplay(this.turnTimerRemainingMs);
@@ -1289,18 +1394,50 @@ class MeridyenGame {
   }
 
   _scheduleTimeout(callback, delay) {
-    const timeoutId = window.setTimeout(() => {
-      this.scheduledTimeouts.delete(timeoutId);
-      callback();
-    }, delay);
-    this.scheduledTimeouts.add(timeoutId);
-    return timeoutId;
+    const timeout = {
+      id: null,
+      callback,
+      remainingMs: delay,
+      deadline: 0
+    };
+    this.scheduledTimeouts.add(timeout);
+    if (!this.scheduledTimeoutsPaused) this._armScheduledTimeout(timeout);
+    return timeout.id;
+  }
+
+  _armScheduledTimeout(timeout) {
+    timeout.deadline = performance.now() + timeout.remainingMs;
+    timeout.id = window.setTimeout(() => {
+      this.scheduledTimeouts.delete(timeout);
+      timeout.id = null;
+      timeout.callback();
+    }, timeout.remainingMs);
+  }
+
+  _pauseScheduledTimeouts() {
+    if (this.scheduledTimeoutsPaused) return;
+    this.scheduledTimeoutsPaused = true;
+    this.scheduledTimeouts.forEach(timeout => {
+      if (timeout.id === null) return;
+      timeout.remainingMs = Math.max(0, timeout.deadline - performance.now());
+      window.clearTimeout(timeout.id);
+      timeout.id = null;
+    });
+  }
+
+  _resumeScheduledTimeouts() {
+    if (!this.scheduledTimeoutsPaused) return;
+    this.scheduledTimeoutsPaused = false;
+    this.scheduledTimeouts.forEach(timeout => this._armScheduledTimeout(timeout));
   }
 
   _clearAllTimers() {
     this._stopTurnTimer();
-    this.scheduledTimeouts.forEach(timeoutId => window.clearTimeout(timeoutId));
+    this.scheduledTimeouts.forEach(timeout => {
+      if (timeout.id !== null) window.clearTimeout(timeout.id);
+    });
     this.scheduledTimeouts.clear();
+    this.scheduledTimeoutsPaused = false;
     if (this.toastTimer !== null) {
       window.clearTimeout(this.toastTimer);
       this.toastTimer = null;
