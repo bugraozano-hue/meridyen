@@ -1,4 +1,4 @@
-// Etkileşimli SVG Harita Motoru (Zoom, Pan, Katmanlar, Önizleme & Puan Vurgulama)
+// Etkileşimli SVG Harita Motoru (Odak Noktalı Zoom, 1:1 Pan, Katmanlar, Önizleme & Puan Vurgulama)
 class MapEngine {
   constructor(svgElement, containerElement, onRegionSelect) {
     this.svg = svgElement;
@@ -10,20 +10,43 @@ class MapEngine {
     this.renderedPlacementKeys = new Set();
 
     // Transform state (Zoom & Pan)
+    this.minScale = 1;
+    this.maxScale = 6;
     this.scale = 1;
     this.translateX = 0;
     this.translateY = 0;
+
+    // Etkileşim durumları
     this.isDragging = false;
+    this.isPinching = false;
     this.dragMoved = false;
-    this.startX = 0;
-    this.startY = 0;
+    this.suppressClickUntil = 0;
+    this.dragStartScreenX = 0;
+    this.dragStartScreenY = 0;
+    this.dragStartSvg = { x: 0, y: 0 };
+    this.dragStartTx = 0;
+    this.dragStartTy = 0;
     this.lastPinchDist = null;
+    this.lastPinchMid = null;
+    this.lastTapTime = 0;
+    this.lastTapX = 0;
+    this.lastTapY = 0;
 
     this.viewportGroup = null;
     this.tooltip = null;
     this.tooltipTimer = null;
     this.tooltipPinned = false;
     this.lastPointerType = null;
+
+    // Mobil tarayıcının kendi zoom/kaydırma jestini harita üstünde devre dışı bırak
+    if (this.container) {
+      this.container.style.touchAction = "none";
+      this.container.style.userSelect = "none";
+    }
+    if (this.svg) {
+      this.svg.style.touchAction = "none";
+    }
+
     this._bindInteractions();
   }
 
@@ -164,9 +187,9 @@ class MapEngine {
           if (!this.tooltipPinned) this._hideRegionTooltip();
         });
 
-        // Tıklama / Dokunma seçimi (sürükleme yoksa)
+        // Tıklama / Dokunma seçimi (sürükleme veya pinch yoksa)
         g.addEventListener("click", (e) => {
-          if (this.dragMoved) return;
+          if (this.dragMoved || Date.now() < this.suppressClickUntil) return;
           e.stopPropagation();
           this._showRegionTooltip(region, e);
           this.selectRegion(region.id);
@@ -207,13 +230,13 @@ class MapEngine {
     if (!region) return;
     this.selectRegion(regionId);
 
-    // Merkezleme
-    const vb = this.mapData.viewBox.split(" ").map(Number);
-    const centerX = vb[0] + vb[2] / 2;
-    const centerY = vb[1] + vb[3] / 2;
+    const [vbX, vbY, vbW, vbH] = this._getViewBox();
+    const centerX = vbX + vbW / 2;
+    const centerY = vbY + vbH / 2;
     this.scale = 2.4;
     this.translateX = centerX - region.labelX * this.scale;
     this.translateY = centerY - region.labelY * this.scale;
+    this._clampTransform();
     this._applyTransform();
   }
 
@@ -313,31 +336,137 @@ class MapEngine {
   }
 
   zoomIn() {
-    this.scale = Math.min(4.5, +(this.scale * 1.3).toFixed(2));
-    this._applyTransform();
+    const rect = this.container.getBoundingClientRect();
+    this._zoomAtScreenPoint(
+      this.scale * 1.35,
+      rect.left + rect.width / 2,
+      rect.top + rect.height / 2
+    );
   }
 
   zoomOut() {
-    this.scale = Math.max(1, +(this.scale / 1.3).toFixed(2));
-    if (this.scale === 1) {
-      this.translateX = 0;
-      this.translateY = 0;
-    }
-    this._applyTransform();
+    const rect = this.container.getBoundingClientRect();
+    this._zoomAtScreenPoint(
+      this.scale / 1.35,
+      rect.left + rect.width / 2,
+      rect.top + rect.height / 2
+    );
   }
 
   resetZoom() {
-    this.scale = 1;
+    this.scale = this.minScale;
     this.translateX = 0;
     this.translateY = 0;
     this._applyTransform();
+  }
+
+  _getViewBox() {
+    const raw = (this.mapData && this.mapData.viewBox)
+      || this.svg.getAttribute("viewBox")
+      || "0 0 1000 500";
+    const parts = raw.trim().split(/[\s,]+/).map(Number);
+    if (parts.length === 4 && parts.every(Number.isFinite)) return parts;
+    return [0, 0, 1000, 500];
+  }
+
+  _clampScale(scale) {
+    return Math.min(this.maxScale, Math.max(this.minScale, scale));
+  }
+
+  _screenToSvg(clientX, clientY) {
+    const rect = this.svg.getBoundingClientRect();
+    const [vbX, vbY, vbW, vbH] = this._getViewBox();
+    if (!rect.width || !rect.height) {
+      return { x: vbX + vbW / 2, y: vbY + vbH / 2 };
+    }
+
+    const par = (this.svg.getAttribute("preserveAspectRatio") || "xMidYMid meet").trim();
+    if (par === "none") {
+      return {
+        x: vbX + ((clientX - rect.left) / rect.width) * vbW,
+        y: vbY + ((clientY - rect.top) / rect.height) * vbH,
+      };
+    }
+
+    const fitScale = Math.min(rect.width / vbW, rect.height / vbH);
+    const renderedW = vbW * fitScale;
+    const renderedH = vbH * fitScale;
+    const offsetX = rect.left + (rect.width - renderedW) / 2;
+    const offsetY = rect.top + (rect.height - renderedH) / 2;
+
+    return {
+      x: vbX + (clientX - offsetX) / fitScale,
+      y: vbY + (clientY - offsetY) / fitScale,
+    };
+  }
+
+  _zoomAtScreenPoint(targetScale, clientX, clientY) {
+    const newScale = this._clampScale(targetScale);
+    if (Math.abs(newScale - this.scale) < 0.0001) return;
+
+    const focal = this._screenToSvg(clientX, clientY);
+    const ratio = newScale / this.scale;
+
+    this.translateX = focal.x - (focal.x - this.translateX) * ratio;
+    this.translateY = focal.y - (focal.y - this.translateY) * ratio;
+    this.scale = newScale;
+
+    this._clampTransform();
+    this._applyTransform();
+  }
+
+  _clampTransform() {
+    if (this.scale <= this.minScale + 0.001) {
+      this.scale = this.minScale;
+      this.translateX = 0;
+      this.translateY = 0;
+      return;
+    }
+
+    const [vbX, vbY, vbW, vbH] = this._getViewBox();
+    const rect = this.svg.getBoundingClientRect();
+
+    let visLeft = vbX;
+    let visRight = vbX + vbW;
+    let visTop = vbY;
+    let visBottom = vbY + vbH;
+
+    if (rect.width > 0 && rect.height > 0) {
+      const topLeft = this._screenToSvg(rect.left, rect.top);
+      const bottomRight = this._screenToSvg(rect.right, rect.bottom);
+      visLeft = topLeft.x;
+      visRight = bottomRight.x;
+      visTop = topLeft.y;
+      visBottom = bottomRight.y;
+    }
+
+    const visW = visRight - visLeft;
+    const visH = visBottom - visTop;
+    const mapW = vbW * this.scale;
+    const mapH = vbH * this.scale;
+
+    if (mapW <= visW) {
+      this.translateX = (visLeft + visRight - (2 * vbX + vbW) * this.scale) / 2;
+    } else {
+      const minTx = visRight - (vbX + vbW) * this.scale;
+      const maxTx = visLeft - vbX * this.scale;
+      this.translateX = Math.min(maxTx, Math.max(minTx, this.translateX));
+    }
+
+    if (mapH <= visH) {
+      this.translateY = (visTop + visBottom - (2 * vbY + vbH) * this.scale) / 2;
+    } else {
+      const minTy = visBottom - (vbY + vbH) * this.scale;
+      const maxTy = visTop - vbY * this.scale;
+      this.translateY = Math.min(maxTy, Math.max(minTy, this.translateY));
+    }
   }
 
   _applyTransform() {
     if (!this.viewportGroup) return;
     this.viewportGroup.setAttribute(
       "transform",
-      `translate(${this.translateX}, ${this.translateY}) scale(${this.scale})`
+      `translate(${this.translateX.toFixed(2)}, ${this.translateY.toFixed(2)}) scale(${this.scale.toFixed(4)})`
     );
     const zoomThreshold = this.mapData && this.mapData.id === "world" ? 1.7 : 1.8;
     this.svg.classList.toggle("is-zoomed", this.scale >= zoomThreshold);
@@ -385,82 +514,181 @@ class MapEngine {
   }
 
   _bindInteractions() {
-    // Fare tekerleği zoom
+    // Fare tekerleği ile imleç odaklı zoom
     this.container.addEventListener("wheel", (e) => {
       e.preventDefault();
-      if (e.deltaY < 0) this.zoomIn();
-      else this.zoomOut();
+      const factor = e.deltaY < 0 ? 1.25 : 1 / 1.25;
+      this._zoomAtScreenPoint(this.scale * factor, e.clientX, e.clientY);
     }, { passive: false });
 
-    // Fare ile sürükle-kaydır
+    // Fare ile 1:1 sürükle-kaydır
     this.container.addEventListener("mousedown", (e) => {
       if (e.button !== 0) return;
       this.isDragging = true;
       this.dragMoved = false;
-      this.startX = e.clientX - this.translateX;
-      this.startY = e.clientY - this.translateY;
+      this.dragStartScreenX = e.clientX;
+      this.dragStartScreenY = e.clientY;
+      this.dragStartSvg = this._screenToSvg(e.clientX, e.clientY);
+      this.dragStartTx = this.translateX;
+      this.dragStartTy = this.translateY;
     });
 
     window.addEventListener("mousemove", (e) => {
       if (!this.isDragging) return;
-      const dx = e.clientX - this.startX;
-      const dy = e.clientY - this.startY;
-      if (Math.abs(dx - this.translateX) > 4 || Math.abs(dy - this.translateY) > 4) {
+      const dist = Math.hypot(e.clientX - this.dragStartScreenX, e.clientY - this.dragStartScreenY);
+      if (dist > 5) {
         this.dragMoved = true;
       }
-      this.translateX = dx;
-      this.translateY = dy;
-      this._applyTransform();
+      if (this.scale > this.minScale) {
+        const cur = this._screenToSvg(e.clientX, e.clientY);
+        this.translateX = this.dragStartTx + (cur.x - this.dragStartSvg.x);
+        this.translateY = this.dragStartTy + (cur.y - this.dragStartSvg.y);
+        this._clampTransform();
+        this._applyTransform();
+      }
     });
 
     window.addEventListener("mouseup", () => {
+      if (this.isDragging && this.dragMoved) {
+        this.suppressClickUntil = Date.now() + 120;
+      }
       this.isDragging = false;
       setTimeout(() => { this.dragMoved = false; }, 30);
     });
 
-    // Dokunmatik sürükleme & pinch-zoom
+    // Dokunmatik 1:1 sürükleme, parmak odaklı pinch-zoom & çift dokunuş zoom
     this.container.addEventListener("touchstart", (e) => {
       if (e.touches.length === 1) {
+        const t = e.touches[0];
         this.isDragging = true;
+        this.isPinching = false;
         this.dragMoved = false;
-        this.startX = e.touches[0].clientX - this.translateX;
-        this.startY = e.touches[0].clientY - this.translateY;
+        this.dragStartScreenX = t.clientX;
+        this.dragStartScreenY = t.clientY;
+        this.dragStartSvg = this._screenToSvg(t.clientX, t.clientY);
+        this.dragStartTx = this.translateX;
+        this.dragStartTy = this.translateY;
       } else if (e.touches.length === 2) {
         this.isDragging = false;
+        this.isPinching = true;
+        this.dragMoved = true;
+        this.lastTapTime = 0;
         this.lastPinchDist = this._getPinchDist(e.touches);
+        this.lastPinchMid = this._getPinchMid(e.touches);
       }
     }, { passive: true });
 
     this.container.addEventListener("touchmove", (e) => {
-      if (e.touches.length === 1 && this.isDragging) {
-        const dx = e.touches[0].clientX - this.startX;
-        const dy = e.touches[0].clientY - this.startY;
-        if (Math.abs(dx - this.translateX) > 6 || Math.abs(dy - this.translateY) > 6) {
+      if (e.touches.length === 1 && this.isDragging && !this.isPinching) {
+        const t = e.touches[0];
+        const screenDist = Math.hypot(
+          t.clientX - this.dragStartScreenX,
+          t.clientY - this.dragStartScreenY
+        );
+        if (screenDist > 10) {
           this.dragMoved = true;
         }
-        this.translateX = dx;
-        this.translateY = dy;
-        this._applyTransform();
-      } else if (e.touches.length === 2 && this.lastPinchDist) {
+        if (this.scale > this.minScale) {
+          e.preventDefault();
+          const cur = this._screenToSvg(t.clientX, t.clientY);
+          this.translateX = this.dragStartTx + (cur.x - this.dragStartSvg.x);
+          this.translateY = this.dragStartTy + (cur.y - this.dragStartSvg.y);
+          this._clampTransform();
+          this._applyTransform();
+        }
+      } else if (e.touches.length === 2) {
         e.preventDefault();
         const dist = this._getPinchDist(e.touches);
-        const ratio = dist / this.lastPinchDist;
-        this.scale = Math.min(4.5, Math.max(1, +(this.scale * ratio).toFixed(2)));
-        this.lastPinchDist = dist;
+        const mid = this._getPinchMid(e.touches);
+        if (!this.lastPinchDist || !this.lastPinchMid) {
+          this.lastPinchDist = dist;
+          this.lastPinchMid = mid;
+          return;
+        }
+
+        const oldSvg = this._screenToSvg(this.lastPinchMid.x, this.lastPinchMid.y);
+        const newSvg = this._screenToSvg(mid.x, mid.y);
+        const newScale = this._clampScale(this.scale * (dist / this.lastPinchDist));
+        const ratio = newScale / this.scale;
+
+        this.translateX = newSvg.x - (oldSvg.x - this.translateX) * ratio;
+        this.translateY = newSvg.y - (oldSvg.y - this.translateY) * ratio;
+        this.scale = newScale;
+
+        this._clampTransform();
         this._applyTransform();
+
+        this.lastPinchDist = dist;
+        this.lastPinchMid = mid;
       }
     }, { passive: false });
 
-    this.container.addEventListener("touchend", () => {
-      this.isDragging = false;
-      this.lastPinchDist = null;
-      setTimeout(() => { this.dragMoved = false; }, 40);
-    });
+    const handleTouchEnd = (e) => {
+      if (e.touches.length === 1 && this.isPinching) {
+        // İki parmaktan tek parmağa geçişte zıplamayı önle
+        const t = e.touches[0];
+        this.isPinching = false;
+        this.isDragging = true;
+        this.dragMoved = true;
+        this.suppressClickUntil = Date.now() + 300;
+        this.lastPinchDist = null;
+        this.lastPinchMid = null;
+        this.dragStartScreenX = t.clientX;
+        this.dragStartScreenY = t.clientY;
+        this.dragStartSvg = this._screenToSvg(t.clientX, t.clientY);
+        this.dragStartTx = this.translateX;
+        this.dragStartTy = this.translateY;
+        return;
+      }
+
+      if (e.touches.length === 0) {
+        const wasTap = !this.dragMoved && !this.isPinching && e.changedTouches.length === 1;
+        if (this.dragMoved || this.isPinching) {
+          this.suppressClickUntil = Date.now() + 280;
+        }
+        this.isDragging = false;
+        this.isPinching = false;
+        this.lastPinchDist = null;
+        this.lastPinchMid = null;
+
+        if (wasTap) {
+          const t = e.changedTouches[0];
+          const now = Date.now();
+          const tapDist = Math.hypot(t.clientX - this.lastTapX, t.clientY - this.lastTapY);
+          if (now - this.lastTapTime < 280 && tapDist < 36) {
+            e.preventDefault();
+            this.suppressClickUntil = now + 350;
+            this.lastTapTime = 0;
+            if (this.scale < 1.4) {
+              this._zoomAtScreenPoint(2.6, t.clientX, t.clientY);
+            } else {
+              this.resetZoom();
+            }
+          } else {
+            this.lastTapTime = now;
+            this.lastTapX = t.clientX;
+            this.lastTapY = t.clientY;
+          }
+        }
+
+        setTimeout(() => { this.dragMoved = false; }, 60);
+      }
+    };
+
+    this.container.addEventListener("touchend", handleTouchEnd, { passive: false });
+    this.container.addEventListener("touchcancel", handleTouchEnd, { passive: false });
   }
 
   _getPinchDist(touches) {
     const dx = touches[0].clientX - touches[1].clientX;
     const dy = touches[0].clientY - touches[1].clientY;
     return Math.hypot(dx, dy);
+  }
+
+  _getPinchMid(touches) {
+    return {
+      x: (touches[0].clientX + touches[1].clientX) / 2,
+      y: (touches[0].clientY + touches[1].clientY) / 2,
+    };
   }
 }
