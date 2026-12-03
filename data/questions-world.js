@@ -21,39 +21,43 @@ window.GAME_QUESTIONS.world = [
         "label": "Orijinal Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "9 m",
-          "19 m",
-          "28 m",
-          "37 m",
-          "46 m",
-          "56 m",
-          "65 m",
-          "85 m",
-          "105 m",
-          "125 m",
-          "146,6 m",
-          "168 m"
+          "9",
+          "19",
+          "28",
+          "37",
+          "46",
+          "56",
+          "65",
+          "85",
+          "105",
+          "125",
+          "147",
+          "168"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0,
+        "exactAnswer": "146,6 m"
       },
       {
         "label": "Tahmini Tamamlanma Dönemi",
-        "unit": "MÖ",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 4500",
-          "MÖ 3800",
-          "MÖ 3100",
-          "MÖ 2560",
-          "MÖ 2000",
-          "MÖ 1500",
-          "MÖ 1100",
-          "MÖ 800",
-          "MÖ 500",
-          "MÖ 250",
-          "MÖ 50",
-          "MS 100"
+          "-4500",
+          "-3800",
+          "-3100",
+          "-2560",
+          "-2000",
+          "-1500",
+          "-1100",
+          "-800",
+          "-500",
+          "-250",
+          "-50",
+          "100"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Mısır'daki Gize Platosu'nda yer alan Keops Piramidi MÖ 2560 civarında inşa edilmiş ve 146,6 metrelik yüksekliğiyle 3.800 yıl dünyanın en yüksek yapısı kalmıştır."
@@ -88,26 +92,29 @@ window.GAME_QUESTIONS.world = [
           "1924",
           "1933"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Anten Dahil Güncel Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "145 m",
-          "180 m",
-          "215 m",
-          "250 m",
-          "285 m",
-          "300 m",
-          "330 m",
-          "365 m",
-          "400 m",
-          "440 m",
-          "485 m",
-          "530 m"
+          "145",
+          "180",
+          "215",
+          "250",
+          "285",
+          "300",
+          "330",
+          "365",
+          "400",
+          "440",
+          "485",
+          "530"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       }
     ],
     "fact": "1889'da açılan Eyfel Kulesi 18.038 demir parçadan oluşur ve radyo anteniyle birlikte 330 metre yüksekliğe ulaşır."
@@ -142,26 +149,29 @@ window.GAME_QUESTIONS.world = [
           "1705",
           "1760"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Ana Kubbe Dahil Toplam Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "6 m",
-          "10 m",
-          "14 m",
-          "19 m",
-          "24 m",
-          "28 m",
-          "38 m",
-          "48 m",
-          "60 m",
-          "73 m",
-          "88 m",
-          "105 m"
+          "6",
+          "10",
+          "14",
+          "19",
+          "24",
+          "28",
+          "38",
+          "48",
+          "60",
+          "73",
+          "88",
+          "105"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       }
     ],
     "fact": "Hindistan'ın Agra kentindeki Tac Mahal 1632–1653 yılları arasında inşa edilmiş olup 73 metre yüksekliğindedir."
@@ -183,39 +193,41 @@ window.GAME_QUESTIONS.world = [
         "label": "Yetişkin Bir Pandanın Günde Yediği Ortalama Bambu Miktarı",
         "unit": "kg",
         "ranges": [
-          "5 kg",
-          "9 kg",
-          "14 kg",
-          "20 kg",
-          "28 kg",
-          "38 kg",
-          "50 kg",
-          "65 kg",
-          "82 kg",
-          "100 kg",
-          "125 kg",
-          "150 kg"
+          "5",
+          "9",
+          "14",
+          "20",
+          "28",
+          "38",
+          "50",
+          "65",
+          "82",
+          "100",
+          "125",
+          "150"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Yeni Doğan Bir Panda Yavrusunun Ortalama Ağırlığı",
         "unit": "gram",
         "ranges": [
-          "25 g",
-          "55 g",
-          "100 g",
-          "180 g",
-          "300 g",
-          "500 g",
-          "800 g",
-          "1.200 g",
-          "1.800 g",
-          "2.600 g",
-          "3.800 g",
-          "5.000 g"
+          "25",
+          "55",
+          "100",
+          "180",
+          "300",
+          "500",
+          "800",
+          "1200",
+          "1800",
+          "2600",
+          "3800",
+          "5000"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Çin'in Siçuan dağlarında yaşayan dev pandalar günde 12–16 kg bambu tüketir; yeni doğan yavruları ise yalnızca 100 gram civarındadır."
@@ -238,20 +250,22 @@ window.GAME_QUESTIONS.world = [
         "label": "Resmi Zirve Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "7.800 m",
-          "8.200 m",
-          "8.550 m",
-          "8.849 m",
-          "9.150 m",
-          "9.450 m",
-          "9.800 m",
-          "10.200 m",
-          "10.600 m",
-          "11.000 m",
-          "11.400 m",
-          "11.800 m"
+          "7800",
+          "8200",
+          "8550",
+          "8850",
+          "9150",
+          "9450",
+          "9800",
+          "10200",
+          "10600",
+          "11000",
+          "11400",
+          "11800"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "8.849 m"
       },
       {
         "label": "İlk Başarılı Zirve Tırmanışı Yılı (Hillary & Norgay)",
@@ -270,7 +284,9 @@ window.GAME_QUESTIONS.world = [
           "1975",
           "1982"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Nepal ve Tibet sınırındaki 8.848,86 metrelik Everest'in zirvesine ilk kez 29 Mayıs 1953'te çıkılmıştır."
@@ -290,41 +306,45 @@ window.GAME_QUESTIONS.world = [
     "bars": [
       {
         "label": "Açılış Yılı (İmparator Titus)",
-        "unit": "MS",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 120",
-          "MÖ 44",
-          "MS 14",
-          "MS 54",
-          "MS 80",
-          "MS 138",
-          "MS 212",
-          "MS 306",
-          "MS 395",
-          "MS 476",
-          "MS 565",
-          "MS 680"
+          "-120",
+          "-44",
+          "14",
+          "54",
+          "80",
+          "138",
+          "212",
+          "306",
+          "395",
+          "476",
+          "565",
+          "680"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Tahmini Seyirci Kapasitesi",
         "unit": "kişi",
         "ranges": [
-          "10.000",
-          "18.000",
-          "26.000",
-          "35.000",
-          "45.000",
-          "55.000+",
-          "70.000",
-          "85.000",
-          "100.000",
-          "120.000",
-          "140.000",
-          "160.000"
+          "10000",
+          "18000",
+          "26000",
+          "35000",
+          "45000",
+          "55000",
+          "70000",
+          "85000",
+          "100000",
+          "120000",
+          "140000",
+          "160000"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "exactAnswer": "55.000+"
       }
     ],
     "fact": "Roma'daki Kolezyum MS 80'de açılmış olup 50.000–80.000 seyirciyi ağırlayabilecek kapasiteye sahipti."
@@ -346,20 +366,22 @@ window.GAME_QUESTIONS.world = [
         "label": "Toplam Uzunluğu",
         "unit": "km",
         "ranges": [
-          "3.800",
-          "4.400",
-          "5.000",
-          "5.600",
-          "6.400+",
-          "7.100",
-          "7.800",
-          "8.500",
-          "9.200",
-          "10.000",
-          "11.000",
-          "12.000"
+          "3800",
+          "4400",
+          "5000",
+          "5600",
+          "6400",
+          "7100",
+          "7800",
+          "8500",
+          "9200",
+          "10000",
+          "11000",
+          "12000"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "6.400+"
       },
       {
         "label": "Nehir Ana Gövdesi Üzerindeki Köprü Sayısı",
@@ -376,9 +398,10 @@ window.GAME_QUESTIONS.world = [
           "40",
           "55",
           "75",
-          "100+"
+          "100"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "displayPrecision": 0
       }
     ],
     "fact": "Amazon Nehri 6.400 km'yi aşan uzunluğuna rağmen yumuşak zemini ve mevsimlik genişlemesi nedeniyle ana gövdesinde tek bir köprü bile barındırmaz."
@@ -413,26 +436,29 @@ window.GAME_QUESTIONS.world = [
           "1918",
           "1929"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Kaide Dahil Yerden Meşaleye Toplam Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "77 m",
-          "93 m",
-          "112 m",
-          "134 m",
-          "160 m",
-          "190 m",
-          "225 m",
-          "265 m",
-          "310 m",
-          "355 m",
-          "400 m",
-          "445 m"
+          "77",
+          "93",
+          "112",
+          "134",
+          "160",
+          "190",
+          "225",
+          "265",
+          "310",
+          "355",
+          "400",
+          "445"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "Bakır kaplı Özgürlük Heykeli 1886'da açılmıştır ve kaidesiyle birlikte yerden 93 metre yüksekliğe ulaşır."
@@ -454,39 +480,42 @@ window.GAME_QUESTIONS.world = [
         "label": "Tüm Kolları ve Dönemleriyle Toplam Ölçülen Uzunluğu",
         "unit": "km",
         "ranges": [
-          "16.000",
-          "21.196",
-          "27.000",
-          "34.000",
-          "42.000",
-          "52.000",
-          "64.000",
-          "80.000",
-          "96.000",
-          "112.000",
-          "128.000",
-          "144.000"
+          "16000",
+          "21196",
+          "27000",
+          "34000",
+          "42000",
+          "52000",
+          "64000",
+          "80000",
+          "96000",
+          "112000",
+          "128000",
+          "144000"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       },
       {
         "label": "Ming Hanedanı Bölümünün Ortalama Duvar Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "2 m",
-          "3,5 m",
-          "5 m",
-          "7-8 m",
-          "11 m",
-          "15 m",
-          "20 m",
-          "26 m",
-          "34 m",
-          "44 m",
-          "56 m",
-          "70 m"
+          "2",
+          "4",
+          "5",
+          "8",
+          "11",
+          "15",
+          "20",
+          "26",
+          "34",
+          "44",
+          "56",
+          "70"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "7-8 m"
       }
     ],
     "fact": "Arkeolojik ölçümlere göre Çin Seddi'nin tüm dallarının toplam uzunluğu 21.196 km'dir ve sanılanın aksine çıplak gözle uzaydan seçilemez."
@@ -507,20 +536,21 @@ window.GAME_QUESTIONS.world = [
         "label": "Tek Bir Sıçrayışta Aşabildiği Maksimum Yatay Mesafe",
         "unit": "metre",
         "ranges": [
-          "0,5 m",
-          "0,9 m",
-          "1,2 m",
-          "1,5 m",
-          "2,8 m",
-          "4,2 m",
-          "6,0 m",
-          "9,0 m",
-          "12,5 m",
-          "16,5 m",
-          "21 m",
-          "26 m"
+          "0.5",
+          "0.9",
+          "1.2",
+          "1.5",
+          "2.8",
+          "4.2",
+          "6.0",
+          "9.0",
+          "12.5",
+          "16.5",
+          "21.0",
+          "26.0"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 1
       },
       {
         "label": "Koşarken Ulaşabildiği Maksimum Hız",
@@ -539,7 +569,8 @@ window.GAME_QUESTIONS.world = [
           "205",
           "225"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Avustralya bozkırlarında yaşayan Kızıl Kangurular 70 km/sa hıza ulaşabilir ve tek sıçrayışta 9 metre ileri atlayabilir."
@@ -561,20 +592,21 @@ window.GAME_QUESTIONS.world = [
         "label": "Toplam Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "200 m",
-          "270 m",
-          "340 m",
-          "410 m",
-          "480 m",
-          "550 m",
-          "620 m",
-          "690 m",
-          "760 m",
-          "828 m",
-          "900 m",
-          "980 m"
+          "200",
+          "270",
+          "340",
+          "410",
+          "480",
+          "550",
+          "620",
+          "690",
+          "760",
+          "828",
+          "900",
+          "980"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       },
       {
         "label": "Resmi Açılış Yılı",
@@ -593,7 +625,9 @@ window.GAME_QUESTIONS.world = [
           "2018",
           "2020"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Dubai'de 4 Ocak 2010'da açılan Burj Khalifa 828 metre yüksekliğinde ve 163 kullanılabilir kata sahiptir."
@@ -628,26 +662,29 @@ window.GAME_QUESTIONS.world = [
           "1600",
           "1650"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Mona Lisa Tablosunun Yüksekliği",
         "unit": "cm",
         "ranges": [
-          "4 cm",
-          "8 cm",
-          "11 cm",
-          "15 cm",
-          "18 cm",
-          "22 cm",
-          "25 cm",
-          "40 cm",
-          "56 cm",
-          "77 cm",
-          "105 cm",
-          "140 cm"
+          "4",
+          "8",
+          "11",
+          "15",
+          "18",
+          "22",
+          "25",
+          "40",
+          "56",
+          "77",
+          "105",
+          "140"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       }
     ],
     "fact": "Paris'teki Louvre Müzesi'nde sergilenen ve 1503'te başlanan Mona Lisa tablosu sanıldığından küçüktür: yalnızca 77 × 53 cm boyutundadır."
@@ -669,20 +706,21 @@ window.GAME_QUESTIONS.world = [
         "label": "Deniz Seviyesinden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "1.600 m",
-          "2.000 m",
-          "2.430 m",
-          "2.850 m",
-          "3.300 m",
-          "3.800 m",
-          "4.300 m",
-          "4.800 m",
-          "5.300 m",
-          "5.900 m",
-          "6.500 m",
-          "7.100 m"
+          "1600",
+          "2000",
+          "2430",
+          "2850",
+          "3300",
+          "3800",
+          "4300",
+          "4800",
+          "5300",
+          "5900",
+          "6500",
+          "7100"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "İnşa Edildiği Yaklaşık Yıl",
@@ -701,7 +739,9 @@ window.GAME_QUESTIONS.world = [
           "1900",
           "1940"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Peru'daki 2.430 metre rakımlı Machu Picchu 1450 civarında İnkalarca kurulmuş, harç kullanılmadan milimetrik taş işçiliğiyle yapılmıştır."
@@ -723,20 +763,21 @@ window.GAME_QUESTIONS.world = [
         "label": "Resif Sisteminin Toplam Uzunluğu",
         "unit": "km",
         "ranges": [
-          "110 km",
-          "230 km",
-          "340 km",
-          "450 km",
-          "850 km",
-          "1.300 km",
-          "1.800 km",
-          "2.300 km",
-          "2.900 km",
-          "3.600 km",
-          "4.400 km",
-          "5.400 km"
+          "110",
+          "230",
+          "340",
+          "450",
+          "850",
+          "1300",
+          "1800",
+          "2300",
+          "2900",
+          "3600",
+          "4400",
+          "5400"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       },
       {
         "label": "Barındırdığı Balık Türü Sayısı (Yaklaşık)",
@@ -747,15 +788,16 @@ window.GAME_QUESTIONS.world = [
           "150",
           "350",
           "650",
-          "1.050",
-          "1.500",
-          "2.200",
-          "3.100",
-          "4.200",
-          "5.600",
-          "7.400"
+          "1050",
+          "1500",
+          "2200",
+          "3100",
+          "4200",
+          "5600",
+          "7400"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       }
     ],
     "fact": "Doğu Avustralya kıyısı boyunca 2.300 km uzanan Büyük Set Resifi, 1.500'ü aşkın balık ve 400 mercan türüne ev sahipliği yapar."
@@ -777,20 +819,21 @@ window.GAME_QUESTIONS.world = [
         "label": "Zirve Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "3.250 m",
-          "3.776 m",
-          "4.250 m",
-          "4.750 m",
-          "5.300 m",
-          "5.900 m",
-          "6.500 m",
-          "7.200 m",
-          "8.000 m",
-          "8.800 m",
-          "9.600 m",
-          "10.400 m"
+          "3250",
+          "3776",
+          "4250",
+          "4750",
+          "5300",
+          "5900",
+          "6500",
+          "7200",
+          "8000",
+          "8800",
+          "9600",
+          "10400"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       },
       {
         "label": "Kaydedilen Son Volkanik Patlama Yılı (Hoei Patlaması)",
@@ -809,7 +852,9 @@ window.GAME_QUESTIONS.world = [
           "2018",
           "2026"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "3.776 metre yüksekliğindeki Fuji Dağı en son 1707 yılında patlamıştır ve hâlâ uyuyan aktif bir yanardağ kabul edilir."
@@ -844,26 +889,30 @@ window.GAME_QUESTIONS.world = [
           "1964",
           "1972"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Olimpiyat Maraton Koşusunun Resmi Mesafesi",
         "unit": "km",
         "ranges": [
-          "3 km",
-          "9 km",
-          "15 km",
-          "21,1 km",
-          "28 km",
-          "35 km",
-          "42,195 km",
-          "50 km",
-          "60 km",
-          "72 km",
-          "85 km",
-          "100 km"
+          "3",
+          "9",
+          "15",
+          "21",
+          "28",
+          "35",
+          "42",
+          "50",
+          "60",
+          "72",
+          "85",
+          "100"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "exactAnswer": "42,195 km"
       }
     ],
     "fact": "İlk modern Olimpiyatlar 1896'da Atina'da 14 ülkenin katılımıyla yapıldı; resmi maraton mesafesi tam 42,195 kilometredir."
@@ -883,39 +932,42 @@ window.GAME_QUESTIONS.world = [
         "label": "Odun Ateşli Taş Fırında Geleneksel Pişirme Süresi",
         "unit": "saniye",
         "ranges": [
-          "20 sn",
-          "45 sn",
-          "75-90 sn",
-          "150 sn",
-          "4 dk",
-          "7 dk",
-          "11 dk",
-          "16 dk",
-          "22 dk",
-          "30 dk",
-          "40 dk",
-          "55 dk"
+          "20",
+          "45",
+          "83",
+          "150",
+          "240",
+          "420",
+          "660",
+          "960",
+          "1320",
+          "1800",
+          "2400",
+          "3300"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "75-90 sn"
       },
       {
         "label": "Napoli Taş Fırınının İç Sıcaklığı",
         "unit": "°C",
         "ranges": [
-          "30 °C",
-          "55 °C",
-          "85 °C",
-          "110 °C",
-          "140 °C",
-          "200 °C",
-          "260 °C",
-          "330 °C",
-          "450 °C",
-          "580 °C",
-          "720 °C",
-          "880 °C"
+          "30",
+          "55",
+          "85",
+          "110",
+          "140",
+          "200",
+          "260",
+          "330",
+          "450",
+          "580",
+          "720",
+          "880"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       }
     ],
     "fact": "Orijinal Napoli pizzası yaklaşık 450–485 °C sıcaklıktaki odun fırınında sadece 60–90 saniye içinde pişer."
@@ -938,39 +990,41 @@ window.GAME_QUESTIONS.world = [
         "label": "Toplam Yüzölçümü",
         "unit": "milyon km²",
         "ranges": [
-          "0,5",
-          "0,8",
-          "1,2",
-          "1,5",
-          "1,8",
-          "3,2",
-          "5,0",
-          "7,0",
-          "9,2",
-          "12,0",
-          "15,5",
-          "19,5"
+          "0.5",
+          "0.8",
+          "1.2",
+          "1.5",
+          "1.8",
+          "3.2",
+          "5.0",
+          "7.0",
+          "9.2",
+          "12.0",
+          "15.5",
+          "19.5"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 1
       },
       {
         "label": "Çölün Ne Kadarlık Kısmı Kumullarla Kaplıdır? (Gerisi Taş ve Kayalık)",
         "unit": "%",
         "ranges": [
-          "%5",
-          "%12",
-          "%25",
-          "%40",
-          "%55",
-          "%68",
-          "%78",
-          "%85",
-          "%90",
-          "%94",
-          "%97",
-          "%100"
+          "5",
+          "12",
+          "25",
+          "40",
+          "55",
+          "68",
+          "78",
+          "85",
+          "90",
+          "94",
+          "97",
+          "100"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "9,2 milyon km²'lik Sahra Çölü neredeyse tüm ABD büyüklüğündedir ancak sanılanın aksine yalnızca yaklaşık %25'i kum çöllerinden oluşur."
@@ -993,39 +1047,41 @@ window.GAME_QUESTIONS.world = [
         "label": "Yetişkin Erkek Bir Afrika Filinin Ortalama Ağırlığı",
         "unit": "ton",
         "ranges": [
-          "3,4 ton",
-          "4,6 ton",
-          "6,0 ton",
-          "8,0 ton",
-          "10,5 ton",
-          "13,5 ton",
-          "17 ton",
-          "21 ton",
-          "26 ton",
-          "32 ton",
-          "38 ton",
-          "44 ton"
+          "3",
+          "5",
+          "6",
+          "8",
+          "11",
+          "14",
+          "17",
+          "21",
+          "26",
+          "32",
+          "38",
+          "44"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Bir Filin Gebelik Süresi (Memeliler Arasında Rekor)",
         "unit": "ay",
         "ranges": [
-          "3 ay",
-          "4 ay",
-          "6 ay",
-          "9 ay",
-          "12 ay",
-          "15 ay",
-          "18 ay",
-          "22 ay",
-          "27 ay",
-          "33 ay",
-          "40 ay",
-          "48 ay"
+          "3",
+          "4",
+          "6",
+          "9",
+          "12",
+          "15",
+          "18",
+          "22",
+          "27",
+          "33",
+          "40",
+          "48"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       }
     ],
     "fact": "Afrika filleri yaklaşık 6 ton ağırlığa ulaşır ve 22 aylık gebelik süresiyle tüm kara memelileri içinde rekoru elinde tutar."
@@ -1060,26 +1116,29 @@ window.GAME_QUESTIONS.world = [
           "2011",
           "2020"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Tepedeki 'HOLLYWOOD' Harflerinin Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "0,8 m",
-          "1,3 m",
-          "1,9 m",
-          "2,4 m",
-          "3 m",
-          "5,5 m",
-          "9 m",
-          "13,7 m",
-          "19 m",
-          "26 m",
-          "35 m",
-          "46 m"
+          "0.8",
+          "1.3",
+          "1.9",
+          "2.4",
+          "3.0",
+          "5.5",
+          "9.0",
+          "13.7",
+          "19.0",
+          "26.0",
+          "35.0",
+          "46.0"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 1
       }
     ],
     "fact": "Kaliforniya Los Angeles'taki ilk Oscar töreni 1929'da yapıldı; ünlü Hollywood yazısındaki her bir harf 13,7 metre boyundadır."
@@ -1114,26 +1173,29 @@ window.GAME_QUESTIONS.world = [
           "1973",
           "1982"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Yelken Çatıyı Kaplayan İsveç Seramik Karosu Sayısı (Yaklaşık)",
         "unit": "adet",
         "ranges": [
-          "6.250",
-          "12.500",
-          "18.750",
-          "25.000",
-          "80.000",
-          "200.000",
-          "450.000",
-          "1.056.000",
-          "2.000.000",
-          "3.500.000",
-          "5.500.000",
-          "8.000.000"
+          "6250",
+          "12500",
+          "18750",
+          "25000",
+          "80000",
+          "200000",
+          "450000",
+          "1056000",
+          "2000000",
+          "3500000",
+          "5500000",
+          "8000000"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       }
     ],
     "fact": "Danimarkalı mimar Jørn Utzon'un tasarladığı Sidney Opera Binası 1973'te açılmıştır ve çatısında 1 milyondan fazla parlak seramik karo bulunur."
@@ -1168,7 +1230,9 @@ window.GAME_QUESTIONS.world = [
           "1960",
           "1965"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Dünya Çapında Tahmini Plak/Albüm Satışı",
@@ -1179,15 +1243,17 @@ window.GAME_QUESTIONS.world = [
           "160",
           "260",
           "400",
-          "600+",
+          "600",
           "850",
-          "1.150",
-          "1.500",
-          "2.000",
-          "2.600",
-          "3.500"
+          "1150",
+          "1500",
+          "2000",
+          "2600",
+          "3500"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "exactAnswer": "600+"
       }
     ],
     "fact": "1960'ta Liverpool'da kurulan The Beatles, 600 milyonu aşan albüm satışıyla müzik tarihinin en yüksek satış rakamına ulaşmıştır."
@@ -1210,20 +1276,21 @@ window.GAME_QUESTIONS.world = [
         "label": "Atnalı Şelalesi'nin (Horseshoe Falls) Düşüş Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "4 m",
-          "7 m",
-          "10 m",
-          "12 m",
-          "15 m",
-          "18 m",
-          "30 m",
-          "42 m",
-          "51 m",
-          "68 m",
-          "88 m",
-          "115 m"
+          "4",
+          "7",
+          "10",
+          "12",
+          "15",
+          "18",
+          "30",
+          "42",
+          "51",
+          "68",
+          "88",
+          "115"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       },
       {
         "label": "Saniyede Akan Ortalama Su Hacmi (Gündüz Zirve)",
@@ -1231,18 +1298,20 @@ window.GAME_QUESTIONS.world = [
         "ranges": [
           "250",
           "600",
-          "1.100",
-          "1.800",
-          "2.400-2.800",
-          "4.000",
-          "5.800",
-          "8.200",
-          "11.500",
-          "16.000",
-          "22.000",
-          "30.000"
+          "1100",
+          "1800",
+          "2600",
+          "4000",
+          "5800",
+          "8200",
+          "11500",
+          "16000",
+          "22000",
+          "30000"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "2.400-2.800"
       }
     ],
     "fact": "Kuzey Amerika'nın en güçlü şelalelerinden Niagara'da su 51 metre yükseklikten saniyede yaklaşık 2.400–2.800 metreküp debiyle dökülür."
@@ -1277,26 +1346,29 @@ window.GAME_QUESTIONS.world = [
           "14",
           "15"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       },
       {
         "label": "1950 Dünya Kupası Finalinde Maracana'ya Giren Rekor Seyirci Sayısı",
         "unit": "kişi",
         "ranges": [
-          "15.000",
-          "35.000",
-          "55.000",
-          "75.000",
-          "98.000",
-          "125.000",
-          "155.000",
-          "199.854",
-          "245.000",
-          "300.000",
-          "360.000",
-          "430.000"
+          "15000",
+          "35000",
+          "55000",
+          "75000",
+          "98000",
+          "125000",
+          "155000",
+          "200000",
+          "245000",
+          "300000",
+          "360000",
+          "430000"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "exactAnswer": "199.854"
       }
     ],
     "fact": "Rio de Janeiro'daki Maracana'da 1950 finalini yaklaşık 200.000 kişi izlemiş olup Brezilya 5 kupayla Dünya Kupası rekorunu elinde tutar."
@@ -1329,26 +1401,29 @@ window.GAME_QUESTIONS.world = [
           "1906",
           "1926"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Big Ben Adını Veren Dev Çanın Ağırlığı",
         "unit": "ton",
         "ranges": [
-          "0,5 ton",
-          "0,7 ton",
-          "1 ton",
-          "1,2 ton",
-          "1,5 ton",
-          "3,2 ton",
-          "5,8 ton",
-          "9,0 ton",
-          "13,7 ton",
-          "19 ton",
-          "26 ton",
-          "35 ton"
+          "0.5",
+          "0.7",
+          "1.0",
+          "1.2",
+          "1.5",
+          "3.2",
+          "5.8",
+          "9.0",
+          "13.7",
+          "19.0",
+          "26.0",
+          "35.0"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 1
       }
     ],
     "fact": "Londra'da 1859'da çalışmaya başlayan saat kulesinin içindeki asıl 'Big Ben' çanı tam 13,7 ton ağırlığındadır."
@@ -1372,39 +1447,43 @@ window.GAME_QUESTIONS.world = [
         "label": "Yetişkin Erkek Kutup Ayısının Ulaşabildiği Ağırlık",
         "unit": "kg",
         "ranges": [
-          "120 kg",
-          "210 kg",
-          "320 kg",
-          "450 kg",
-          "600-700 kg",
-          "900 kg",
-          "1.150 kg",
-          "1.450 kg",
-          "1.800 kg",
-          "2.200 kg",
-          "2.700 kg",
-          "3.300 kg"
+          "120",
+          "210",
+          "320",
+          "450",
+          "650",
+          "900",
+          "1150",
+          "1450",
+          "1800",
+          "2200",
+          "2700",
+          "3300"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "600-700 kg"
       },
       {
         "label": "Kürkünün Altındaki Derisinin Gerçek Rengi (Isı Emici)",
         "unit": "güneş ışığı emilim %",
         "ranges": [
-          "%10",
-          "%20",
-          "%30",
-          "%40",
-          "%50",
-          "%60",
-          "%70",
-          "%80",
-          "%90-95",
-          "%98",
-          "%99",
-          "%100"
+          "10",
+          "20",
+          "30",
+          "40",
+          "50",
+          "60",
+          "70",
+          "80",
+          "93",
+          "98",
+          "99",
+          "100"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "exactAnswer": "%90-95"
       }
     ],
     "fact": "Arktik bölgesinde yaşayan kutup ayıları 700 kg'a ulaşabilir; şeffaf kürklerinin altındaki derileri güneş ısısını %90'ın üzerinde emebilmek için siyahtır."
@@ -1439,26 +1518,30 @@ window.GAME_QUESTIONS.world = [
           "1345",
           "1430"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Kulenin Güncel Eğim Açısı (Stabilizasyon Sonrası)",
         "unit": "derece",
         "ranges": [
-          "0,4°",
-          "0,6°",
-          "0,8°",
-          "1,8°",
-          "2,8°",
-          "3,97°",
-          "5,5°",
-          "7,5°",
-          "10°",
-          "13°",
-          "17°",
-          "22°"
+          "0.4",
+          "0.6",
+          "0.8",
+          "1.8",
+          "2.8",
+          "4.0",
+          "5.5",
+          "7.5",
+          "10.0",
+          "13.0",
+          "17.0",
+          "22.0"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 1,
+        "exactAnswer": "3,97°"
       }
     ],
     "fact": "İtalya'da 1173'te temeli atılan Pisa Kulesi yumuşak zemin yüzünden eğilmiştir; 1990'lardaki mühendislik müdahalesiyle eğimi 3,97 derecede sabitlenmiştir."
@@ -1493,26 +1576,28 @@ window.GAME_QUESTIONS.world = [
           "83",
           "94"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "En Derin Noktası (Kalipso Çukuru)",
         "unit": "metre",
         "ranges": [
-          "4.100 m",
-          "5.267 m",
-          "6.400 m",
-          "7.600 m",
-          "8.900 m",
-          "10.300 m",
-          "11.800 m",
-          "13.500 m",
-          "15.500 m",
-          "17.500 m",
-          "19.500 m",
-          "21.500 m"
+          "4100",
+          "5267",
+          "6400",
+          "7600",
+          "8900",
+          "10300",
+          "11800",
+          "13500",
+          "15500",
+          "17500",
+          "19500",
+          "21500"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "Akdeniz'e 21 egemen ülkenin kıyısı vardır ve en derin noktası 5.267 metre derinliğindeki Kalipso Çukuru'dur."
@@ -1534,39 +1619,43 @@ window.GAME_QUESTIONS.world = [
         "label": "Açık Artırmada Satılan Rekor Mavi Yüzgeçli Orkinos Fiyatı (2019)",
         "unit": "milyon $",
         "ranges": [
-          "2,1",
-          "3,1",
-          "4,5",
-          "6,5",
-          "9,0",
-          "12,5",
-          "17,0",
-          "24,0",
+          "2",
+          "3",
+          "5",
+          "7",
+          "9",
+          "13",
+          "17",
+          "24",
           "31",
           "38",
           "45",
           "52"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0,
+        "exactAnswer": "3,1"
       },
       {
         "label": "Geleneksel Suşi Şefi (Itamae) Olmak İçin Gereken Klasik Çıraklık Süresi",
         "unit": "yıl",
         "ranges": [
-          "1 yıl",
-          "2 yıl",
-          "4 yıl",
-          "7-10 yıl",
-          "14 yıl",
-          "18 yıl",
-          "23 yıl",
-          "28 yıl",
-          "34 yıl",
-          "40 yıl",
-          "48 yıl",
-          "55 yıl"
+          "1",
+          "2",
+          "4",
+          "9",
+          "14",
+          "18",
+          "23",
+          "28",
+          "34",
+          "40",
+          "48",
+          "55"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "7-10 yıl"
       }
     ],
     "fact": "Tokyo'da 2019'da 278 kg'lık dev orkinos 3,1 milyon dolara satılmıştır; geleneksel suşi ustalığı 7–10 yıllık disiplinli çıraklık gerektirir."
@@ -1601,26 +1690,29 @@ window.GAME_QUESTIONS.world = [
           "2020",
           "2026"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Köprünün Toplam Uzunluğu",
         "unit": "metre",
         "ranges": [
-          "350 m",
-          "750 m",
-          "1.150 m",
-          "1.600 m",
-          "2.100 m",
-          "2.737 m",
-          "3.450 m",
-          "4.300 m",
-          "5.300 m",
-          "6.500 m",
-          "8.000 m",
-          "9.800 m"
+          "350",
+          "750",
+          "1150",
+          "1600",
+          "2100",
+          "2737",
+          "3450",
+          "4300",
+          "5300",
+          "6500",
+          "8000",
+          "9800"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0
       }
     ],
     "fact": "1937 yılında açılan Golden Gate Köprüsü 2.737 metre uzunluğundadır ve sisli havalarda görünmesi için 'International Orange' rengine boyanmıştır."
@@ -1640,20 +1732,21 @@ window.GAME_QUESTIONS.world = [
         "label": "Challenger Deep Maksimum Derinliği",
         "unit": "metre",
         "ranges": [
-          "8.400 m",
-          "9.600 m",
-          "10.984 m",
-          "12.200 m",
-          "13.500 m",
-          "15.000 m",
-          "16.500 m",
-          "18.000 m",
-          "20.000 m",
-          "22.000 m",
-          "24.000 m",
-          "26.000 m"
+          "8400",
+          "9600",
+          "10984",
+          "12200",
+          "13500",
+          "15000",
+          "16500",
+          "18000",
+          "20000",
+          "22000",
+          "24000",
+          "26000"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "İnsanlı İlk Dalışın Gerçekleştiği Yıl (Trieste)",
@@ -1672,7 +1765,9 @@ window.GAME_QUESTIONS.world = [
           "2004",
           "2012"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Batı Büyük Okyanus'taki Mariana Çukuru 10.984 metre derinliğindedir; ilk insanlı dalış 1960'ta Jacques Piccard ve Don Walsh tarafından yapılmıştır."
@@ -1695,39 +1790,41 @@ window.GAME_QUESTIONS.world = [
         "label": "Maksimum Derinliği",
         "unit": "metre",
         "ranges": [
-          "550 m",
-          "780 m",
-          "1.020 m",
-          "1.320 m",
-          "1.642 m",
-          "1.950 m",
-          "2.300 m",
-          "2.700 m",
-          "3.100 m",
-          "3.600 m",
-          "4.200 m",
-          "4.800 m"
+          "550",
+          "780",
+          "1020",
+          "1320",
+          "1642",
+          "1950",
+          "2300",
+          "2700",
+          "3100",
+          "3600",
+          "4200",
+          "4800"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       },
       {
         "label": "Dünyadaki Sıvı Yüzey Tatlı Suyunun Yüzde Kaçını Barındırır?",
         "unit": "%",
         "ranges": [
-          "%2",
-          "%3",
-          "%6",
-          "%10",
-          "%15",
-          "%20",
-          "%26",
-          "%32",
-          "%38",
-          "%45",
-          "%52",
-          "%60"
+          "2",
+          "3",
+          "6",
+          "10",
+          "15",
+          "20",
+          "26",
+          "32",
+          "38",
+          "45",
+          "52",
+          "60"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0
       }
     ],
     "fact": "Güney Sibirya'daki Baykal Gölü 1.642 metre derinliğindedir ve dünyadaki donmamış yüzey tatlı suyunun yaklaşık %20'sini tek başına tutar."
@@ -1749,20 +1846,21 @@ window.GAME_QUESTIONS.world = [
         "label": "Ünlü El-Hazne (Hazine) Cephesinin Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "3 m",
-          "4 m",
-          "6 m",
-          "7 m",
-          "9 m",
-          "10 m",
-          "12 m",
-          "19 m",
-          "28 m",
-          "39 m",
-          "52 m",
-          "68 m"
+          "3",
+          "4",
+          "6",
+          "7",
+          "9",
+          "10",
+          "12",
+          "19",
+          "28",
+          "39",
+          "52",
+          "68"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       },
       {
         "label": "İsviçreli Kaşif Johann Burckhardt'ın Petra'yı Batı Dünyasına Yeniden Tanıttığı Yıl",
@@ -1781,7 +1879,9 @@ window.GAME_QUESTIONS.world = [
           "2002",
           "2015"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Ürdün'deki Petra'nın 39 metre yüksekliğindeki El-Hazne tapınağı 1812'de yeniden keşfedilmiştir."
@@ -1816,26 +1916,29 @@ window.GAME_QUESTIONS.world = [
           "1924",
           "1935"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Kanalın Toplam Uzunluğu",
         "unit": "km",
         "ranges": [
-          "55 km",
-          "82 km",
-          "115 km",
-          "155 km",
-          "205 km",
-          "265 km",
-          "340 km",
-          "430 km",
-          "540 km",
-          "680 km",
-          "820 km",
-          "960 km"
+          "55",
+          "82",
+          "115",
+          "155",
+          "205",
+          "265",
+          "340",
+          "430",
+          "540",
+          "680",
+          "820",
+          "960"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "1914'te açılan 82 km'lik Panama Kanalı, gemileri Güney Amerika'yı dolaşmaktan kurtararak yolculuğu yaklaşık 13.000 km kısaltır."
@@ -1868,26 +1971,29 @@ window.GAME_QUESTIONS.world = [
           "1956",
           "1973"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Kanalın Toplam Uzunluğu",
         "unit": "km",
         "ranges": [
-          "8 km",
-          "15 km",
-          "22 km",
-          "28 km",
-          "35 km",
-          "42 km",
-          "78 km",
-          "115 km",
-          "155 km",
-          "193 km",
-          "245 km",
-          "310 km"
+          "8",
+          "15",
+          "22",
+          "28",
+          "35",
+          "42",
+          "78",
+          "115",
+          "155",
+          "193",
+          "245",
+          "310"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       }
     ],
     "fact": "Mısır'da 1869'da açılan 193 km uzunluğundaki Süveyş Kanalı, dünya deniz ticaretinin yaklaşık %12'sinin geçtiği kritik bir su yoludur."
@@ -1909,39 +2015,42 @@ window.GAME_QUESTIONS.world = [
         "label": "Yetişkin Erkek Komodo Ejderinin Ulaşabildiği Uzunluk",
         "unit": "metre",
         "ranges": [
-          "1,4 m",
-          "2,0 m",
-          "3,0 m",
-          "4,2 m",
-          "5,6 m",
-          "7,2 m",
-          "9,0 m",
-          "11 m",
-          "13,5 m",
-          "16 m",
-          "20 m",
-          "24 m"
+          "1",
+          "2",
+          "3",
+          "4",
+          "6",
+          "7",
+          "9",
+          "11",
+          "14",
+          "16",
+          "20",
+          "24"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Avının Kokusu İçin Çatal Diliyle Algılayabildiği Mesafe",
         "unit": "km",
         "ranges": [
-          "0,2 km",
-          "0,8 km",
-          "2,0 km",
-          "4,5 km",
-          "8-10 km",
-          "15 km",
-          "22 km",
-          "32 km",
-          "45 km",
-          "60 km",
-          "80 km",
-          "100 km"
+          "0",
+          "1",
+          "2",
+          "5",
+          "9",
+          "15",
+          "22",
+          "32",
+          "45",
+          "60",
+          "80",
+          "100"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "8-10 km"
       }
     ],
     "fact": "Endonezya adalarına özgü Komodo Ejderi 3 metreye kadar uzayabilir ve rüzgar yardımıyla 8–10 km ötedeki leş kokusunu alabilir."
@@ -1963,20 +2072,22 @@ window.GAME_QUESTIONS.world = [
         "label": "Kmer Kralı II. Suryavarman Tarafından İnşa Dönemi",
         "unit": "yüzyıl",
         "ranges": [
-          "MÖ 5. yy",
-          "MÖ 1. yy",
-          "MS 3. yy",
-          "MS 6. yy",
-          "MS 9. yy",
-          "MS 12. yy",
-          "MS 15. yy",
-          "MS 17. yy",
-          "MS 18. yy",
-          "MS 19. yy",
-          "MS 20. yy",
-          "MS 21. yy"
+          "-5",
+          "-1",
+          "3",
+          "6",
+          "9",
+          "12",
+          "15",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Tapınak Kompleksinin Kapladığı Toplam Alan",
@@ -1990,12 +2101,14 @@ window.GAME_QUESTIONS.world = [
           "38",
           "72",
           "115",
-          "162,6",
+          "163",
           "230",
           "320",
           "440"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "exactAnswer": "162,6"
       }
     ],
     "fact": "Kamboçya'daki Angkor Wat 12. yüzyılın başlarında inşa edilmiş olup 162,6 hektarlık alanıyla dünyanın en geniş dini yapısıdır."
@@ -2018,20 +2131,21 @@ window.GAME_QUESTIONS.world = [
         "label": "Yeraltı Çarpıştırıcı Halkanın Çevre Uzunluğu",
         "unit": "km",
         "ranges": [
-          "19 km",
-          "27 km",
-          "38 km",
-          "52 km",
-          "70 km",
-          "92 km",
-          "120 km",
-          "155 km",
-          "200 km",
-          "245 km",
-          "290 km",
-          "335 km"
+          "19",
+          "27",
+          "38",
+          "52",
+          "70",
+          "92",
+          "120",
+          "155",
+          "200",
+          "245",
+          "290",
+          "335"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       },
       {
         "label": "Higgs Bozonunun Keşfinin Duyurulduğu Yıl",
@@ -2050,7 +2164,9 @@ window.GAME_QUESTIONS.world = [
           "2022",
           "2024"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "İsviçre-Fransa sınırında yerin 100 metre altındaki 27 km'lik halka tünelde 2012 yılında Higgs bozonu keşfedilmiştir."
@@ -2072,20 +2188,21 @@ window.GAME_QUESTIONS.world = [
         "label": "Batığın Okyanus Tabanındaki Derinliği",
         "unit": "metre",
         "ranges": [
-          "130 m",
-          "260 m",
-          "390 m",
-          "520 m",
-          "650 m",
-          "1.200 m",
-          "1.900 m",
-          "2.750 m",
-          "3.800 m",
-          "4.950 m",
-          "6.200 m",
-          "7.600 m"
+          "130",
+          "260",
+          "390",
+          "520",
+          "650",
+          "1200",
+          "1900",
+          "2750",
+          "3800",
+          "4950",
+          "6200",
+          "7600"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       },
       {
         "label": "Robert Ballard Ekibinin Batığı Keşfettiği Yıl",
@@ -2104,7 +2221,9 @@ window.GAME_QUESTIONS.world = [
           "2024",
           "2026"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "15 Nisan 1912'de Kuzey Atlantik'te batan Titanic'in enkazı 1985 yılında 3.800 metre derinlikte bulunmuştur."
@@ -2139,7 +2258,9 @@ window.GAME_QUESTIONS.world = [
           "1620",
           "1680"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Orijinal Gutenberg İncili'nden Günümüze Tam veya Kısmi Ulaşan Kopya Sayısı",
@@ -2154,11 +2275,12 @@ window.GAME_QUESTIONS.world = [
           "340",
           "500",
           "750",
-          "1.100",
-          "1.600",
-          "2.100"
+          "1100",
+          "1600",
+          "2100"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Almanya Mainz'da Johannes Gutenberg'in 1455 civarında bastığı yaklaşık 180 kopyadan yalnızca 49'u günümüze ulaşmıştır."
@@ -2178,41 +2300,45 @@ window.GAME_QUESTIONS.world = [
     "bars": [
       {
         "label": "Anıtın İnşasının Başladığı Yaklaşık Dönem",
-        "unit": "MÖ",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 8500",
-          "MÖ 6500",
-          "MÖ 4800",
-          "MÖ 3000",
-          "MÖ 1800",
-          "MÖ 1000",
-          "MÖ 500",
-          "MÖ 100",
-          "MS 150",
-          "MS 450",
-          "MS 800",
-          "MS 1150"
+          "-8500",
+          "-6500",
+          "-4800",
+          "-3000",
+          "-1800",
+          "-1000",
+          "-500",
+          "-100",
+          "150",
+          "450",
+          "800",
+          "1150"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "En Ağır Sarsen Taşının Yaklaşık Ağırlığı",
         "unit": "ton",
         "ranges": [
-          "3 ton",
-          "7 ton",
-          "14 ton",
-          "25-30 ton",
-          "48 ton",
-          "72 ton",
-          "105 ton",
-          "145 ton",
-          "195 ton",
-          "260 ton",
-          "340 ton",
-          "450 ton"
+          "3",
+          "7",
+          "14",
+          "28",
+          "48",
+          "72",
+          "105",
+          "145",
+          "195",
+          "260",
+          "340",
+          "450"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "25-30 ton"
       }
     ],
     "fact": "İngiltere Wiltshire'daki Stonehenge'in temelleri MÖ 3000'e uzanır ve en büyük dikilitaşları yaklaşık 25–30 ton ağırlığındadır."
@@ -2247,7 +2373,8 @@ window.GAME_QUESTIONS.world = [
           "35",
           "40"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       },
       {
         "label": "35 Yıllık Ömründe Yazdığı Toplam Eser Sayısı (Köchel Kataloğu)",
@@ -2262,11 +2389,12 @@ window.GAME_QUESTIONS.world = [
           "460",
           "626",
           "820",
-          "1.050",
-          "1.350",
-          "1.700"
+          "1050",
+          "1350",
+          "1700"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       }
     ],
     "fact": "Avusturya'da doğan Mozart henüz 5 yaşında beste yapmaya başlamış ve 35 yaşına kadar 600'den fazla (626) ölümsüz eser bırakmıştır."
@@ -2288,39 +2416,43 @@ window.GAME_QUESTIONS.world = [
         "label": "Dünyada Günde Tüketilen Tahmini Kahve Fincanı Sayısı",
         "unit": "milyar",
         "ranges": [
-          "1,0",
-          "1,6",
-          "2,25",
-          "3,2",
-          "4,5",
-          "6,2",
-          "8,5",
-          "11,5",
-          "15,5",
-          "21,0",
-          "26",
-          "32"
+          "1.0",
+          "1.6",
+          "2.3",
+          "3.2",
+          "4.5",
+          "6.2",
+          "8.5",
+          "11.5",
+          "15.5",
+          "21.0",
+          "26.0",
+          "32.0"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 1,
+        "exactAnswer": "2,25"
       },
       {
         "label": "Bir Kahve Ağacının İlk Meyvesini Vermeye Başladığı Yaş",
         "unit": "yıl",
         "ranges": [
-          "1 yıl",
-          "2 yıl",
-          "3-4 yıl",
-          "6 yıl",
-          "9 yıl",
-          "12 yıl",
-          "16 yıl",
-          "21 yıl",
-          "27 yıl",
-          "34 yıl",
-          "42 yıl",
-          "52 yıl"
+          "1",
+          "2",
+          "4",
+          "6",
+          "9",
+          "12",
+          "16",
+          "21",
+          "27",
+          "34",
+          "42",
+          "52"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "3-4 yıl"
       }
     ],
     "fact": "Etiyopya yaylalarından dünyaya yayılan kahveden bugün gezegen genelinde her gün 2 milyardan fazla fincan tüketilmektedir."
@@ -2342,39 +2474,42 @@ window.GAME_QUESTIONS.world = [
         "label": "Göçe Katılan Mavi Antilop (Gnu) Sayısı (Yaklaşık)",
         "unit": "milyon",
         "ranges": [
-          "0,35",
-          "0,65",
-          "1,0",
-          "1,5",
-          "2,2",
-          "3,2",
-          "4,5",
-          "6,2",
-          "8,5",
-          "11,5",
-          "15,0",
-          "18"
+          "0.4",
+          "0.7",
+          "1.0",
+          "1.5",
+          "2.2",
+          "3.2",
+          "4.5",
+          "6.2",
+          "8.5",
+          "11.5",
+          "15.0",
+          "18.0"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 1
       },
       {
         "label": "Sürülerin Bir Yılda Kat Ettiği Dairesel Göç Mesafesi",
         "unit": "km",
         "ranges": [
-          "180 km",
-          "380 km",
-          "650 km",
-          "1.000 km",
-          "1.600-1.800 km",
-          "2.500 km",
-          "3.400 km",
-          "4.600 km",
-          "6.200 km",
-          "8.200 km",
-          "10.800 km",
-          "14.000 km"
+          "180",
+          "380",
+          "650",
+          "1000",
+          "1700",
+          "2500",
+          "3400",
+          "4600",
+          "6200",
+          "8200",
+          "10800",
+          "14000"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "1.600-1.800 km"
       }
     ],
     "fact": "Tanzanya ve Kenya arasındaki Serengeti-Masai Mara hattında her yıl yaklaşık 1,5 milyon gnu 1.600 km'yi aşan göç yolculuğu yapar."
@@ -2409,26 +2544,30 @@ window.GAME_QUESTIONS.world = [
           "2001",
           "2008"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Saturn V Roketinin Fırlatma Rampasındaki Boyu",
         "unit": "metre",
         "ranges": [
-          "8 m",
-          "15 m",
-          "23 m",
-          "30 m",
-          "38 m",
-          "55 m",
-          "72 m",
-          "90 m",
-          "110,6 m",
-          "135 m",
-          "165 m",
-          "200 m"
+          "8",
+          "15",
+          "23",
+          "30",
+          "38",
+          "55",
+          "72",
+          "90",
+          "111",
+          "135",
+          "165",
+          "200"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "exactAnswer": "110,6 m"
       }
     ],
     "fact": "20 Temmuz 1969'da Ay'a inen Apollo 11 mürettebatını uzaya taşıyan dev Saturn V roketi 110,6 metre uzunluğundaydı."
@@ -2463,7 +2602,9 @@ window.GAME_QUESTIONS.world = [
           "1978",
           "1985"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Güncel Ticari Seferlerde Ulaşılan Maksimum İşletme Hızı",
@@ -2478,11 +2619,12 @@ window.GAME_QUESTIONS.world = [
           "675",
           "780",
           "900",
-          "1.020",
-          "1.140",
-          "1.260"
+          "1020",
+          "1140",
+          "1260"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "1964'te açılan Japon hızlı tren ağı Shinkansen saatte 320 km hızla çalışır ve yıllık ortalama gecikmesi bir dakikanın altındadır."
@@ -2504,39 +2646,41 @@ window.GAME_QUESTIONS.world = [
         "label": "Kanyonun Toplam Uzunluğu",
         "unit": "km",
         "ranges": [
-          "20 km",
-          "45 km",
-          "65 km",
-          "85 km",
-          "150 km",
-          "230 km",
-          "330 km",
-          "446 km",
-          "590 km",
-          "760 km",
-          "960 km",
-          "1.200 km"
+          "20",
+          "45",
+          "65",
+          "85",
+          "150",
+          "230",
+          "330",
+          "446",
+          "590",
+          "760",
+          "960",
+          "1200"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       },
       {
         "label": "Ulaştığı Maksimum Derinlik",
         "unit": "metre",
         "ranges": [
-          "70 m",
-          "140 m",
-          "210 m",
-          "280 m",
-          "350 m",
-          "650 m",
-          "980 m",
-          "1.380 m",
-          "1.857 m",
-          "2.400 m",
-          "3.050 m",
-          "3.800 m"
+          "70",
+          "140",
+          "210",
+          "280",
+          "350",
+          "650",
+          "980",
+          "1380",
+          "1857",
+          "2400",
+          "3050",
+          "3800"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       }
     ],
     "fact": "ABD Arizona'daki Büyük Kanyon 446 km uzunluğunda ve yer yer 1.857 metre derinliğindedir."
@@ -2556,41 +2700,45 @@ window.GAME_QUESTIONS.world = [
     "bars": [
       {
         "label": "Büyük Vezüv Patlamasının Gerçekleştiği Yıl",
-        "unit": "MS",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 218",
-          "MÖ 73",
-          "MÖ 20",
-          "MS 33",
-          "MS 79",
-          "MS 145",
-          "MS 235",
-          "MS 340",
-          "MS 476",
-          "MS 620",
-          "MS 800",
-          "MS 1050"
+          "-218",
+          "-73",
+          "-20",
+          "33",
+          "79",
+          "145",
+          "235",
+          "340",
+          "476",
+          "620",
+          "800",
+          "1050"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Kenti Örten Volkanik Kül ve Ponza Tabakasının Kalınlığı",
         "unit": "metre",
         "ranges": [
-          "0,5 m",
-          "1,2 m",
-          "2,4 m",
-          "4-6 m",
-          "9 m",
-          "14 m",
-          "20 m",
-          "28 m",
-          "38 m",
-          "50 m",
-          "66 m",
-          "85 m"
+          "0.5",
+          "1.2",
+          "2.4",
+          "5.0",
+          "9.0",
+          "14.0",
+          "20.0",
+          "28.0",
+          "38.0",
+          "50.0",
+          "66.0",
+          "85.0"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 1,
+        "exactAnswer": "4-6 m"
       }
     ],
     "fact": "MS 79 yılında patlayan Vezüv Yanardağı, İtalya'daki Pompeii kentini 4–6 metre kalınlığında kül tabakasıyla kaplayarak yüzyıllarca korumuştur."
@@ -2623,7 +2771,9 @@ window.GAME_QUESTIONS.world = [
           "1924",
           "1940"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Park İçindeki Aktif Gayzer Sayısı (Dünya Gayzerlerinin Yarısından Fazlası)",
@@ -2633,16 +2783,18 @@ window.GAME_QUESTIONS.world = [
           "70",
           "150",
           "280",
-          "500+",
+          "500",
           "780",
-          "1.150",
-          "1.650",
-          "2.300",
-          "3.200",
-          "4.400",
-          "6.000"
+          "1150",
+          "1650",
+          "2300",
+          "3200",
+          "4400",
+          "6000"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "500+"
       }
     ],
     "fact": "1872'de dünyanın ilk milli parkı ilan edilen Yellowstone, 500'den fazla aktif gayzeriyle gezegendeki gayzerlerin yarısından fazlasına sahiptir."
@@ -2675,26 +2827,30 @@ window.GAME_QUESTIONS.world = [
           "1932",
           "1946"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Turnuva Boyunca İzleyicilerin Tükettiği Geleneksel Çilek Miktarı (Yaklaşık)",
         "unit": "ton",
         "ranges": [
-          "2 ton",
-          "6 ton",
-          "13 ton",
-          "22 ton",
-          "28-38 ton",
-          "55 ton",
-          "80 ton",
-          "115 ton",
-          "160 ton",
-          "220 ton",
-          "300 ton",
-          "400 ton"
+          "2",
+          "6",
+          "13",
+          "22",
+          "33",
+          "55",
+          "80",
+          "115",
+          "160",
+          "220",
+          "300",
+          "400"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "28-38 ton"
       }
     ],
     "fact": "1877'den beri Londra'da düzenlenen Wimbledon'da her yıl yaklaşık 28–38 ton taze çilek ve 10.000 litre krema tüketilir."
@@ -2716,39 +2872,41 @@ window.GAME_QUESTIONS.world = [
         "label": "Şelalenin Toplam Genişliği",
         "unit": "metre",
         "ranges": [
-          "40 m",
-          "280 m",
-          "520 m",
-          "820 m",
-          "1.200 m",
-          "1.708 m",
-          "2.300 m",
-          "3.050 m",
-          "4.000 m",
-          "5.200 m",
-          "6.800 m",
-          "8.800 m"
+          "40",
+          "280",
+          "520",
+          "820",
+          "1200",
+          "1708",
+          "2300",
+          "3050",
+          "4000",
+          "5200",
+          "6800",
+          "8800"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0
       },
       {
         "label": "Su Düşüş Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "5 m",
-          "9 m",
-          "12 m",
-          "16 m",
-          "20 m",
-          "24 m",
-          "42 m",
-          "62 m",
-          "84 m",
-          "108 m",
-          "140 m",
-          "180 m"
+          "5",
+          "9",
+          "12",
+          "16",
+          "20",
+          "24",
+          "42",
+          "62",
+          "84",
+          "108",
+          "140",
+          "180"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       }
     ],
     "fact": "Zambiya ve Zimbabve sınırındaki Victoria Şelalesi 1.708 metre genişliği ve 108 metre yüksekliğiyle dünyanın en büyük tek su perdesini oluşturur."
@@ -2772,20 +2930,22 @@ window.GAME_QUESTIONS.world = [
         "label": "Ana Hattın Toplam Uzunluğu",
         "unit": "km",
         "ranges": [
-          "4.800",
-          "6.400",
-          "7.800",
-          "9.289",
-          "11.000",
-          "13.000",
-          "15.500",
-          "18.500",
-          "22.000",
-          "26.000",
-          "31.000",
-          "36.000"
+          "4800",
+          "6400",
+          "7800",
+          "9300",
+          "11000",
+          "13000",
+          "15500",
+          "18500",
+          "22000",
+          "26000",
+          "31000",
+          "36000"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "9.289"
       },
       {
         "label": "Hattın İçinden Geçtiği Saat Dilimi Sayısı",
@@ -2804,7 +2964,8 @@ window.GAME_QUESTIONS.world = [
           "28",
           "32"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "9.289 km'lik Trans-Sibirya Demiryolu 8 farklı saat dilimini geçer ve kesintisiz yolculuk yaklaşık 7 gün sürer."
@@ -2839,26 +3000,30 @@ window.GAME_QUESTIONS.world = [
           "2012",
           "2026"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Tamamlandığında İsa Kulesinin Ulaşacağı Yükseklik (Dünyanın En Yüksek Kilisesi)",
         "unit": "metre",
         "ranges": [
-          "5 m",
-          "30 m",
-          "55 m",
-          "78 m",
-          "102 m",
-          "125 m",
-          "148 m",
-          "172,5 m",
-          "202 m",
-          "238 m",
-          "280 m",
-          "330 m"
+          "5",
+          "30",
+          "55",
+          "78",
+          "102",
+          "125",
+          "148",
+          "173",
+          "202",
+          "238",
+          "280",
+          "330"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "exactAnswer": "172,5 m"
       }
     ],
     "fact": "Barselona'da 1882'de başlanan Sagrada Familia, 172,5 metrelik ana kulesiyle tamamlandığında dünyanın en yüksek kilisesi olacaktır."
@@ -2880,20 +3045,22 @@ window.GAME_QUESTIONS.world = [
         "label": "Madagaskar'da Yaşayan Bitki ve Hayvanların Yaklaşık Yüzde Kaçı Endemiktir (Başka Yerde Yok)?",
         "unit": "%",
         "ranges": [
-          "%15",
-          "%25",
-          "%38",
-          "%52",
-          "%68",
-          "%80-90",
-          "%95",
-          "%97",
-          "%98",
-          "%99",
-          "%99,5",
-          "%100"
+          "15.0",
+          "25.0",
+          "38.0",
+          "52.0",
+          "68.0",
+          "85.0",
+          "95.0",
+          "97.0",
+          "98.0",
+          "99.0",
+          "99.5",
+          "100.0"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 1,
+        "exactAnswer": "%80-90"
       },
       {
         "label": "Adada Tespit Edilen Farklı Lemur Türü Sayısı",
@@ -2903,16 +3070,18 @@ window.GAME_QUESTIONS.world = [
           "15",
           "30",
           "55",
-          "100+",
+          "100",
           "165",
           "250",
           "370",
           "520",
           "720",
-          "1.000",
-          "1.400"
+          "1000",
+          "1400"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "100+"
       }
     ],
     "fact": "Madagaskar milyonlarca yıl anakaradan kopuk kaldığı için canlı türlerinin %80–90'ı ve 100'den fazla lemur türü yalnızca burada yaşar."
@@ -2947,26 +3116,29 @@ window.GAME_QUESTIONS.world = [
           "1936",
           "1948"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Yarışın 21 Etapta Kat Ettiği Ortalama Toplam Mesafe",
         "unit": "km",
         "ranges": [
-          "2.800 km",
-          "3.500 km",
-          "4.350 km",
-          "5.400 km",
-          "6.700 km",
-          "8.300 km",
-          "10.200 km",
-          "12.500 km",
-          "15.500 km",
-          "18.500 km",
-          "21.500 km",
-          "24.500 km"
+          "2800",
+          "3500",
+          "4350",
+          "5400",
+          "6700",
+          "8300",
+          "10200",
+          "12500",
+          "15500",
+          "18500",
+          "21500",
+          "24500"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "1903'ten beri koşulan Tour de France'ta bisikletçiler 3 haftada Alpler ve Pireneler dahil yaklaşık 3.500 km pedal çevirir."
@@ -2988,39 +3160,42 @@ window.GAME_QUESTIONS.world = [
         "label": "Ülkedeki Konutların Isıtılmasında Jeotermal Enerjinin Payı",
         "unit": "%",
         "ranges": [
-          "%12",
-          "%24",
-          "%38",
-          "%52",
-          "%66",
-          "%78",
-          "%89-90",
-          "%94",
-          "%96",
-          "%98",
-          "%99",
-          "%100"
+          "12",
+          "24",
+          "38",
+          "52",
+          "66",
+          "78",
+          "90",
+          "94",
+          "96",
+          "98",
+          "99",
+          "100"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "exactAnswer": "%89-90"
       },
       {
         "label": "İzlanda'nın Toplam Nüfusu (Yaklaşık)",
         "unit": "kişi",
         "ranges": [
-          "220.000",
-          "390.000",
-          "650.000",
-          "1.050.000",
-          "1.650.000",
-          "2.500.000",
-          "3.800.000",
-          "5.600.000",
-          "8.200.000",
-          "12.000.000",
-          "15.800.000",
-          "19.600.000"
+          "220000",
+          "390000",
+          "650000",
+          "1050000",
+          "1650000",
+          "2500000",
+          "3800000",
+          "5600000",
+          "8200000",
+          "12000000",
+          "15800000",
+          "19600000"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "Yaklaşık 390.000 nüfuslu İzlanda, evlerinin %90'a yakınını yeraltındaki volkanik sıcak sularla (jeotermal enerji) ısıtır."
@@ -3055,26 +3230,28 @@ window.GAME_QUESTIONS.world = [
           "450",
           "550"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       },
       {
         "label": "Piramidin Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "2 m",
-          "4 m",
-          "5 m",
-          "6 m",
-          "7 m",
-          "9 m",
-          "10 m",
-          "16 m",
-          "22 m",
-          "30 m",
-          "42 m",
-          "58 m"
+          "2",
+          "4",
+          "5",
+          "6",
+          "7",
+          "9",
+          "10",
+          "16",
+          "22",
+          "30",
+          "42",
+          "58"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       }
     ],
     "fact": "Meksika Yucatan'daki 30 metrelik El Castillo piramidinin her yüzünde 91 basamak bulunur; tepe platformuyla toplam 365 gün eder."
@@ -3096,39 +3273,42 @@ window.GAME_QUESTIONS.world = [
         "label": "Penguenlerin Suda Avlanırken Ulaşabildiği Maksimum Dalış Derinliği (İmparator Penguen)",
         "unit": "metre",
         "ranges": [
-          "85 m",
-          "160 m",
-          "270 m",
-          "400 m",
-          "535 m",
-          "720 m",
-          "960 m",
-          "1.280 m",
-          "1.700 m",
-          "2.250 m",
-          "3.000 m",
-          "3.750 m"
+          "85",
+          "160",
+          "270",
+          "400",
+          "535",
+          "720",
+          "960",
+          "1280",
+          "1700",
+          "2250",
+          "3000",
+          "3750"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       },
       {
         "label": "Su Altında Tek Nefeste Kalabildikleri Rekor Süre",
         "unit": "dakika",
         "ranges": [
-          "2 dk",
-          "5 dk",
-          "9 dk",
-          "15 dk",
-          "22-27 dk",
-          "38 dk",
-          "52 dk",
-          "70 dk",
-          "95 dk",
-          "125 dk",
-          "165 dk",
-          "220 dk"
+          "2",
+          "5",
+          "9",
+          "15",
+          "25",
+          "38",
+          "52",
+          "70",
+          "95",
+          "125",
+          "165",
+          "220"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "22-27 dk"
       }
     ],
     "fact": "Arjantin Punta Tombo'da yüz binlerce Macellan pengueni ürer; en büyük tür olan İmparator penguenler ise 535 metreye dalıp 20 dakikadan fazla nefes tutabilir."
@@ -3163,7 +3343,9 @@ window.GAME_QUESTIONS.world = [
           "1987",
           "1995"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "İlk Ticari Mikroişlemcinin (Intel 4004) Çıktığı Yıl",
@@ -3182,7 +3364,9 @@ window.GAME_QUESTIONS.world = [
           "2013",
           "2019"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Kaliforniya'daki Silikon Vadisi adını yarı iletken çiplerde kullanılan silisyumdan alır; ilk mikroişlemci Intel 4004 1971'de piyasaya sürüldü."
@@ -3204,39 +3388,42 @@ window.GAME_QUESTIONS.world = [
         "label": "Kivi Kuşunun Yumurtası Kendi Vücut Ağırlığının Yüzde Kaçına Ulaşır? (Kuşlar Arasında Rekor)",
         "unit": "%",
         "ranges": [
-          "%2",
-          "%5",
-          "%9",
-          "%14",
-          "%20",
-          "%28",
-          "%38",
-          "%50",
-          "%62",
-          "%75",
-          "%88",
-          "%100"
+          "2",
+          "5",
+          "9",
+          "14",
+          "20",
+          "28",
+          "38",
+          "50",
+          "62",
+          "75",
+          "88",
+          "100"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       },
       {
         "label": "Yetişkin Bir Kivi Kuşunun Doğadaki Ortalama Yaşam Süresi",
         "unit": "yıl",
         "ranges": [
-          "3 yıl",
-          "6 yıl",
-          "10 yıl",
-          "15 yıl",
-          "25-35 yıl",
-          "55 yıl",
-          "75 yıl",
-          "100 yıl",
-          "130 yıl",
-          "165 yıl",
-          "210 yıl",
-          "260 yıl"
+          "3",
+          "6",
+          "10",
+          "15",
+          "30",
+          "55",
+          "75",
+          "100",
+          "130",
+          "165",
+          "210",
+          "260"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "25-35 yıl"
       }
     ],
     "fact": "Yeni Zelanda'nın ulusal simgesi Kivi kuşunun yumurtası kendi ağırlığının %20'sine ulaşır; ülkede insan sayısının yaklaşık 5 katı koyun yaşar."
@@ -3259,39 +3446,41 @@ window.GAME_QUESTIONS.world = [
         "label": "Deponun İçinde Saklandığı Sabit Sıcaklık",
         "unit": "°C",
         "ranges": [
-          "-60 °C",
-          "-45 °C",
-          "-32 °C",
-          "-18 °C",
-          "-8 °C",
-          "-2 °C",
-          "0 °C",
-          "+4 °C",
-          "+10 °C",
-          "+16 °C",
-          "+22 °C",
-          "+28 °C"
+          "-60",
+          "-45",
+          "-32",
+          "-18",
+          "-8",
+          "-2",
+          "0",
+          "4",
+          "10",
+          "16",
+          "22",
+          "28"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0
       },
       {
         "label": "Depoda Saklanan Farklı Tohum Örneği Sayısı (Yaklaşık)",
         "unit": "milyon",
         "ranges": [
-          "0,5",
-          "0,85",
-          "1,3",
-          "2,0",
-          "3,0",
-          "4,5",
-          "6,5",
-          "9,0",
-          "12,5",
-          "17,0",
-          "22",
-          "26"
+          "0.5",
+          "0.9",
+          "1.3",
+          "2.0",
+          "3.0",
+          "4.5",
+          "6.5",
+          "9.0",
+          "12.5",
+          "17.0",
+          "22.0",
+          "26.0"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 1
       }
     ],
     "fact": "Norveç'in Arktik Svalbard adasında 2008'de açılan tohum deposu -18 °C'de 1,3 milyondan fazla tohum örneğini korur."
@@ -3326,26 +3515,29 @@ window.GAME_QUESTIONS.world = [
           "1978",
           "1983"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Gagarin'in Dünya Etrafındaki İlk Uzay Uçuşunun Süresi",
         "unit": "dakika",
         "ranges": [
-          "4 dk",
-          "6 dk",
-          "9 dk",
-          "12 dk",
-          "14 dk",
-          "17 dk",
-          "19 dk",
-          "22 dk",
-          "45 dk",
-          "72 dk",
-          "108 dk",
-          "160 dk"
+          "4",
+          "6",
+          "9",
+          "12",
+          "14",
+          "17",
+          "19",
+          "22",
+          "45",
+          "72",
+          "108",
+          "160"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0
       }
     ],
     "fact": "Kazakistan'daki Baykonur Uzay Üssü'nden 12 Nisan 1961'de fırlatılan Yuri Gagarin, Dünya etrafında 108 dakikalık bir tur atmıştır."
@@ -3367,39 +3559,41 @@ window.GAME_QUESTIONS.world = [
         "label": "Tuz Düzlüğünün Yüzölçümü",
         "unit": "km²",
         "ranges": [
-          "4.500",
-          "7.200",
-          "10.582",
-          "15.000",
-          "21.000",
-          "29.000",
-          "40.000",
-          "55.000",
-          "75.000",
-          "100.000",
-          "125.000",
-          "150.000"
+          "4500",
+          "7200",
+          "10582",
+          "15000",
+          "21000",
+          "29000",
+          "40000",
+          "55000",
+          "75000",
+          "100000",
+          "125000",
+          "150000"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Deniz Seviyesinden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "130 m",
-          "270 m",
-          "400 m",
-          "530 m",
-          "670 m",
-          "800 m",
-          "1.350 m",
-          "1.950 m",
-          "2.600 m",
-          "3.150 m",
-          "3.656 m",
-          "4.200 m"
+          "130",
+          "270",
+          "400",
+          "530",
+          "670",
+          "800",
+          "1350",
+          "1950",
+          "2600",
+          "3150",
+          "3656",
+          "4200"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0
       }
     ],
     "fact": "Bolivya'da 3.656 metre rakımda yer alan 10.582 km²'lik Salar de Uyuni aynı zamanda dünyanın en büyük lityum rezervlerinden birini barındırır."
@@ -3421,39 +3615,41 @@ window.GAME_QUESTIONS.world = [
         "label": "Su Yüzeyinin Deniz Seviyesinden Alçaklığı",
         "unit": "metre",
         "ranges": [
-          "-2.600 m",
-          "-2.050 m",
-          "-1.620 m",
-          "-1.280 m",
-          "-1.000 m",
-          "-780 m",
-          "-590 m",
-          "-430 m",
-          "-290 m",
-          "-190 m",
-          "-110 m",
-          "-45 m"
+          "-2600",
+          "-2050",
+          "-1620",
+          "-1280",
+          "-1000",
+          "-780",
+          "-590",
+          "-430",
+          "-290",
+          "-190",
+          "-110",
+          "-45"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       },
       {
         "label": "Suyun Tuzluluk Oranı (Okyanusların ~9 Katı)",
         "unit": "%",
         "ranges": [
-          "%16",
-          "%24",
-          "%34",
-          "%45",
-          "%56",
-          "%67",
-          "%76",
-          "%84",
-          "%91",
-          "%98",
-          "%99",
-          "%100"
+          "16",
+          "24",
+          "34",
+          "45",
+          "56",
+          "67",
+          "76",
+          "84",
+          "91",
+          "98",
+          "99",
+          "100"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Ürdün, Filistin ve İsrail arasındaki Ölü Deniz, deniz seviyesinden yaklaşık 430 metre aşağıda olup %34 tuzluluk oranına sahiptir."
@@ -3476,19 +3672,21 @@ window.GAME_QUESTIONS.world = [
         "unit": "asker",
         "ranges": [
           "500",
-          "1.200",
-          "2.500",
-          "4.500",
-          "8.000+",
-          "13.000",
-          "20.000",
-          "30.000",
-          "45.000",
-          "65.000",
-          "95.000",
-          "140.000"
+          "1200",
+          "2500",
+          "4500",
+          "8000",
+          "13000",
+          "20000",
+          "30000",
+          "45000",
+          "65000",
+          "95000",
+          "140000"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "8.000+"
       },
       {
         "label": "Çiftçilerin Kuyu Kazarken Orduyu Tesadüfen Bulduğu Yıl",
@@ -3507,7 +3705,9 @@ window.GAME_QUESTIONS.world = [
           "2024",
           "2026"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Xi'an yakınlarında 1974'te tesadüfen bulunan ve her birinin yüz ifadesi farklı olan 8.000'den fazla toprak asker MÖ 210 civarında yapılmıştır."
@@ -3543,26 +3743,31 @@ window.GAME_QUESTIONS.world = [
           "1878",
           "1896"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Galapagos Dev Kaplumbağalarının Ulaşabildiği Yaşam Süresi",
         "unit": "yıl",
         "ranges": [
-          "35 yıl",
-          "60 yıl",
-          "90 yıl",
-          "125 yıl",
-          "170+ yıl",
-          "230 yıl",
-          "310 yıl",
-          "410 yıl",
-          "540 yıl",
-          "700 yıl",
-          "900 yıl",
-          "1.200 yıl"
+          "35",
+          "60",
+          "90",
+          "125",
+          "170",
+          "230",
+          "310",
+          "410",
+          "540",
+          "700",
+          "900",
+          "1200"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true,
+        "exactAnswer": "170+ yıl"
       }
     ],
     "fact": "Ekvador açıklarındaki Galapagos Adaları'nı 1835'te inceleyen Darwin'in adalarında dev kaplumbağalar 170 yıldan fazla yaşayabilir."
@@ -3584,39 +3789,41 @@ window.GAME_QUESTIONS.world = [
         "label": "Barajın Kurulu Elektrik Gücü",
         "unit": "GW",
         "ranges": [
-          "0,7 GW",
-          "1,1 GW",
-          "1,6 GW",
-          "2 GW",
-          "2,5 GW",
-          "5,5 GW",
-          "9,5 GW",
-          "14,5 GW",
-          "22,5 GW",
-          "33 GW",
-          "46 GW",
-          "62 GW"
+          "0.7",
+          "1.1",
+          "1.6",
+          "2.0",
+          "2.5",
+          "5.5",
+          "9.5",
+          "14.5",
+          "22.5",
+          "33.0",
+          "46.0",
+          "62.0"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 1
       },
       {
         "label": "Beton Baraj Gövdesinin Uzunluğu",
         "unit": "metre",
         "ranges": [
-          "60 m",
-          "420 m",
-          "780 m",
-          "1.200 m",
-          "1.700 m",
-          "2.335 m",
-          "3.100 m",
-          "4.050 m",
-          "5.200 m",
-          "6.600 m",
-          "8.400 m",
-          "10.600 m"
+          "60",
+          "420",
+          "780",
+          "1200",
+          "1700",
+          "2335",
+          "3100",
+          "4050",
+          "5200",
+          "6600",
+          "8400",
+          "10600"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0
       }
     ],
     "fact": "Çin'deki Yangtze Nehri üzerinde 2.335 metre uzunluğundaki Üç Boğaz Barajı 22,5 GW kapasiteyle dünyanın en büyük enerji santralidir."
@@ -3641,39 +3848,42 @@ window.GAME_QUESTIONS.world = [
         "label": "Yetişkin Bir Mavi Balinanın Ulaşabildiği Maksimum Uzunluk",
         "unit": "metre",
         "ranges": [
-          "10 m",
-          "15 m",
-          "20 m",
-          "25 m",
-          "30-33 m",
-          "40 m",
-          "50 m",
-          "62 m",
-          "76 m",
-          "92 m",
-          "112 m",
-          "135 m"
+          "10",
+          "15",
+          "20",
+          "25",
+          "32",
+          "40",
+          "50",
+          "62",
+          "76",
+          "92",
+          "112",
+          "135"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "30-33 m"
       },
       {
         "label": "Mavi Balinanın Kalbinin Yaklaşık Ağırlığı",
         "unit": "kg",
         "ranges": [
-          "4 kg",
-          "7 kg",
-          "9 kg",
-          "12 kg",
-          "15 kg",
-          "45 kg",
-          "95 kg",
-          "180 kg",
-          "320 kg",
-          "550 kg",
-          "900 kg",
-          "1.450 kg"
+          "4",
+          "7",
+          "9",
+          "12",
+          "15",
+          "45",
+          "95",
+          "180",
+          "320",
+          "550",
+          "900",
+          "1450"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       }
     ],
     "fact": "30 metreyi aşan boyu ve 180 tonu bulan ağırlığıyla Mavi Balina'nın kalbi yaklaşık 180 kg ağırlığındadır ve dakikada yalnızca birkaç kez atar."
@@ -3695,20 +3905,22 @@ window.GAME_QUESTIONS.world = [
         "label": "Nasrî Hanedanı Tarafından Ana Sarayın İnşasının Başladığı Yüzyıl",
         "unit": "yüzyıl",
         "ranges": [
-          "MS 5. yy",
-          "MS 7. yy",
-          "MS 9. yy",
-          "MS 11. yy",
-          "MS 13. yy",
-          "MS 15. yy",
-          "MS 16. yy",
-          "MS 17. yy",
-          "MS 18. yy",
-          "MS 19. yy",
-          "MS 20. yy",
-          "MS 21. yy"
+          "5",
+          "7",
+          "9",
+          "11",
+          "13",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Ünlü Aslanlı Avlu'daki Mermer Çeşmeyi Taşıyan Aslan Heykeli Sayısı",
@@ -3727,7 +3939,8 @@ window.GAME_QUESTIONS.world = [
           "64",
           "76"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "İspanya Granada'daki Elhamra Sarayı 13. yüzyılda inşa edilmeye başlanmış olup Aslanlı Avlu'da 12 mermer aslan heykeli yer alır."
@@ -3760,26 +3973,29 @@ window.GAME_QUESTIONS.world = [
           "1909",
           "1914"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "İlk Uçuşun Sürdüğü Toplam Zaman (37 Metre Mesafe)",
         "unit": "saniye",
         "ranges": [
-          "3 sn",
-          "7 sn",
-          "12 sn",
-          "20 sn",
-          "32 sn",
-          "50 sn",
-          "75 sn",
-          "110 sn",
-          "160 sn",
-          "240 sn",
-          "360 sn",
-          "540 sn"
+          "3",
+          "7",
+          "12",
+          "20",
+          "32",
+          "50",
+          "75",
+          "110",
+          "160",
+          "240",
+          "360",
+          "540"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "17 Aralık 1903'te Orville Wright'ın gerçekleştirdiği ilk uçuş yalnızca 12 saniye sürdü ve 37 metre (bir Boeing 747'nin kanat açıklığından kısa) ilerledi."
@@ -3801,20 +4017,22 @@ window.GAME_QUESTIONS.world = [
         "label": "Uhuru Zirvesinin Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "4.600 m",
-          "5.250 m",
-          "5.895 m",
-          "6.500 m",
-          "7.150 m",
-          "7.850 m",
-          "8.600 m",
-          "9.400 m",
-          "10.300 m",
-          "11.300 m",
-          "12.300 m",
-          "13.300 m"
+          "4600",
+          "5250",
+          "5900",
+          "6500",
+          "7150",
+          "7850",
+          "8600",
+          "9400",
+          "10300",
+          "11300",
+          "12300",
+          "13300"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "5.895 m"
       },
       {
         "label": "Ekvatora Yakın Olmasına Rağmen Zirvedeki Buzulların Tahmini Yaşı",
@@ -3822,18 +4040,19 @@ window.GAME_QUESTIONS.world = [
         "ranges": [
           "200",
           "400",
-          "1.200",
-          "2.800",
-          "5.500",
-          "11.700",
-          "22.000",
-          "40.000",
-          "75.000",
-          "140.000",
-          "260.000",
-          "500.000"
+          "1200",
+          "2800",
+          "5500",
+          "11700",
+          "22000",
+          "40000",
+          "75000",
+          "140000",
+          "260000",
+          "500000"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0
       }
     ],
     "fact": "Tanzanya'daki 5.895 metrelik Kilimanjaro'nun zirvesindeki 11.700 yıllık buzullar küresel ısınma nedeniyle hızla erimektedir."
@@ -3851,41 +4070,45 @@ window.GAME_QUESTIONS.world = [
     "bars": [
       {
         "label": "I. Darius Tarafından Kurulduğu Yaklaşık Yıl",
-        "unit": "MÖ",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 2200",
-          "MÖ 1600",
-          "MÖ 1150",
-          "MÖ 800",
-          "MÖ 518",
-          "MÖ 330",
-          "MÖ 180",
-          "MÖ 40",
-          "MS 120",
-          "MS 320",
-          "MS 550",
-          "MS 800"
+          "-2200",
+          "-1600",
+          "-1150",
+          "-800",
+          "-518",
+          "-330",
+          "-180",
+          "-40",
+          "120",
+          "320",
+          "550",
+          "800"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Büyük İskender'in Persepolis'i Ele Geçirip Yaktığı Yıl",
-        "unit": "MÖ",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 900",
-          "MÖ 720",
-          "MÖ 580",
-          "MÖ 460",
-          "MÖ 330",
-          "MÖ 210",
-          "MÖ 100",
-          "MS 10",
-          "MS 140",
-          "MS 300",
-          "MS 480",
-          "MS 680"
+          "-900",
+          "-720",
+          "-580",
+          "-460",
+          "-330",
+          "-210",
+          "-100",
+          "10",
+          "140",
+          "300",
+          "480",
+          "680"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "İran Şiraz yakınlarındaki Persepolis MÖ 518'de I. Darius tarafından kurulmuş ve MÖ 330'da Büyük İskender tarafından yakılmıştır."
@@ -3910,7 +4133,7 @@ window.GAME_QUESTIONS.world = [
           "70",
           "85",
           "100",
-          "115-120",
+          "118",
           "138",
           "158",
           "180",
@@ -3919,26 +4142,29 @@ window.GAME_QUESTIONS.world = [
           "270",
           "310"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "115-120"
       },
       {
         "label": "Sıfırdan 100 km/sa Hıza Çıkma Süresi",
         "unit": "saniye",
         "ranges": [
-          "1,0 sn",
-          "2,0 sn",
-          "3,0 sn",
-          "4,5 sn",
-          "6,5 sn",
-          "9,0 sn",
-          "12 sn",
-          "16 sn",
-          "21 sn",
-          "28 sn",
-          "37 sn",
-          "50 sn"
+          "1",
+          "2",
+          "3",
+          "5",
+          "7",
+          "9",
+          "12",
+          "16",
+          "21",
+          "28",
+          "37",
+          "50"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Namibya ve Doğu Afrika savanlarında yaşayan çitalar 0'dan 100 km/sa hıza sadece 3 saniyede çıkarak çoğu süper spor otomobili geride bırakır."
@@ -3973,7 +4199,9 @@ window.GAME_QUESTIONS.world = [
           "1910",
           "1945"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Ana Tarihi Salonun Seyirci Kapasitesi",
@@ -3986,13 +4214,14 @@ window.GAME_QUESTIONS.world = [
           "375",
           "450",
           "800",
-          "1.200",
-          "1.740",
-          "2.400",
-          "3.200",
-          "4.300"
+          "1200",
+          "1740",
+          "2400",
+          "3200",
+          "4300"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       }
     ],
     "fact": "Moskova'da 1776'da kurulan Bolşoy Tiyatrosu'nun 6 katlı tarihi ana salonu yaklaşık 1.740 koltuk kapasitelidir."
@@ -4014,20 +4243,21 @@ window.GAME_QUESTIONS.world = [
         "label": "En Yüksek Direğinin Zemin Seviyesinden Yüksekliği (Eyfel'den Uzun)",
         "unit": "metre",
         "ranges": [
-          "35 m",
-          "70 m",
-          "105 m",
-          "140 m",
-          "190 m",
-          "240 m",
-          "290 m",
-          "343 m",
-          "405 m",
-          "475 m",
-          "560 m",
-          "660 m"
+          "35",
+          "70",
+          "105",
+          "140",
+          "190",
+          "240",
+          "290",
+          "343",
+          "405",
+          "475",
+          "560",
+          "660"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       },
       {
         "label": "Trafiğe Açıldığı Yıl",
@@ -4046,7 +4276,9 @@ window.GAME_QUESTIONS.world = [
           "2024",
           "2026"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Güney Fransa'da 2004'te açılan 2.460 metre uzunluğundaki Millau Viyadüğü, 343 metrelik direğiyle Eyfel Kulesi'ni aşar."
@@ -4072,33 +4304,36 @@ window.GAME_QUESTIONS.world = [
           "570",
           "710",
           "860",
-          "1.000",
-          "3.000",
-          "6.500",
-          "12.000",
-          "25.000",
-          "45.000"
+          "1000",
+          "3000",
+          "6500",
+          "12000",
+          "25000",
+          "45000"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0
       },
       {
         "label": "Aile Koleksiyonlarında Korunan Tarihi El Yazması Sayısı (Yaklaşık)",
         "unit": "eser",
         "ranges": [
-          "8.000",
-          "25.000",
-          "65.000",
-          "150.000",
-          "300.000+",
-          "550.000",
-          "900.000",
-          "1.400.000",
-          "2.100.000",
-          "3.200.000",
-          "4.800.000",
-          "7.000.000"
+          "8000",
+          "25000",
+          "65000",
+          "150000",
+          "300000",
+          "550000",
+          "900000",
+          "1400000",
+          "2100000",
+          "3200000",
+          "4800000",
+          "7000000"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "300.000+"
       }
     ],
     "fact": "Mali'deki Timbuktu 15–16. yüzyıllarda 25.000 öğrencili medreseleri ve 300.000'den fazla astronomi, tıp ve hukuk yazmasıyla parlamıştır."
@@ -4119,39 +4354,42 @@ window.GAME_QUESTIONS.world = [
         "label": "Üçgenin Yaklaşık Yüzölçümü",
         "unit": "milyon km²",
         "ranges": [
-          "0,15",
-          "0,4",
-          "0,8",
-          "1,3-1,5",
-          "2,4",
-          "3,8",
-          "5,8",
-          "8,5",
-          "12,5",
-          "18,0",
-          "26,0",
-          "38,0"
+          "0.2",
+          "0.4",
+          "0.8",
+          "1.4",
+          "2.4",
+          "3.8",
+          "5.8",
+          "8.5",
+          "12.5",
+          "18.0",
+          "26.0",
+          "38.0"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 1,
+        "exactAnswer": "1,3-1,5"
       },
       {
         "label": "Bölgedeki En Derin Okyanus Çukurunun Maksimum Derinliği",
         "unit": "metre",
         "ranges": [
-          "560 m",
-          "1.120 m",
-          "1.680 m",
-          "2.240 m",
-          "2.800 m",
-          "4.200 m",
-          "5.600 m",
-          "7.000 m",
-          "8.376 m",
-          "9.800 m",
-          "11.200 m",
-          "12.800 m"
+          "560",
+          "1120",
+          "1680",
+          "2240",
+          "2800",
+          "4200",
+          "5600",
+          "7000",
+          "8376",
+          "9800",
+          "11200",
+          "12800"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       }
     ],
     "fact": "Kuzey Atlantik'teki bu yoğun deniz-hava trafiği bölgesinde Atlantik'in en derin noktası olan 8.376 metrelik Porto Riko Çukuru yer alır."
@@ -4177,7 +4415,7 @@ window.GAME_QUESTIONS.world = [
           "1210",
           "1295",
           "1365",
-          "1420-1428",
+          "1424",
           "1492",
           "1555",
           "1620",
@@ -4186,26 +4424,30 @@ window.GAME_QUESTIONS.world = [
           "1830",
           "1900"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true,
+        "exactAnswer": "1420-1428"
       },
       {
         "label": "Uluğ Bey'in Hesapladığı Yıldız Yılı Uzunluğunun Modern Ölçümden Sapma Hatası",
         "unit": "saniye",
         "ranges": [
-          "2 sn",
-          "15 sn",
-          "58 sn",
-          "3 dk",
-          "9 dk",
-          "22 dk",
-          "50 dk",
-          "2 saat",
-          "5 saat",
-          "12 saat",
-          "1 gün",
-          "3 gün"
+          "2",
+          "15",
+          "58",
+          "180",
+          "540",
+          "1320",
+          "3000",
+          "7200",
+          "18000",
+          "43200",
+          "86400",
+          "259200"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Özbekistan Semerkant'taki 1420'ler yapımı rasathanede Uluğ Bey, Dünya'nın Güneş etrafındaki dönüş süresini teleskopsuz sadece 58 saniye hatayla hesaplamıştır."
@@ -4227,39 +4469,42 @@ window.GAME_QUESTIONS.world = [
         "label": "Barajı Paylaşan Küçük Ülkenin Elektrik İhtiyacının Yüzde Kaçını Karşılar?",
         "unit": "%",
         "ranges": [
-          "%12",
-          "%25",
-          "%40",
-          "%55",
-          "%70",
-          "%85-90",
-          "%95",
-          "%97",
-          "%98",
-          "%99",
-          "%99,5",
-          "%100"
+          "12.0",
+          "25.0",
+          "40.0",
+          "55.0",
+          "70.0",
+          "87.5",
+          "95.0",
+          "97.0",
+          "98.0",
+          "99.0",
+          "99.5",
+          "100.0"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 1,
+        "exactAnswer": "%85-90"
       },
       {
         "label": "Barajın İnşaatında Kullanılan Beton Miktarı (Eyfel Kulesi Demirine Eşdeğer 380 Kat Çelik)",
         "unit": "milyon m³",
         "ranges": [
-          "0,9",
-          "1,5",
-          "3,5",
-          "6,2",
-          "9,2",
-          "12,3",
-          "17,5",
-          "24,5",
-          "34,0",
-          "46,0",
-          "62,0",
-          "85,0"
+          "0.9",
+          "1.5",
+          "3.5",
+          "6.2",
+          "9.2",
+          "12.3",
+          "17.5",
+          "24.5",
+          "34.0",
+          "46.0",
+          "62.0",
+          "85.0"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 1
       }
     ],
     "fact": "1984'te üretime başlayan İtaipu Barajı 12,3 milyon m³ betonla inşa edilmiş olup Paraguay'ın elektriğinin yaklaşık %85–90'ını sağlar."
@@ -4292,26 +4537,29 @@ window.GAME_QUESTIONS.world = [
           "1986",
           "1994"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Altın Palmiye Heykelciğinde Kullanılan 18 Ayar Altın Ağırlığı",
         "unit": "gram",
         "ranges": [
-          "42 g",
-          "75 g",
-          "118 g",
-          "180 g",
-          "260 g",
-          "370 g",
-          "520 g",
-          "720 g",
-          "1.000 g",
-          "1.400 g",
-          "2.000 g",
-          "2.600 g"
+          "42",
+          "75",
+          "118",
+          "180",
+          "260",
+          "370",
+          "520",
+          "720",
+          "1000",
+          "1400",
+          "2000",
+          "2600"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Güney Fransa'da 1946'da ilk kez düzenlenen Cannes Film Festivali'nin Altın Palmiye ödülü 118 gram 18 ayar altından el işçiliğiyle üretilir."
@@ -4333,39 +4581,43 @@ window.GAME_QUESTIONS.world = [
         "label": "İskenderiye Feneri'nin Tahmini Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "28 m",
-          "48 m",
-          "72 m",
-          "100-115 m",
-          "150 m",
-          "195 m",
-          "250 m",
-          "320 m",
-          "400 m",
-          "500 m",
-          "620 m",
-          "760 m"
+          "28",
+          "48",
+          "72",
+          "108",
+          "150",
+          "195",
+          "250",
+          "320",
+          "400",
+          "500",
+          "620",
+          "760"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "100-115 m"
       },
       {
         "label": "Eratosthenes'in İskenderiye'de Dünya'nın Çevresini Hesapladığı Yaklaşık Dönem",
-        "unit": "MÖ",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 1200",
-          "MÖ 850",
-          "MÖ 580",
-          "MÖ 400",
-          "MÖ 240",
-          "MÖ 80",
-          "MS 90",
-          "MS 280",
-          "MS 500",
-          "MS 760",
-          "MS 1050",
-          "MS 1400"
+          "-1200",
+          "-850",
+          "-580",
+          "-400",
+          "-240",
+          "-80",
+          "90",
+          "280",
+          "500",
+          "760",
+          "1050",
+          "1400"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Mısır İskenderiye'de MÖ 240 civarında kütüphane başkanı Eratosthenes, yalnızca güneş gölgelerini ölçerek Dünya'nın çevresini %2'den az hatayla hesapladı."
@@ -4387,39 +4639,42 @@ window.GAME_QUESTIONS.world = [
         "label": "Hint Okyanusu'nun En Derin Noktası (Java / Sunda Çukuru)",
         "unit": "metre",
         "ranges": [
-          "400 m",
-          "800 m",
-          "1.200 m",
-          "1.600 m",
-          "2.000 m",
-          "2.400 m",
-          "2.800 m",
-          "4.000 m",
-          "5.200 m",
-          "6.200 m",
-          "7.290 m",
-          "8.500 m"
+          "400",
+          "800",
+          "1200",
+          "1600",
+          "2000",
+          "2400",
+          "2800",
+          "4000",
+          "5200",
+          "6200",
+          "7300",
+          "8500"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0,
+        "exactAnswer": "7.290 m"
       },
       {
         "label": "Dünya Okyanus Yüzeyinin Yüzde Kaçını Oluşturur?",
         "unit": "%",
         "ranges": [
-          "%9",
-          "%14",
-          "%20",
-          "%28",
-          "%37",
-          "%47",
-          "%58",
-          "%69",
-          "%79",
-          "%88",
-          "%96",
-          "%100"
+          "9",
+          "14",
+          "20",
+          "28",
+          "37",
+          "47",
+          "58",
+          "69",
+          "79",
+          "88",
+          "96",
+          "100"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Dünya okyanus alanının yaklaşık %20'sini oluşturan Hint Okyanusu, Java Çukuru'nda 7.290 metre derinliğe iner."
@@ -4452,26 +4707,30 @@ window.GAME_QUESTIONS.world = [
           "1999",
           "2008"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Başkent Havalimanı'nda Her Yıl Satılan Çikolata Miktarı (Dünya Rekoru)",
         "unit": "ton",
         "ranges": [
-          "40 ton",
-          "120 ton",
-          "260 ton",
-          "480 ton",
-          "800+ ton",
-          "1.350 ton",
-          "2.100 ton",
-          "3.200 ton",
-          "4.800 ton",
-          "7.000 ton",
-          "10.000 ton",
-          "14.500 ton"
+          "40",
+          "120",
+          "260",
+          "480",
+          "800",
+          "1350",
+          "2100",
+          "3200",
+          "4800",
+          "7000",
+          "10000",
+          "14500"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "800+ ton"
       }
     ],
     "fact": "1912'de Belçika'da icat edilen pralin çikolatadan yalnızca Brüksel Havalimanı'nda yılda 800 tondan fazla (dakikada ~1,5 kg) satılır."
@@ -4506,26 +4765,29 @@ window.GAME_QUESTIONS.world = [
           "1588",
           "1642"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Burnun Denizden Yükselen Sarp Kayalık Falez Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "35 m",
-          "70 m",
-          "115 m",
-          "170 m",
-          "238 m",
-          "320 m",
-          "420 m",
-          "550 m",
-          "710 m",
-          "910 m",
-          "1.150 m",
-          "1.450 m"
+          "35",
+          "70",
+          "115",
+          "170",
+          "238",
+          "320",
+          "420",
+          "550",
+          "710",
+          "910",
+          "1150",
+          "1450"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       }
     ],
     "fact": "1488'de keşfedilen Ümit Burnu'na ev sahipliği yapan Güney Afrika Cumhuriyeti, Pretoria, Cape Town ve Bloemfontein olmak üzere 3 resmi başkente sahiptir."
@@ -4550,39 +4812,43 @@ window.GAME_QUESTIONS.world = [
         "label": "Kuzey Işıklarının Atmosferde Oluştuğu Ortalama Yükseklik",
         "unit": "km",
         "ranges": [
-          "8 km",
-          "22 km",
-          "45 km",
-          "75 km",
-          "100-300 km",
-          "550 km",
-          "950 km",
-          "1.600 km",
-          "2.600 km",
-          "4.200 km",
-          "6.800 km",
-          "11.000 km"
+          "8",
+          "22",
+          "45",
+          "75",
+          "200",
+          "550",
+          "950",
+          "1600",
+          "2600",
+          "4200",
+          "6800",
+          "11000"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "100-300 km"
       },
       {
         "label": "Güneş Patlamasından Çıkan Parçacıkların Dünya'ya Ulaşma Süresi",
         "unit": "gün",
         "ranges": [
-          "8 dakika",
-          "3 saat",
-          "12 saat",
-          "1-3 gün",
-          "7 gün",
-          "15 gün",
-          "30 gün",
-          "60 gün",
-          "120 gün",
-          "240 gün",
-          "1 yıl",
-          "3 yıl"
+          "0.0",
+          "0.1",
+          "0.5",
+          "2.0",
+          "7.0",
+          "15.0",
+          "30.0",
+          "60.0",
+          "120.0",
+          "240.0",
+          "365.3",
+          "1095.8"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 1,
+        "exactAnswer": "1-3 gün"
       }
     ],
     "fact": "Kuzey Işıkları yerden 100–300 km yükseklikte oksijen ve azot atomlarının Güneş'ten 1–3 günde ulaşan yüklü parçacıklarla çarpışmasıyla parlar."
@@ -4617,7 +4883,9 @@ window.GAME_QUESTIONS.world = [
           "1975",
           "2010"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Günümüze Ulaşan Tiyatro Oyunu Sayısı",
@@ -4627,7 +4895,7 @@ window.GAME_QUESTIONS.world = [
           "14",
           "22",
           "30",
-          "38-39",
+          "39",
           "52",
           "68",
           "88",
@@ -4636,7 +4904,9 @@ window.GAME_QUESTIONS.world = [
           "180",
           "230"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "38-39"
       }
     ],
     "fact": "1564'te İngiltere'de doğan Shakespeare, 38–39 tiyatro oyunu ve 154 sone yazarak İngilizceye 1.700'den fazla yeni kelime kazandırmıştır."
@@ -4671,26 +4941,30 @@ window.GAME_QUESTIONS.world = [
           "2006",
           "2016"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Baraj Gövdesinin Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "20 m",
-          "45 m",
-          "65 m",
-          "105 m",
-          "150 m",
-          "190 m",
-          "221,4 m",
-          "275 m",
-          "340 m",
-          "415 m",
-          "505 m",
-          "610 m"
+          "20",
+          "45",
+          "65",
+          "105",
+          "150",
+          "190",
+          "221",
+          "275",
+          "340",
+          "415",
+          "505",
+          "610"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "exactAnswer": "221,4 m"
       }
     ],
     "fact": "Nevada ve Arizona sınırındaki 221,4 metre yüksekliğindeki Hoover Barajı 1936'da tamamlandığında dünyanın en yüksek barajıydı."
@@ -4712,39 +4986,42 @@ window.GAME_QUESTIONS.world = [
         "label": "Kelebeklerin Göç Sırasında Kat Ettiği Mesafe",
         "unit": "km",
         "ranges": [
-          "300 km",
-          "750 km",
-          "1.400 km",
-          "2.400 km",
-          "4.000-4.800 km",
-          "7.000 km",
-          "10.000 km",
-          "14.000 km",
-          "19.000 km",
-          "25.000 km",
-          "33.000 km",
-          "42.000 km"
+          "300",
+          "750",
+          "1400",
+          "2400",
+          "4400",
+          "7000",
+          "10000",
+          "14000",
+          "19000",
+          "25000",
+          "33000",
+          "42000"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "4.000-4.800 km"
       },
       {
         "label": "Tek Bir Kral Kelebeğinin Ağırlığı",
         "unit": "gram",
         "ranges": [
-          "0,05 g",
-          "0,15 g",
-          "0,5 g",
-          "1,5 g",
-          "4 g",
-          "10 g",
-          "22 g",
-          "45 g",
-          "85 g",
-          "150 g",
-          "260 g",
-          "450 g"
+          "0.1",
+          "0.2",
+          "0.5",
+          "1.5",
+          "4.0",
+          "10.0",
+          "22.0",
+          "45.0",
+          "85.0",
+          "150.0",
+          "260.0",
+          "450.0"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 1
       }
     ],
     "fact": "Sadece yarım gram ağırlığındaki Kral Kelebekleri 4.000 km'den fazla uçarak Kanada'dan Meksika'nın çam ormanlarına ulaşır."
@@ -4779,26 +5056,29 @@ window.GAME_QUESTIONS.world = [
           "1962",
           "1978"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "II. Ludwig'in Şatoda Bizzat Uyuyabildiği Toplam Gün Sayısı",
         "unit": "gün",
         "ranges": [
-          "0 gün",
-          "3 gün",
-          "11 gün",
-          "35 gün",
-          "90 gün",
-          "210 gün",
-          "450 gün",
-          "900 gün",
-          "1.800 gün",
-          "3.500 gün",
-          "7.000 gün",
-          "12.000 gün"
+          "0",
+          "3",
+          "11",
+          "35",
+          "90",
+          "210",
+          "450",
+          "900",
+          "1800",
+          "3500",
+          "7000",
+          "12000"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Almanya Bavyera'da 1869'da başlanan masalsı Neuschwanstein Şatosu'nda II. Ludwig ölmeden önce yalnızca 11 gece konaklayabilmiştir."
@@ -4833,26 +5113,30 @@ window.GAME_QUESTIONS.world = [
           "1970",
           "1980"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Monako Prensliği'nin Toplam Yüzölçümü (Dünyanın 2. En Küçük Ülkesi)",
         "unit": "km²",
         "ranges": [
-          "0,4 km²",
-          "1,0 km²",
-          "2,02 km²",
-          "4,5 km²",
-          "9 km²",
-          "18 km²",
-          "35 km²",
-          "68 km²",
-          "130 km²",
-          "250 km²",
-          "480 km²",
-          "900 km²"
+          "0",
+          "1",
+          "2",
+          "5",
+          "9",
+          "18",
+          "35",
+          "68",
+          "130",
+          "250",
+          "480",
+          "900"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "2,02 km²"
       }
     ],
     "fact": "1929'dan beri dar sokaklarda koşulan yarışa ev sahipliği yapan Monako, yalnızca 2,02 km² yüzölçümüyle Vatikan'dan sonra en küçük ülkedir."
@@ -4874,20 +5158,21 @@ window.GAME_QUESTIONS.world = [
         "label": "Chajnantor Platosu'ndaki Gözlemevinin Rakımı",
         "unit": "metre",
         "ranges": [
-          "400 m",
-          "800 m",
-          "1.200 m",
-          "1.900 m",
-          "2.650 m",
-          "3.450 m",
-          "4.200 m",
-          "5.058 m",
-          "5.900 m",
-          "6.800 m",
-          "7.800 m",
-          "8.900 m"
+          "400",
+          "800",
+          "1200",
+          "1900",
+          "2650",
+          "3450",
+          "4200",
+          "5058",
+          "5900",
+          "6800",
+          "7800",
+          "8900"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       },
       {
         "label": "Birlikte Dev Tek Teleskop Gibi Çalışan Çanak Anten Sayısı",
@@ -4904,9 +5189,10 @@ window.GAME_QUESTIONS.world = [
           "430",
           "620",
           "900",
-          "1.180"
+          "1180"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0
       }
     ],
     "fact": "Şili'deki Atacama Çölü'nde 5.058 metre yükseklikte çalışan 66 yüksek hassasiyetli ALMA anteni, kara deliklerin ilk fotoğrafına büyük katkı sağlamıştır."
@@ -4932,35 +5218,38 @@ window.GAME_QUESTIONS.world = [
           "120",
           "250",
           "450",
-          "900-1.000",
-          "1.700",
-          "2.800",
-          "4.500",
-          "7.000",
-          "11.000",
-          "17.000",
-          "25.000"
+          "950",
+          "1700",
+          "2800",
+          "4500",
+          "7000",
+          "11000",
+          "17000",
+          "25000"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "900-1.000"
       },
       {
         "label": "Dikilmiş En Büyük Heykelin (Paro) Ağırlığı",
         "unit": "ton",
         "ranges": [
-          "34 ton",
-          "55 ton",
-          "82 ton",
-          "120 ton",
-          "175 ton",
-          "250 ton",
-          "360 ton",
-          "510 ton",
-          "720 ton",
-          "1.000 ton",
-          "1.280 ton",
-          "1.560 ton"
+          "34",
+          "55",
+          "82",
+          "120",
+          "175",
+          "250",
+          "360",
+          "510",
+          "720",
+          "1000",
+          "1280",
+          "1560"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Doğu Büyük Okyanus'ta Şili'ye bağlı Paskalya Adası'nda yaklaşık 900–1.000 Moai heykeli bulunur; dikilmiş en ağır heykel 82 tondur."
@@ -4995,26 +5284,29 @@ window.GAME_QUESTIONS.world = [
           "2021",
           "2026"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "2016'da Reaktörün Üzerine Kaydırılan Yeni Çelik Kalkanın (NSC) Ağırlığı",
         "unit": "ton",
         "ranges": [
           "750",
-          "1.500",
-          "4.500",
-          "10.000",
-          "20.000",
-          "36.000",
-          "62.000",
-          "105.000",
-          "170.000",
-          "270.000",
-          "420.000",
-          "650.000"
+          "1500",
+          "4500",
+          "10000",
+          "20000",
+          "36000",
+          "62000",
+          "105000",
+          "170000",
+          "270000",
+          "420000",
+          "650000"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0
       }
     ],
     "fact": "Ukrayna'da 26 Nisan 1986'da gerçekleşen Çernobil felaketinin üzerine 2016'da 36.000 tonluk dev hareketli çelik koruma kemeri yerleştirilmiştir."
@@ -5035,39 +5327,42 @@ window.GAME_QUESTIONS.world = [
         "label": "Boğazın En Dar Noktasındaki Genişliği",
         "unit": "km",
         "ranges": [
-          "12 km",
-          "22 km",
-          "39 km",
-          "62 km",
-          "95 km",
-          "140 km",
-          "205 km",
-          "295 km",
-          "420 km",
-          "600 km",
-          "850 km",
-          "1.100 km"
+          "12",
+          "22",
+          "39",
+          "62",
+          "95",
+          "140",
+          "205",
+          "295",
+          "420",
+          "600",
+          "850",
+          "1100"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Dünya Deniz Yoluyla Taşınan Petrolünün Yaklaşık Yüzde Kaçı Buradan Geçer?",
         "unit": "%",
         "ranges": [
-          "%3",
-          "%7",
-          "%13",
-          "%20-25",
-          "%35",
-          "%46",
-          "%57",
-          "%68",
-          "%78",
-          "%86",
-          "%93",
-          "%98"
+          "3",
+          "7",
+          "13",
+          "23",
+          "35",
+          "46",
+          "57",
+          "68",
+          "78",
+          "86",
+          "93",
+          "98"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "%20-25"
       }
     ],
     "fact": "İran ile Umman/BAE arasındaki 39 km darlıktaki Hürmüz Boğazı'ndan küresel deniz yolu petrol ticaretinin yaklaşık %20–25'i geçer."
@@ -5089,20 +5384,21 @@ window.GAME_QUESTIONS.world = [
         "label": "Kraterin Çapı (Genişliği)",
         "unit": "metre",
         "ranges": [
-          "4 m",
-          "6 m",
-          "9 m",
-          "12 m",
-          "25 m",
-          "42 m",
-          "69 m",
-          "105 m",
-          "155 m",
-          "225 m",
-          "320 m",
-          "450 m"
+          "4",
+          "6",
+          "9",
+          "12",
+          "25",
+          "42",
+          "69",
+          "105",
+          "155",
+          "225",
+          "320",
+          "450"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       },
       {
         "label": "Sovyet Jeologların Gaz Sızıntısını Yakmaya Karar Verdiği Yıl",
@@ -5121,7 +5417,9 @@ window.GAME_QUESTIONS.world = [
           "1986",
           "1993"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Türkmenistan Karakum Çölü'ndeki 69 metre çapındaki Darvaza Krateri, birkaç haftada söneceği düşünülerek 1971'de yakılmış ama 50 yılı aşkın süredir yanmaktadır."
@@ -5143,39 +5441,42 @@ window.GAME_QUESTIONS.world = [
         "label": "Büyük Çevre Duvarının (Great Enclosure) Maksimum Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "0,6 m",
-          "1 m",
-          "1,3 m",
-          "1,7 m",
-          "2,1 m",
-          "2,5 m",
-          "4,5 m",
-          "7,0 m",
-          "11 m",
-          "16 m",
-          "23 m",
-          "32 m"
+          "0.6",
+          "1.0",
+          "1.3",
+          "1.7",
+          "2.1",
+          "2.5",
+          "4.5",
+          "7.0",
+          "11.0",
+          "16.0",
+          "23.0",
+          "32.0"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 1
       },
       {
         "label": "Duvarlarda Harçsız Kullanılan Tahmini Granit Blok Sayısı",
         "unit": "adet",
         "ranges": [
-          "15.000",
-          "60.000",
-          "180.000",
-          "450.000",
-          "900.000+",
-          "1.800.000",
-          "3.500.000",
-          "6.500.000",
-          "12.000.000",
-          "22.000.000",
-          "40.000.000",
-          "70.000.000"
+          "15000",
+          "60000",
+          "180000",
+          "450000",
+          "900000",
+          "1800000",
+          "3500000",
+          "6500000",
+          "12000000",
+          "22000000",
+          "40000000",
+          "70000000"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "900.000+"
       }
     ],
     "fact": "Zimbabve'ye adını veren Büyük Zimbabve'nin 11 metre yüksekliğindeki harçsız duvarlarında yaklaşık 900.000–1.000.000 granit taş blok kullanılmıştır."
@@ -5198,39 +5499,43 @@ window.GAME_QUESTIONS.world = [
         "label": "İki Kıta Anakarasının Boğazda Birbirine En Yakın Mesafesi",
         "unit": "km",
         "ranges": [
-          "12 km",
-          "28 km",
-          "52 km",
-          "82-85 km",
-          "130 km",
-          "195 km",
-          "285 km",
-          "410 km",
-          "580 km",
-          "820 km",
-          "1.150 km",
-          "1.600 km"
+          "12",
+          "28",
+          "52",
+          "84",
+          "130",
+          "195",
+          "285",
+          "410",
+          "580",
+          "820",
+          "1150",
+          "1600"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "82-85 km"
       },
       {
         "label": "Boğazdaki Büyük ve Küçük Diomede Adaları Arasındaki Mesafe (Aralarında 21 Saat Fark Vardır)",
         "unit": "km",
         "ranges": [
-          "0,6 km",
-          "1,6 km",
-          "3,8 km",
-          "8 km",
-          "16 km",
-          "30 km",
-          "55 km",
-          "95 km",
-          "160 km",
-          "270 km",
-          "450 km",
-          "750 km"
+          "1",
+          "2",
+          "4",
+          "8",
+          "16",
+          "30",
+          "55",
+          "95",
+          "160",
+          "270",
+          "450",
+          "750"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "3,8 km"
       }
     ],
     "fact": "Rusya ile Alaska arasındaki Bering Boğazı 82 km genişliğindedir; ortasındaki iki Diomede adası yalnızca 3,8 km uzaklıkta olmasına rağmen aralarından Tarih Değiştirme Çizgisi geçer."
@@ -5250,39 +5555,44 @@ window.GAME_QUESTIONS.world = [
         "label": "En Uzun Düz Çizginin veya Figürün Uzunluğu (Büyük Pelikan / Kertenkele ~300 m, Düz Hatlar)",
         "unit": "metre",
         "ranges": [
-          "35 m",
-          "75 m",
-          "130 m",
-          "200 m",
-          "300-370 m",
-          "550 m",
-          "850 m",
-          "1.300 m",
-          "2.000 m",
-          "3.200 m",
-          "5.000 m",
-          "8.000 m"
+          "35",
+          "75",
+          "130",
+          "200",
+          "335",
+          "550",
+          "850",
+          "1300",
+          "2000",
+          "3200",
+          "5000",
+          "8000"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "300-370 m"
       },
       {
         "label": "Nazca Uygarlığının Çizimleri Oluşturduğu Yaklaşık Dönem",
         "unit": "yüzyıl",
         "ranges": [
-          "MÖ 3000",
-          "MÖ 2000",
-          "MÖ 1200",
-          "MÖ 500 - MS 500",
-          "MS 900",
-          "MS 1250",
-          "MS 1500",
-          "MS 1680",
-          "MS 1790",
-          "MS 1860",
-          "MS 1910",
-          "MS 1945"
+          "-3000",
+          "-2000",
+          "-1200",
+          "-500",
+          "900",
+          "1250",
+          "1500",
+          "1680",
+          "1790",
+          "1860",
+          "1910",
+          "1945"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true,
+        "exactAnswer": "MÖ 500 - MS 500"
       }
     ],
     "fact": "Peru'nun kurak Nazca Çölü'nde MÖ 500 ile MS 500 arasında yapılan yüzlerce jeoglifin en büyük hayvan figürleri 300 metreyi aşar."
@@ -5305,39 +5615,41 @@ window.GAME_QUESTIONS.world = [
         "label": "Gölün Deniz Seviyesinden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "240 m",
-          "480 m",
-          "720 m",
-          "960 m",
-          "1.200 m",
-          "1.850 m",
-          "2.500 m",
-          "3.150 m",
-          "3.812 m",
-          "4.500 m",
-          "5.250 m",
-          "6.050 m"
+          "240",
+          "480",
+          "720",
+          "960",
+          "1200",
+          "1850",
+          "2500",
+          "3150",
+          "3812",
+          "4500",
+          "5250",
+          "6050"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       },
       {
         "label": "Yüzölçümü",
         "unit": "km²",
         "ranges": [
-          "5.800",
-          "8.372",
-          "12.000",
-          "17.500",
-          "25.000",
-          "36.000",
-          "52.000",
-          "75.000",
-          "110.000",
-          "145.000",
-          "180.000",
-          "215.000"
+          "5800",
+          "8372",
+          "12000",
+          "17500",
+          "25000",
+          "36000",
+          "52000",
+          "75000",
+          "110000",
+          "145000",
+          "180000",
+          "215000"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "Peru ve Bolivya sınırındaki 3.812 metre rakımlı Titicaca Gölü 8.372 km² büyüklüğündedir ve üzerinde Uros halkının sazlıklardan yaptığı yüzen adalar bulunur."
@@ -5372,7 +5684,9 @@ window.GAME_QUESTIONS.world = [
           "2012",
           "2025"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Mekanizmanın İçinde Tespit Edilen Hassas Bronz Dişli Çark Sayısı",
@@ -5382,7 +5696,7 @@ window.GAME_QUESTIONS.world = [
           "9",
           "16",
           "24",
-          "30-37",
+          "34",
           "55",
           "80",
           "115",
@@ -5391,7 +5705,9 @@ window.GAME_QUESTIONS.world = [
           "340",
           "500"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "30-37"
       }
     ],
     "fact": "1901'de Akdeniz'deki (Girit açıkları) bir Roma batığından çıkarılan Antikythera düzeneği, en az 30 hassas bronz dişliyle dünyanın bilinen ilk analog bilgisayarıdır."
@@ -5416,17 +5732,19 @@ window.GAME_QUESTIONS.world = [
           "120",
           "320",
           "680",
-          "1.250",
-          "2.200+",
-          "3.600",
-          "5.500",
-          "8.200",
-          "12.000",
-          "17.500",
-          "25.000",
-          "36.000"
+          "1250",
+          "2200",
+          "3600",
+          "5500",
+          "8200",
+          "12000",
+          "17500",
+          "25000",
+          "36000"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "2.200+"
       },
       {
         "label": "UNESCO Dünya Mirası Listesine Giriş Yılı",
@@ -5445,7 +5763,9 @@ window.GAME_QUESTIONS.world = [
           "2023",
           "2025"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Myanmar'daki Bagan Ovası'nda bir zamanlar 10.000'den fazla tapınak vardı; bugün 2.200'den fazlası ayaktadır ve 2019'da UNESCO mirası olmuştur."
@@ -5467,20 +5787,22 @@ window.GAME_QUESTIONS.world = [
         "label": "Mağaranın İçindeki En Yüksek Tavan Yüksekliği (40 Katlı Gökdelen Sığar)",
         "unit": "metre",
         "ranges": [
-          "35 m",
-          "68 m",
-          "110 m",
-          "155 m",
-          "200+ m",
-          "280 m",
-          "380 m",
-          "510 m",
-          "680 m",
-          "900 m",
-          "1.200 m",
-          "1.600 m"
+          "35",
+          "68",
+          "110",
+          "155",
+          "200",
+          "280",
+          "380",
+          "510",
+          "680",
+          "900",
+          "1200",
+          "1600"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "200+ m"
       },
       {
         "label": "Bilimsel Keşif Ekibinin Mağarayı İlk Kez Haritaladığı Yıl",
@@ -5499,7 +5821,9 @@ window.GAME_QUESTIONS.world = [
           "2022",
           "2024"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Vietnam'daki Hang Son Doong Mağarası 2009'da tam olarak keşfedilmiştir; 200 metreyi aşan tavanı ve 150 metre genişliğiyle içine bir şehir bloğu sığabilir."
@@ -5519,39 +5843,41 @@ window.GAME_QUESTIONS.world = [
         "label": "Buz Tabakasının Merkezdeki Maksimum Kalınlığı",
         "unit": "metre",
         "ranges": [
-          "1.550 m",
-          "2.250 m",
-          "3.200 m",
-          "4.300 m",
-          "5.600 m",
-          "7.200 m",
-          "9.200 m",
-          "11.800 m",
-          "15.000 m",
-          "19.000 m",
-          "23.000 m",
-          "27.000 m"
+          "1550",
+          "2250",
+          "3200",
+          "4300",
+          "5600",
+          "7200",
+          "9200",
+          "11800",
+          "15000",
+          "19000",
+          "23000",
+          "27000"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Grönland'ın Toplam Nüfusu (2,16 Milyon km² Alanda)",
         "unit": "kişi",
         "ranges": [
-          "8.000",
-          "22.000",
-          "56.000",
-          "130.000",
-          "280.000",
-          "580.000",
-          "1.150.000",
-          "2.200.000",
-          "4.200.000",
-          "7.800.000",
-          "14.500.000",
-          "26.000.000"
+          "8000",
+          "22000",
+          "56000",
+          "130000",
+          "280000",
+          "580000",
+          "1150000",
+          "2200000",
+          "4200000",
+          "7800000",
+          "14500000",
+          "26000000"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "2,16 milyon km²'lik dev ada Grönland'da yalnızca yaklaşık 56.000 kişi yaşar ve adanın %80'ini kaplayan buz tabakası 3.200 metre kalınlığa ulaşır."
@@ -5586,26 +5912,30 @@ window.GAME_QUESTIONS.world = [
           "1964",
           "1972"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Radyoaktif Defterlerinin Güvenle Dokunulabilir Hale Gelmesi İçin Gereken Süre (Radyum-226 Yarı Ömrü)",
         "unit": "yıl",
         "ranges": [
-          "40 yıl",
-          "120 yıl",
-          "320 yıl",
-          "750 yıl",
-          "1.500-1.600 yıl",
-          "3.500 yıl",
-          "7.500 yıl",
-          "16.000 yıl",
-          "35.000 yıl",
-          "75.000 yıl",
-          "160.000 yıl",
-          "350.000 yıl"
+          "40",
+          "120",
+          "320",
+          "750",
+          "1550",
+          "3500",
+          "7500",
+          "16000",
+          "35000",
+          "75000",
+          "160000",
+          "350000"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "1.500-1.600 yıl"
       }
     ],
     "fact": "Polonya doğumlu Marie Curie 1903 (Fizik) ve 1911 (Kimya) Nobel ödüllerini almıştır; Paris'teki not defterleri hâlâ kurşun kutularda saklanır."
@@ -5638,26 +5968,30 @@ window.GAME_QUESTIONS.world = [
           "1832",
           "1865"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Yetişkin Bir Ornitorenkin Ortalama Vücut Uzunluğu (Kuyruk Dahil)",
         "unit": "cm",
         "ranges": [
-          "18 cm",
-          "30 cm",
-          "45-50 cm",
-          "72 cm",
-          "100 cm",
-          "135 cm",
-          "180 cm",
-          "235 cm",
-          "300 cm",
-          "380 cm",
-          "480 cm",
-          "600 cm"
+          "18",
+          "30",
+          "48",
+          "72",
+          "100",
+          "135",
+          "180",
+          "235",
+          "300",
+          "380",
+          "480",
+          "600"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "45-50 cm"
       }
     ],
     "fact": "Doğu Avustralya ve Tazmanya derelerinde yaşayan 50 cm'lik ornitorenk 1799'da İngiltere'ye gönderildiğinde bilim insanları bir ördek gagasının kunduza dikildiğini sanmıştır."
@@ -5679,20 +6013,21 @@ window.GAME_QUESTIONS.world = [
         "label": "Tünelin Toplam Uzunluğu",
         "unit": "km",
         "ranges": [
-          "28 km",
-          "40 km",
-          "57 km",
-          "78 km",
-          "105 km",
-          "140 km",
-          "185 km",
-          "245 km",
-          "320 km",
-          "420 km",
-          "550 km",
-          "680 km"
+          "28",
+          "40",
+          "57",
+          "78",
+          "105",
+          "140",
+          "185",
+          "245",
+          "320",
+          "420",
+          "550",
+          "680"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Resmen Hizmete Açıldığı Yıl",
@@ -5711,7 +6046,9 @@ window.GAME_QUESTIONS.world = [
           "2024",
           "2025"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "İsviçre Alpleri'nin 2.300 metre altından geçen 57 km uzunluğundaki Gotthard Base Tüneli 17 yıllık inşaatın ardından 2016'da açılmıştır."
@@ -5731,41 +6068,44 @@ window.GAME_QUESTIONS.world = [
     "bars": [
       {
         "label": "Kentin Kurulduğu Yaklaşık Dönem",
-        "unit": "MÖ",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 6500",
-          "MÖ 4800",
-          "MÖ 3600",
-          "MÖ 2500",
-          "MÖ 1600",
-          "MÖ 900",
-          "MÖ 400",
-          "MS 100",
-          "MS 500",
-          "MS 900",
-          "MS 1300",
-          "MS 1650"
+          "-6500",
+          "-4800",
+          "-3600",
+          "-2500",
+          "-1600",
+          "-900",
+          "-400",
+          "100",
+          "500",
+          "900",
+          "1300",
+          "1650"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Zirve Dönemindeki Tahmini Nüfusu",
         "unit": "kişi",
         "ranges": [
-          "1.000",
-          "2.000",
-          "3.000",
-          "8.000",
-          "18.000",
-          "40.000",
-          "80.000",
-          "150.000",
-          "280.000",
-          "500.000",
-          "850.000",
-          "1.400.000"
+          "1000",
+          "2000",
+          "3000",
+          "8000",
+          "18000",
+          "40000",
+          "80000",
+          "150000",
+          "280000",
+          "500000",
+          "850000",
+          "1400000"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0
       }
     ],
     "fact": "Bugünkü Pakistan sınırlarındaki Mohenjo-daro MÖ 2500'de 40.000 kişilik nüfusu, halka açık Büyük Hamamı ve gelişmiş su drenajıyla çağının çok ötesindeydi."
@@ -5788,20 +6128,21 @@ window.GAME_QUESTIONS.world = [
         "label": "En Yakın Kara Parçasına Olan Uzaklığı",
         "unit": "km",
         "ranges": [
-          "110 km",
-          "230 km",
-          "340 km",
-          "450 km",
-          "950 km",
-          "1.650 km",
-          "2.688 km",
-          "4.000 km",
-          "5.800 km",
-          "8.200 km",
-          "11.500 km",
-          "16.000 km"
+          "110",
+          "230",
+          "340",
+          "450",
+          "950",
+          "1650",
+          "2688",
+          "4000",
+          "5800",
+          "8200",
+          "11500",
+          "16000"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       },
       {
         "label": "Point Nemo'da Su Tabanına Düşürülen Kullanım Ömrü Dolmuş Uzay Aracı Sayısı (Yaklaşık)",
@@ -5810,17 +6151,19 @@ window.GAME_QUESTIONS.world = [
           "12",
           "45",
           "110",
-          "260-300",
+          "280",
           "550",
-          "1.000",
-          "1.800",
-          "3.200",
-          "5.500",
-          "9.500",
-          "16.000",
-          "28.000"
+          "1000",
+          "1800",
+          "3200",
+          "5500",
+          "9500",
+          "16000",
+          "28000"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "260-300"
       }
     ],
     "fact": "Güney Pasifik'teki Point Nemo en yakın adaya 2.688 km uzaklıktadır; güvenli olduğu için Mir Uzay İstasyonu dahil 260'tan fazla uzay aracı buraya düşürülmüştür."
@@ -5842,39 +6185,44 @@ window.GAME_QUESTIONS.world = [
         "label": "Kral Gebre Mesqel Lalibela Dönemindeki İnşa Yüzyılı",
         "unit": "yüzyıl",
         "ranges": [
-          "MÖ 8. yy",
-          "MÖ 4. yy",
-          "MÖ 1. yy",
-          "MS 3. yy",
-          "MS 6. yy",
-          "MS 9. yy",
-          "MS 12-13. yy",
-          "MS 15. yy",
-          "MS 16. yy",
-          "MS 17. yy",
-          "MS 18. yy",
-          "MS 19. yy"
+          "-8",
+          "-4",
+          "-1",
+          "3",
+          "6",
+          "9",
+          "13",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true,
+        "exactAnswer": "MS 12-13. yy"
       },
       {
         "label": "Haç Biçimli Aziz George Kilisesi'nin Kayaya Oyulma Derinliği",
         "unit": "metre",
         "ranges": [
-          "3 m",
-          "6 m",
-          "10 m",
-          "13-15 m",
-          "22 m",
-          "34 m",
-          "50 m",
-          "72 m",
-          "102 m",
-          "145 m",
-          "205 m",
-          "290 m"
+          "3",
+          "6",
+          "10",
+          "14",
+          "22",
+          "34",
+          "50",
+          "72",
+          "102",
+          "145",
+          "205",
+          "290"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "13-15 m"
       }
     ],
     "fact": "Etiyopya'daki Lalibela'da 12–13. yüzyıllarda tek parça kayadan aşağıya doğru oyulan 11 kiliseden Aziz George Kilisesi yaklaşık 13–15 metre derinliğindedir."
@@ -5898,20 +6246,21 @@ window.GAME_QUESTIONS.world = [
         "label": "Toplam Yüzölçümü",
         "unit": "km²",
         "ranges": [
-          "11.250",
-          "22.500",
-          "33.750",
-          "45.000",
-          "95.000",
-          "170.000",
-          "260.000",
-          "371.000",
-          "520.000",
-          "720.000",
-          "980.000",
-          "1.350.000"
+          "11250",
+          "22500",
+          "33750",
+          "45000",
+          "95000",
+          "170000",
+          "260000",
+          "371000",
+          "520000",
+          "720000",
+          "980000",
+          "1350000"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       },
       {
         "label": "Hazar'a Kıyısı Bulunan Ülke Sayısı",
@@ -5930,7 +6279,8 @@ window.GAME_QUESTIONS.world = [
           "18",
           "20"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "Azerbaycan, Rusya, Kazakistan, Türkmenistan ve İran'ın kıyısı bulunduğu Hazar 371.000 km² alanıyla dünyanın en büyük gölüdür."
@@ -5950,39 +6300,41 @@ window.GAME_QUESTIONS.world = [
         "label": "Tek Seferde Mola Vermeden Uçtuğu Dünya Rekoru Mesafe",
         "unit": "km",
         "ranges": [
-          "440 km",
-          "880 km",
-          "1.320 km",
-          "1.760 km",
-          "2.200 km",
-          "4.000 km",
-          "6.200 km",
-          "9.000 km",
-          "13.560 km",
-          "18.500 km",
-          "25.000 km",
-          "33.000 km"
+          "440",
+          "880",
+          "1320",
+          "1760",
+          "2200",
+          "4000",
+          "6200",
+          "9000",
+          "13560",
+          "18500",
+          "25000",
+          "33000"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       },
       {
         "label": "Bu Kesintisiz Okyanus Aşırı Uçuşun Süresi",
         "unit": "gün",
         "ranges": [
-          "6 gün",
-          "11 gün",
-          "18 gün",
-          "28 gün",
-          "42 gün",
-          "60 gün",
-          "85 gün",
-          "120 gün",
-          "165 gün",
-          "220 gün",
-          "275 gün",
-          "330 gün"
+          "6",
+          "11",
+          "18",
+          "28",
+          "42",
+          "60",
+          "85",
+          "120",
+          "165",
+          "220",
+          "275",
+          "330"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "2022'de uydu vericisiyle takip edilen genç bir Kıyı Çamurçulluğu Alaska'dan Tazmanya'ya 11 gün boyunca hiç konmadan 13.560 km uçarak dünya rekoru kırdı."
@@ -6004,39 +6356,41 @@ window.GAME_QUESTIONS.world = [
         "label": "Dev Çanak Antenin Çapı",
         "unit": "metre",
         "ranges": [
-          "240 m",
-          "350 m",
-          "500 m",
-          "700 m",
-          "950 m",
-          "1.300 m",
-          "1.750 m",
-          "2.350 m",
-          "3.150 m",
-          "4.200 m",
-          "5.250 m",
-          "6.300 m"
+          "240",
+          "350",
+          "500",
+          "700",
+          "950",
+          "1300",
+          "1750",
+          "2350",
+          "3150",
+          "4200",
+          "5250",
+          "6300"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Teleskobun Yüzeyini Oluşturan Hareketli Üçgen Panel Sayısı",
         "unit": "panel",
         "ranges": [
-          "1.500",
-          "2.800",
-          "4.450",
-          "7.000",
-          "11.000",
-          "17.000",
-          "26.000",
-          "40.000",
-          "62.000",
-          "95.000",
-          "128.000",
-          "161.000"
+          "1500",
+          "2800",
+          "4450",
+          "7000",
+          "11000",
+          "17000",
+          "26000",
+          "40000",
+          "62000",
+          "95000",
+          "128000",
+          "161000"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Çin'in Guizhou eyaletinde doğal bir karst çukuruna 2016'da kurulan 500 metrelik FAST teleskobu 4.450 hareketli alüminyum panelden oluşur."
@@ -6056,22 +6410,24 @@ window.GAME_QUESTIONS.world = [
     "bars": [
       {
         "label": "II. Nebukadnezar'ın İştar Kapısı'nı İnşa Ettirdiği Yaklaşık Yıl",
-        "unit": "MÖ",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 3200",
-          "MÖ 2400",
-          "MÖ 1750",
-          "MÖ 1150",
-          "MÖ 575",
-          "MÖ 250",
-          "MS 50",
-          "MS 320",
-          "MS 640",
-          "MS 980",
-          "MS 1350",
-          "MS 1700"
+          "-3200",
+          "-2400",
+          "-1750",
+          "-1150",
+          "-575",
+          "-250",
+          "50",
+          "320",
+          "640",
+          "980",
+          "1350",
+          "1700"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Hammurabi Kanunları Dikilitaşındaki Madde Sayısı",
@@ -6088,9 +6444,10 @@ window.GAME_QUESTIONS.world = [
           "410",
           "580",
           "820",
-          "1.150"
+          "1150"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       }
     ],
     "fact": "Irak'taki antik Babil'in MÖ 575 yapımı İştar Kapısı Berlin Pergamon Müzesi'nde sergilenmektedir; Babil kralı Hammurabi'nin ünlü yasası 282 maddeden oluşur."
@@ -6112,39 +6469,43 @@ window.GAME_QUESTIONS.world = [
         "label": "Güncel Zirve Yüksekliği (Püskürmelerle Değişir)",
         "unit": "metre",
         "ranges": [
-          "200 m",
-          "400 m",
-          "600 m",
-          "800 m",
-          "1.000 m",
-          "1.200 m",
-          "1.750 m",
-          "2.300 m",
-          "2.850 m",
-          "3.357 m",
-          "3.950 m",
-          "4.650 m"
+          "200",
+          "400",
+          "600",
+          "800",
+          "1000",
+          "1200",
+          "1750",
+          "2300",
+          "2850",
+          "3350",
+          "3950",
+          "4650"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0,
+        "exactAnswer": "3.357 m"
       },
       {
         "label": "Etna'nın Yazılı Tarihte Kaydedilen İlk Patlama Dönemi",
-        "unit": "MÖ",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 6000",
-          "MÖ 4000",
-          "MÖ 2500",
-          "MÖ 1500",
-          "MÖ 600",
-          "MÖ 100",
-          "MS 300",
-          "MS 750",
-          "MS 1200",
-          "MS 1550",
-          "MS 1780",
-          "MS 1920"
+          "-6000",
+          "-4000",
+          "-2500",
+          "-1500",
+          "-600",
+          "-100",
+          "300",
+          "750",
+          "1200",
+          "1550",
+          "1780",
+          "1920"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Sicilya Adası'ndaki 3.357 metrelik Etna Yanardağı'nın kaydedilmiş püskürme geçmişi MÖ 1500'lere kadar uzanır."
@@ -6167,36 +6528,40 @@ window.GAME_QUESTIONS.world = [
           "25",
           "75",
           "150",
-          "240-260",
+          "250",
           "480",
           "900",
-          "1.700",
-          "3.200",
-          "6.000",
-          "11.500",
-          "22.000",
-          "42.000"
+          "1700",
+          "3200",
+          "6000",
+          "11500",
+          "22000",
+          "42000"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "240-260"
       },
       {
         "label": "En Yakın Anakaradan Tekneyle Ulaşım Süresi (Pist Yok)",
         "unit": "gün",
         "ranges": [
-          "1 gün",
-          "2 gün",
-          "4 gün",
-          "6-7 gün",
-          "11 gün",
-          "17 gün",
-          "25 gün",
-          "36 gün",
-          "50 gün",
-          "70 gün",
-          "95 gün",
-          "130 gün"
+          "1",
+          "2",
+          "4",
+          "7",
+          "11",
+          "17",
+          "25",
+          "36",
+          "50",
+          "70",
+          "95",
+          "130"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "6-7 gün"
       }
     ],
     "fact": "Güney Atlantik'teki volkanik Tristan da Cunha adasında yalnızca ~250 kişi yaşar; adada pist olmadığı için Güney Afrika'dan gemiyle 6–7 günde ulaşılır."
@@ -6221,7 +6586,7 @@ window.GAME_QUESTIONS.world = [
           "650",
           "780",
           "890",
-          "1000-1021",
+          "1011",
           "1140",
           "1260",
           "1380",
@@ -6231,7 +6596,10 @@ window.GAME_QUESTIONS.world = [
           "1740",
           "1820"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true,
+        "exactAnswer": "1000-1021"
       },
       {
         "label": "Arkeologlar Helge ve Anne Ingstad'ın Yerleşimi Keşfettiği Yıl",
@@ -6250,7 +6618,9 @@ window.GAME_QUESTIONS.world = [
           "2025",
           "2026"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Kanada Newfoundland'daki L'Anse aux Meadows'ta ağaç halkası analizi Vikinglerin tam MS 1021 yılında orada bulunduğunu kanıtlamıştır."
@@ -6272,39 +6642,42 @@ window.GAME_QUESTIONS.world = [
         "label": "Köyde Ölçülen Resmi En Düşük Hava Sıcaklığı",
         "unit": "°C",
         "ranges": [
-          "-160 °C",
-          "-140 °C",
-          "-125 °C",
-          "-112 °C",
-          "-100 °C",
-          "-89 °C",
-          "-78 °C",
-          "-67,7 °C",
-          "-58 °C",
-          "-48 °C",
-          "-38 °C",
-          "-28 °C"
+          "-160",
+          "-140",
+          "-125",
+          "-112",
+          "-100",
+          "-89",
+          "-78",
+          "-68",
+          "-58",
+          "-48",
+          "-38",
+          "-28"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "exactAnswer": "-67,7 °C"
       },
       {
         "label": "Köyde Kışın Okulların Tatil Edilmesi İçin Sıcaklığın İnmesi Gereken Eşik",
         "unit": "°C",
         "ranges": [
-          "-110 °C",
-          "-100 °C",
-          "-92 °C",
-          "-84 °C",
-          "-76 °C",
-          "-68 °C",
-          "-60 °C",
-          "-52 °C",
-          "-45 °C",
-          "-35 °C",
-          "-25 °C",
-          "-15 °C"
+          "-110",
+          "-100",
+          "-92",
+          "-84",
+          "-76",
+          "-68",
+          "-60",
+          "-52",
+          "-45",
+          "-35",
+          "-25",
+          "-15"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       }
     ],
     "fact": "Doğu Sibirya'daki Oymyakon'da -67,7 °C sıcaklık ölçülmüştür; çocuklar -52 °C'ye kadar okula yürüyerek gitmeye devam eder."
@@ -6339,7 +6712,9 @@ window.GAME_QUESTIONS.world = [
           "1978",
           "1995"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Eserin Yer Aldığı 'Fuji Dağı'nın Görünümleri' Serisindeki Baskı Sayısı (İlk Seri)",
@@ -6358,7 +6733,8 @@ window.GAME_QUESTIONS.world = [
           "700",
           "850"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "Hokusai 1831'de 'Fuji Dağı'nın 36 Görünümü' serisinin ilk baskısı olarak Büyük Dalga'yı ürettiğinde 70 yaşındaydı."
@@ -6380,39 +6756,41 @@ window.GAME_QUESTIONS.world = [
         "label": "Terasların Deniz Seviyesinden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "650 m",
-          "1.000 m",
-          "1.500 m",
-          "2.100 m",
-          "2.800 m",
-          "3.600 m",
-          "4.500 m",
-          "5.500 m",
-          "6.700 m",
-          "8.000 m",
-          "9.500 m",
-          "11.000 m"
+          "650",
+          "1000",
+          "1500",
+          "2100",
+          "2800",
+          "3600",
+          "4500",
+          "5500",
+          "6700",
+          "8000",
+          "9500",
+          "11000"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Teras Duvarları Uç Uca Eklense Ulaşacağı Tahmini Uzunluk (Dünya Çevresinin Yarısı)",
         "unit": "km",
         "ranges": [
-          "200 km",
-          "400 km",
-          "600 km",
-          "800 km",
-          "2.200 km",
-          "5.000 km",
-          "10.000 km",
-          "20.000 km",
-          "35.000 km",
-          "58.000 km",
-          "92.000 km",
-          "145.000 km"
+          "200",
+          "400",
+          "600",
+          "800",
+          "2200",
+          "5000",
+          "10000",
+          "20000",
+          "35000",
+          "58000",
+          "92000",
+          "145000"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       }
     ],
     "fact": "Filipinler Luzon Adası'nda 1.500 metre yükseklikte kurulu Banaue Pirinç Terasları uç uca eklense yaklaşık 20.000 km uzunluğa ulaşır."
@@ -6434,39 +6812,41 @@ window.GAME_QUESTIONS.world = [
         "label": "İstanbul Boğazı'nın Toplam Uzunluğu",
         "unit": "km",
         "ranges": [
-          "2 km",
-          "4 km",
-          "5 km",
-          "7 km",
-          "8 km",
-          "14 km",
-          "21 km",
-          "30 km",
-          "42 km",
-          "58 km",
-          "78 km",
-          "105 km"
+          "2",
+          "4",
+          "5",
+          "7",
+          "8",
+          "14",
+          "21",
+          "30",
+          "42",
+          "58",
+          "78",
+          "105"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       },
       {
         "label": "İstanbul Boğazı'nın En Dar Noktası (Anadolu Hisarı – Rumeli Hisarı Arası)",
         "unit": "metre",
         "ranges": [
-          "30 m",
-          "60 m",
-          "90 m",
-          "120 m",
-          "150 m",
-          "180 m",
-          "340 m",
-          "520 m",
-          "698 m",
-          "950 m",
-          "1.300 m",
-          "1.800 m"
+          "30",
+          "60",
+          "90",
+          "120",
+          "150",
+          "180",
+          "340",
+          "520",
+          "698",
+          "950",
+          "1300",
+          "1800"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       }
     ],
     "fact": "İstanbul Boğazı yaklaşık 30 km uzunluğunda olup iki kıtanın birbirine en çok yaklaştığı Hisarlar arasında yalnızca 698 metre genişliğindedir."
@@ -6488,20 +6868,21 @@ window.GAME_QUESTIONS.world = [
         "label": "Kaide Dahil Heykelin Toplam Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "3 m",
-          "4 m",
-          "6 m",
-          "7 m",
-          "9 m",
-          "10 m",
-          "12 m",
-          "19 m",
-          "28 m",
-          "38 m",
-          "52 m",
-          "68 m"
+          "3",
+          "4",
+          "6",
+          "7",
+          "9",
+          "10",
+          "12",
+          "19",
+          "28",
+          "38",
+          "52",
+          "68"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       },
       {
         "label": "Resmi Açılış Yılı",
@@ -6520,7 +6901,9 @@ window.GAME_QUESTIONS.world = [
           "1986",
           "1997"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Rio de Janeiro'daki 38 metrelik Art Deco heykel 1931'de açılmıştır ve Dünyanın Yeni Yedi Harikası'ndan biridir."
@@ -6538,22 +6921,24 @@ window.GAME_QUESTIONS.world = [
     "bars": [
       {
         "label": "Parthenon'un İnşasının Tamamlandığı Yaklaşık Yıl",
-        "unit": "MÖ",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 1600",
-          "MÖ 1150",
-          "MÖ 800",
-          "MÖ 438",
-          "MÖ 220",
-          "MÖ 44",
-          "MS 120",
-          "MS 330",
-          "MS 537",
-          "MS 800",
-          "MS 1100",
-          "MS 1453"
+          "-1600",
+          "-1150",
+          "-800",
+          "-438",
+          "-220",
+          "-44",
+          "120",
+          "330",
+          "537",
+          "800",
+          "1100",
+          "1453"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Tapınağı Çevreleyen Dış Mermer Sütun Sayısı",
@@ -6572,7 +6957,8 @@ window.GAME_QUESTIONS.world = [
           "82",
           "108"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       }
     ],
     "fact": "Atina Akropolisi'ndeki Parthenon Tapınağı MÖ 438'de tamamlanmış olup 46 adet Dor düzeni dış mermer sütuna sahiptir."
@@ -6594,18 +6980,19 @@ window.GAME_QUESTIONS.world = [
         "ranges": [
           "400",
           "800",
-          "1.200",
-          "1.600",
-          "2.000",
-          "2.400",
-          "2.800",
-          "3.900",
-          "5.100",
-          "6.650",
-          "8.200",
-          "10.000"
+          "1200",
+          "1600",
+          "2000",
+          "2400",
+          "2800",
+          "3900",
+          "5100",
+          "6650",
+          "8200",
+          "10000"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       },
       {
         "label": "Nehir Havzasının İçinden Geçtiği Toplam Ülke Sayısı",
@@ -6624,7 +7011,8 @@ window.GAME_QUESTIONS.world = [
           "82",
           "96"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Yaklaşık 6.650 km uzunluğundaki Nil Nehri 11 ülkeden geçerek Akdeniz'e dökülür."
@@ -6659,26 +7047,29 @@ window.GAME_QUESTIONS.world = [
           "2020",
           "2026"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Kapının Üstündeki Bronz Atlı Araba (Quadriga) Dahil Toplam Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "8 m",
-          "13 m",
-          "19 m",
-          "26 m",
-          "36 m",
-          "48 m",
-          "64 m",
-          "84 m",
-          "110 m",
-          "145 m",
-          "190 m",
-          "245 m"
+          "8",
+          "13",
+          "19",
+          "26",
+          "36",
+          "48",
+          "64",
+          "84",
+          "110",
+          "145",
+          "190",
+          "245"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0
       }
     ],
     "fact": "1791'de tamamlanan Brandenburg Kapısı, 9 Kasım 1989'da Duvar'ın yıkılmasıyla birleşik Almanya'nın sembolü haline gelmiştir."
@@ -6701,20 +7092,22 @@ window.GAME_QUESTIONS.world = [
         "label": "Yetişkin Erkek Bir Zürafanın Ulaşabildiği Boy",
         "unit": "metre",
         "ranges": [
-          "2,4 m",
-          "3,3 m",
-          "4,3 m",
-          "5,5-5,8 m",
-          "7,2 m",
-          "9,0 m",
-          "11,2 m",
-          "13,8 m",
-          "17 m",
-          "21 m",
-          "26 m",
-          "32 m"
+          "2.4",
+          "3.3",
+          "4.3",
+          "5.7",
+          "7.2",
+          "9.0",
+          "11.2",
+          "13.8",
+          "17.0",
+          "21.0",
+          "26.0",
+          "32.0"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 1,
+        "exactAnswer": "5,5-5,8 m"
       },
       {
         "label": "Zürafanın Uzun Boynundaki Boyun Omuru Sayısı (İnsanla Aynı!)",
@@ -6733,7 +7126,8 @@ window.GAME_QUESTIONS.world = [
           "88",
           "115"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "5,8 metre boya ulaşan zürafaların dev boyunlarında tıpkı insanlar gibi yalnızca 7 adet (ama her biri ~25 cm'lik) boyun omuru bulunur."
@@ -6766,26 +7160,29 @@ window.GAME_QUESTIONS.world = [
           "2022",
           "2026"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Anten Dahil Toplam Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "255 m",
-          "340 m",
-          "443 m",
-          "555 m",
-          "680 m",
-          "820 m",
-          "980 m",
-          "1.160 m",
-          "1.380 m",
-          "1.640 m",
-          "1.950 m",
-          "2.260 m"
+          "255",
+          "340",
+          "443",
+          "555",
+          "680",
+          "820",
+          "980",
+          "1160",
+          "1380",
+          "1640",
+          "1950",
+          "2260"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "1931 yılında sadece 410 günde tamamlanan 102 katlı Empire State Binası, anteniyle birlikte 443 metre yüksekliğindedir."
@@ -6807,39 +7204,43 @@ window.GAME_QUESTIONS.world = [
         "label": "Koalanın Bir Günde Uyuyarak Geçirdiği Ortalama Süre",
         "unit": "saat",
         "ranges": [
-          "4 saat",
-          "6 saat",
-          "8 saat",
-          "10 saat",
-          "12 saat",
-          "14 saat",
-          "16 saat",
-          "18-20 saat",
-          "21 saat",
-          "22 saat",
-          "23 saat",
-          "24 saat"
+          "4",
+          "6",
+          "8",
+          "10",
+          "12",
+          "14",
+          "16",
+          "19",
+          "21",
+          "22",
+          "23",
+          "24"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "exactAnswer": "18-20 saat"
       },
       {
         "label": "Koalanın Parmak İzlerinin İnsan Parmak İzine Benzerlik Düzeyi",
         "unit": "yaşam süresi (yıl)",
         "ranges": [
-          "3 yıl",
-          "7 yıl",
-          "13-15 yıl",
-          "24 yıl",
-          "36 yıl",
-          "52 yıl",
-          "72 yıl",
-          "98 yıl",
-          "130 yıl",
-          "175 yıl",
-          "230 yıl",
-          "300 yıl"
+          "3",
+          "7",
+          "14",
+          "24",
+          "36",
+          "52",
+          "72",
+          "98",
+          "130",
+          "175",
+          "230",
+          "300"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "13-15 yıl"
       }
     ],
     "fact": "Doğu Avustralya okaliptüs ormanlarında yaşayan koalalar günde 18–20 saat uyur ve doğada 13–15 yıl yaşar; parmak izleri mikroskopta bile insanınkinden zor ayrılır."
@@ -6874,26 +7275,30 @@ window.GAME_QUESTIONS.world = [
           "1540",
           "1660"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Kompleksteki Toplam Oda Sayısı (Efsaneye Göre 9.999)",
         "unit": "oda",
         "ranges": [
           "650",
-          "1.500",
-          "3.000",
-          "5.500",
-          "8.700-9.999",
-          "14.500",
-          "22.000",
-          "33.000",
-          "48.000",
-          "70.000",
-          "100.000",
-          "145.000"
+          "1500",
+          "3000",
+          "5500",
+          "9350",
+          "14500",
+          "22000",
+          "33000",
+          "48000",
+          "70000",
+          "100000",
+          "145000"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "8.700-9.999"
       }
     ],
     "fact": "Pekin merkezindeki Yasak Şehir 1420'de tamamlanmış olup 8.700'den fazla odasıyla dünyanın en büyük antik ahşap saray kompleksidir."
@@ -6921,12 +7326,13 @@ window.GAME_QUESTIONS.world = [
           "430",
           "620",
           "880",
-          "1.250",
-          "1.750",
-          "2.450",
-          "3.150"
+          "1250",
+          "1750",
+          "2450",
+          "3150"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Kanallar Üzerindeki Toplam Yaya Köprüsü Sayısı",
@@ -6935,17 +7341,19 @@ window.GAME_QUESTIONS.world = [
           "45",
           "110",
           "220",
-          "400+",
+          "400",
           "680",
-          "1.080",
-          "1.650",
-          "2.450",
-          "3.600",
-          "5.200",
-          "7.500",
-          "10.800"
+          "1080",
+          "1650",
+          "2450",
+          "3600",
+          "5200",
+          "7500",
+          "10800"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "400+"
       }
     ],
     "fact": "İtalya'nın kuzeydoğusundaki lagünde 118 küçük adacık üzerine kurulan Venedik'i 400'den fazla köprü birbirine bağlar."
@@ -6978,26 +7386,29 @@ window.GAME_QUESTIONS.world = [
           "255",
           "285"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Oyunun Gupta İmparatorluğu Döneminde Ortaya Çıktığı Yüzyıl",
-        "unit": "MS",
+        "unit": "yüzyıl",
         "ranges": [
-          "MÖ 5. yy",
-          "MÖ 1. yy",
-          "MS 3. yy",
-          "MS 6. yy",
-          "MS 9. yy",
-          "MS 12. yy",
-          "MS 15. yy",
-          "MS 17. yy",
-          "MS 18. yy",
-          "MS 19. yy",
-          "MS 20. yy",
-          "MS 21. yy"
+          "-5",
+          "-1",
+          "3",
+          "6",
+          "9",
+          "12",
+          "15",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "MS 6. yüzyılda Hindistan'da 'Çaturanga' adıyla doğan satranç, İran ve İslam dünyası üzerinden Avrupa'ya yayılıp bugünkü 64 karelik halini almıştır."
@@ -7030,26 +7441,29 @@ window.GAME_QUESTIONS.world = [
           "1891",
           "1904"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Resmi Basketbol Potasının Yerden Yüksekliği",
         "unit": "cm",
         "ranges": [
-          "40 cm",
-          "75 cm",
-          "110 cm",
-          "145 cm",
-          "180 cm",
-          "215 cm",
-          "255 cm",
-          "305 cm",
-          "360 cm",
-          "425 cm",
-          "500 cm",
-          "585 cm"
+          "40",
+          "75",
+          "110",
+          "145",
+          "180",
+          "215",
+          "255",
+          "305",
+          "360",
+          "425",
+          "500",
+          "585"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       }
     ],
     "fact": "Dr. James Naismith 1891'de ilk potaları spor salonunun 305 cm (10 fit) yüksekliğindeki balkon korkuluğuna astığı için resmi yükseklik hâlâ 305 cm'dir."
@@ -7082,7 +7496,9 @@ window.GAME_QUESTIONS.world = [
           "1901",
           "1914"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Alfred Nobel'in Adına Kayıtlı İcat/Patent Sayısı",
@@ -7093,15 +7509,16 @@ window.GAME_QUESTIONS.world = [
           "355",
           "540",
           "800",
-          "1.150",
-          "1.650",
-          "2.350",
-          "3.300",
-          "4.600",
-          "5.900",
-          "7.200"
+          "1150",
+          "1650",
+          "2350",
+          "3300",
+          "4600",
+          "5900",
+          "7200"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Dinamit dahil 355 patente sahip İsveçli mucit Alfred Nobel'in vasiyetiyle 1901'den bu yana Nobel Ödülleri verilmektedir."
@@ -7134,7 +7551,9 @@ window.GAME_QUESTIONS.world = [
           "1750",
           "1815"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Katedraldeki Renkli Ana Kubbe (Şapel) Sayısı",
@@ -7153,7 +7572,8 @@ window.GAME_QUESTIONS.world = [
           "55",
           "72"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       }
     ],
     "fact": "Moskova Kızıl Meydan'da 1561'de tamamlanan Aziz Vasil Katedrali, ortadaki ana kule etrafında yükselen 9 ayrı rengarenk şapelden oluşur."
@@ -7186,7 +7606,9 @@ window.GAME_QUESTIONS.world = [
           "2025",
           "2026"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Tango Müziğinin Simgesi Bandoneon Çalgısındaki Standart Düğme Sayısı",
@@ -7205,7 +7627,8 @@ window.GAME_QUESTIONS.world = [
           "205",
           "280"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       }
     ],
     "fact": "Arjantin ve Uruguay'daki Rio de la Plata kıyılarında doğan Tango 2009'da UNESCO mirası olmuştur; ikonik çalgısı bandoneonda 71 düğme bulunur."
@@ -7226,20 +7649,22 @@ window.GAME_QUESTIONS.world = [
         "label": "Kakaonun İspanyol Kaşiflerle Avrupa'ya İlk Kez Taşındığı Yüzyıl",
         "unit": "yüzyıl",
         "ranges": [
-          "10. yy",
-          "11. yy",
-          "12. yy",
-          "13. yy",
-          "14. yy",
-          "15. yy",
-          "16. yy",
-          "17. yy",
-          "18. yy",
-          "19. yy",
-          "20. yy",
-          "21. yy"
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "1 Kilogram Kakao Çekirdeği İçin Gereken Ortalama Kakao Meyvesi (Kapsül) Sayısı",
@@ -7248,7 +7673,7 @@ window.GAME_QUESTIONS.world = [
           "3",
           "8",
           "16",
-          "25-30",
+          "28",
           "50",
           "80",
           "125",
@@ -7258,7 +7683,9 @@ window.GAME_QUESTIONS.world = [
           "620",
           "900"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "25-30"
       }
     ],
     "fact": "Mezoamerika'da binlerce yıl önce içecek olarak tüketilen kakao 16. yüzyılda Avrupa'ya taşınmıştır; 1 kg kuru çekirdek için ~25–30 kakao meyvesi gerekir."
@@ -7278,39 +7705,43 @@ window.GAME_QUESTIONS.world = [
         "label": "General Sherman Ağacının Yerden Boyu",
         "unit": "metre",
         "ranges": [
-          "9 m",
-          "19 m",
-          "28 m",
-          "44 m",
-          "62 m",
-          "83,8 m",
-          "112 m",
-          "148 m",
-          "192 m",
-          "248 m",
-          "318 m",
-          "405 m"
+          "9",
+          "19",
+          "28",
+          "44",
+          "62",
+          "84",
+          "112",
+          "148",
+          "192",
+          "248",
+          "318",
+          "405"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "exactAnswer": "83,8 m"
       },
       {
         "label": "Ağacın Tahmini Yaşı",
         "unit": "yıl",
         "ranges": [
-          "350 yıl",
-          "750 yıl",
-          "1.400 yıl",
-          "2.200-2.700 yıl",
-          "4.200 yıl",
-          "6.500 yıl",
-          "9.800 yıl",
-          "14.500 yıl",
-          "21.000 yıl",
-          "30.000 yıl",
-          "43.000 yıl",
-          "60.000 yıl"
+          "350",
+          "750",
+          "1400",
+          "2450",
+          "4200",
+          "6500",
+          "9800",
+          "14500",
+          "21000",
+          "30000",
+          "43000",
+          "60000"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "2.200-2.700 yıl"
       }
     ],
     "fact": "Kaliforniya Sekoya Milli Parkı'ndaki 83,8 metre boyundaki General Sherman yaklaşık 2.200–2.700 yaşındadır ve gövde çapı 11 metreyi aşar."
@@ -7345,26 +7776,30 @@ window.GAME_QUESTIONS.world = [
           "1919",
           "1948"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Festivalin Her Yıl Sürdüğü Gün Sayısı",
         "unit": "gün",
         "ranges": [
-          "3 gün",
-          "6 gün",
-          "10 gün",
-          "16-18 gün",
-          "28 gün",
-          "42 gün",
-          "60 gün",
-          "85 gün",
-          "120 gün",
-          "165 gün",
-          "225 gün",
-          "300 gün"
+          "3",
+          "6",
+          "10",
+          "17",
+          "28",
+          "42",
+          "60",
+          "85",
+          "120",
+          "165",
+          "225",
+          "300"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "16-18 gün"
       }
     ],
     "fact": "1810'dan bu yana Münih'te düzenlenen Oktoberfest, adının aksine çoğunlukla Eylül sonunda başlayıp 16–18 gün sürer."
@@ -7386,39 +7821,41 @@ window.GAME_QUESTIONS.world = [
         "label": "Heykelin Pençeden Kuyruğa Toplam Uzunluğu",
         "unit": "metre",
         "ranges": [
-          "4 m",
-          "7 m",
-          "10 m",
-          "12 m",
-          "15 m",
-          "18 m",
-          "32 m",
-          "50 m",
-          "73 m",
-          "102 m",
-          "140 m",
-          "190 m"
+          "4",
+          "7",
+          "10",
+          "12",
+          "15",
+          "18",
+          "32",
+          "50",
+          "73",
+          "102",
+          "140",
+          "190"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       },
       {
         "label": "Yerden Baş Tepesine Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "2 m",
-          "3 m",
-          "4 m",
-          "5 m",
-          "6 m",
-          "10 m",
-          "15 m",
-          "20 m",
-          "29 m",
-          "42 m",
-          "60 m",
-          "84 m"
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "10",
+          "15",
+          "20",
+          "29",
+          "42",
+          "60",
+          "84"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       }
     ],
     "fact": "Mısır Gize'deki tek parça kayadan oyulmuş Büyük Sfenks 73 metre uzunluğunda ve 20 metre yüksekliğindedir."
@@ -7443,20 +7880,21 @@ window.GAME_QUESTIONS.world = [
         "label": "Yetişkin Bir Büyük Beyaz Köpekbalığının Ulaşabildiği Maksimum Boy",
         "unit": "metre",
         "ranges": [
-          "0,5 m",
-          "0,8 m",
-          "1,2 m",
-          "1,5 m",
-          "1,8 m",
-          "3,0 m",
-          "4,4 m",
-          "6,0 m",
-          "8,5 m",
-          "11,5 m",
-          "15,5 m",
-          "20,5 m"
+          "0.5",
+          "0.8",
+          "1.2",
+          "1.5",
+          "1.8",
+          "3.0",
+          "4.4",
+          "6.0",
+          "8.5",
+          "11.5",
+          "15.5",
+          "20.5"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 1
       },
       {
         "label": "Ağzında Sıralar Halinde Bulunan Toplam Üçgen Diş Sayısı",
@@ -7472,10 +7910,11 @@ window.GAME_QUESTIONS.world = [
           "300",
           "550",
           "950",
-          "1.600",
-          "2.600"
+          "1600",
+          "2600"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       }
     ],
     "fact": "6 metre uzunluğa ulaşabilen Büyük Beyaz Köpekbalığı'nın ağzında 7 sıra halinde yaklaşık 300 keskin diş bulunur ve dökülen dişler sürekli yenilenir."
@@ -7495,39 +7934,43 @@ window.GAME_QUESTIONS.world = [
         "label": "Sumo Müsabakalarının Yapıldığı Dairesel Ringin (Dohyo) Çapı",
         "unit": "metre",
         "ranges": [
-          "0,5 m",
-          "0,7 m",
-          "1 m",
-          "1,2 m",
-          "1,5 m",
-          "2,4 m",
-          "3,4 m",
-          "4,55 m",
-          "6,5 m",
-          "9,0 m",
-          "12,5 m",
-          "17 m"
+          "0.5",
+          "0.7",
+          "1.0",
+          "1.2",
+          "1.5",
+          "2.4",
+          "3.4",
+          "4.6",
+          "6.5",
+          "9.0",
+          "12.5",
+          "17.0"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 1,
+        "exactAnswer": "4,55 m"
       },
       {
         "label": "Profesyonel Bir Sumo Güreşçisinin Günde Tükettiği Ortalama Kalori (Chanko-nabe)",
         "unit": "kcal",
         "ranges": [
-          "1.800",
-          "2.800",
-          "4.200",
-          "7.000-10.000",
-          "15.000",
-          "22.000",
-          "32.000",
-          "45.000",
-          "64.000",
-          "90.000",
-          "125.000",
-          "175.000"
+          "1800",
+          "2800",
+          "4200",
+          "8500",
+          "15000",
+          "22000",
+          "32000",
+          "45000",
+          "64000",
+          "90000",
+          "125000",
+          "175000"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "7.000-10.000"
       }
     ],
     "fact": "Japonya'nın geleneksel sporu Sumo, 4,55 metre çapındaki kil ringde yapılır ve üst düzey güreşçiler günde 7.000–10.000 kalori tüketir."
@@ -7550,20 +7993,22 @@ window.GAME_QUESTIONS.world = [
         "label": "Şelalenin Toplam Düşüş Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "680 m",
-          "979 m",
-          "1.350 m",
-          "1.800 m",
-          "2.350 m",
-          "3.050 m",
-          "3.900 m",
-          "5.000 m",
-          "6.400 m",
-          "8.200 m",
-          "10.000 m",
-          "11.800 m"
+          "680",
+          "980",
+          "1350",
+          "1800",
+          "2350",
+          "3050",
+          "3900",
+          "5000",
+          "6400",
+          "8200",
+          "10000",
+          "11800"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0,
+        "exactAnswer": "979 m"
       },
       {
         "label": "Amerikalı Pilot Jimmie Angel'ın Şelaleyi Uçakla Keşfettiği Yıl",
@@ -7582,7 +8027,9 @@ window.GAME_QUESTIONS.world = [
           "1994",
           "2005"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Venezuela'daki Auyán-tepui masasından dökülen 979 metrelik Angel Şelalesi, 1933'te pilot Jimmie Angel tarafından havadan dünyaya tanıtılmıştır."
@@ -7604,20 +8051,21 @@ window.GAME_QUESTIONS.world = [
         "label": "Kayalığın Çevre Çölden Yükselen Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "245 m",
-          "348 m",
-          "485 m",
-          "660 m",
-          "880 m",
-          "1.160 m",
-          "1.520 m",
-          "1.980 m",
-          "2.560 m",
-          "3.300 m",
-          "4.040 m",
-          "4.780 m"
+          "245",
+          "348",
+          "485",
+          "660",
+          "880",
+          "1160",
+          "1520",
+          "1980",
+          "2560",
+          "3300",
+          "4040",
+          "4780"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       },
       {
         "label": "Aborjinlere Saygı Gereği Kayaya Tırmanışın Kalıcı Olarak Yasaklandığı Yıl",
@@ -7636,7 +8084,9 @@ window.GAME_QUESTIONS.world = [
           "2024",
           "2025"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Orta Avustralya çölündeki 348 metre yüksekliğindeki Uluru'nun büyük kısmı yer altındadır; 2019'dan beri tırmanış yasaktır."
@@ -7659,20 +8109,22 @@ window.GAME_QUESTIONS.world = [
         "label": "Tünelin Toplam Uzunluğu (37,9 km'si Deniz Altında — Dünya Rekoru)",
         "unit": "km",
         "ranges": [
-          "4 km",
-          "14 km",
-          "24 km",
-          "36 km",
-          "50,5 km",
-          "70 km",
-          "96 km",
-          "130 km",
-          "175 km",
-          "235 km",
-          "315 km",
-          "420 km"
+          "4",
+          "14",
+          "24",
+          "36",
+          "51",
+          "70",
+          "96",
+          "130",
+          "175",
+          "235",
+          "315",
+          "420"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "50,5 km"
       },
       {
         "label": "Resmi Açılış Yılı",
@@ -7691,7 +8143,9 @@ window.GAME_QUESTIONS.world = [
           "2010",
           "2014"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "1994 yılında açılan 50,5 km'lik Manş Tüneli, 37,9 km ile dünyanın en uzun deniz altı bölümüne sahip tünelidir."
@@ -7724,7 +8178,9 @@ window.GAME_QUESTIONS.world = [
           "1964",
           "1973"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Fleming, Florey ve Chain'in Nobel Tıp Ödülünü Kazandığı Yıl",
@@ -7743,7 +8199,9 @@ window.GAME_QUESTIONS.world = [
           "2016",
           "2024"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Londra'da 1928'de unutulan bir petri kabında keşfedilen penisilin, II. Dünya Savaşı'nda milyonlarca hayat kurtarıp 1945 Nobel Tıp Ödülü'nü getirdi."
@@ -7765,39 +8223,43 @@ window.GAME_QUESTIONS.world = [
         "label": "Orangutanların Doğal Ortamdaki Ortalama Yaşam Süresi",
         "unit": "yıl",
         "ranges": [
-          "8 yıl",
-          "15 yıl",
-          "24 yıl",
-          "35-45 yıl",
-          "65 yıl",
-          "90 yıl",
-          "125 yıl",
-          "170 yıl",
-          "230 yıl",
-          "310 yıl",
-          "415 yıl",
-          "550 yıl"
+          "8",
+          "15",
+          "24",
+          "40",
+          "65",
+          "90",
+          "125",
+          "170",
+          "230",
+          "310",
+          "415",
+          "550"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "35-45 yıl"
       },
       {
         "label": "Bir Anne Orangutanın Yavrusuna Bakıp Eğittiği Süre (Memeliler Arasında En Uzunlardan)",
         "unit": "yıl",
         "ranges": [
-          "0,5 yıl",
-          "1,5 yıl",
-          "3 yıl",
-          "6-8 yıl",
-          "13 yıl",
-          "20 yıl",
-          "29 yıl",
-          "40 yıl",
-          "55 yıl",
-          "74 yıl",
-          "98 yıl",
-          "130 yıl"
+          "1",
+          "2",
+          "3",
+          "7",
+          "13",
+          "20",
+          "29",
+          "40",
+          "55",
+          "74",
+          "98",
+          "130"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "6-8 yıl"
       }
     ],
     "fact": "Borneo ve Sumatra yağmur ormanlarında yaşayan orangutanlar yavrularına 6–8 yıl boyunca hayatta kalmayı öğretir ve doğada 35–45 yıl yaşar."
@@ -7821,35 +8283,38 @@ window.GAME_QUESTIONS.world = [
           "285",
           "504",
           "840",
-          "1.350",
-          "2.100",
-          "3.200",
-          "4.800",
-          "7.200",
-          "10.800",
-          "16.000",
-          "21.200"
+          "1350",
+          "2100",
+          "3200",
+          "4800",
+          "7200",
+          "10800",
+          "16000",
+          "21200"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Sailendra Hanedanı Tarafından İnşa Edildiği Yüzyıl",
-        "unit": "MS",
+        "unit": "yüzyıl",
         "ranges": [
-          "MS 1. yy",
-          "MS 3. yy",
-          "MS 6. yy",
-          "MS 9. yy",
-          "MS 12. yy",
-          "MS 14. yy",
-          "MS 16. yy",
-          "MS 17. yy",
-          "MS 18. yy",
-          "MS 19. yy",
-          "MS 20. yy",
-          "MS 21. yy"
+          "1",
+          "3",
+          "6",
+          "9",
+          "12",
+          "14",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Endonezya Cava Adası'nda 9. yüzyılda harç kullanılmadan 2 milyon volkanik taş blokla yapılan Borobudur'da 504 Buda heykeli bulunur."
@@ -7878,31 +8343,34 @@ window.GAME_QUESTIONS.world = [
           "120",
           "320",
           "650",
-          "1.063",
-          "1.800",
-          "3.000",
-          "5.000"
+          "1063",
+          "1800",
+          "3000",
+          "5000"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       },
       {
         "label": "Yetişkin Gümüş Sırtlı (Silverback) Bir Erkek Gorilin Ağırlığı",
         "unit": "kg",
         "ranges": [
-          "45 kg",
-          "80 kg",
-          "125 kg",
-          "180-220 kg",
-          "320 kg",
-          "460 kg",
-          "650 kg",
-          "920 kg",
-          "1.280 kg",
-          "1.780 kg",
-          "2.450 kg",
-          "3.350 kg"
+          "45",
+          "80",
+          "125",
+          "200",
+          "320",
+          "460",
+          "650",
+          "920",
+          "1280",
+          "1780",
+          "2450",
+          "3350"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "180-220 kg"
       }
     ],
     "fact": "Ruanda, Uganda ve Kongo sınırındaki Virunga dağlarında yaşayan 200 kg'lık dağ gorillerinin sayısı koruma sayesinde 1.000'in üzerine çıkmıştır."
@@ -7930,34 +8398,36 @@ window.GAME_QUESTIONS.world = [
           "275",
           "480",
           "800",
-          "1.300",
-          "2.100",
-          "3.300",
-          "5.200",
-          "8.000",
-          "12.000",
-          "16.000"
+          "1300",
+          "2100",
+          "3300",
+          "5200",
+          "8000",
+          "12000",
+          "16000"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "En Ünlü Bölüm 'Şeytan Boğazı'nın (Garganta del Diablo) Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "4 m",
-          "7 m",
-          "10 m",
-          "14 m",
-          "17 m",
-          "20 m",
-          "38 m",
-          "58 m",
-          "82 m",
-          "118 m",
-          "168 m",
-          "238 m"
+          "4",
+          "7",
+          "10",
+          "14",
+          "17",
+          "20",
+          "38",
+          "58",
+          "82",
+          "118",
+          "168",
+          "238"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       }
     ],
     "fact": "Brezilya ve Arjantin sınırındaki Iguazu Şelalesi 2,7 km genişliğe yayılan 275 şelaleden oluşur; en yüksek noktası 82 metredir."
@@ -7992,7 +8462,9 @@ window.GAME_QUESTIONS.world = [
           "1687",
           "1742"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Newton'un 1665 Büyük Veba Salgını Sırasında Kalkülüsü Geliştirdiği Yaş",
@@ -8000,7 +8472,7 @@ window.GAME_QUESTIONS.world = [
         "ranges": [
           "14",
           "18",
-          "22-23",
+          "23",
           "30",
           "38",
           "46",
@@ -8011,7 +8483,9 @@ window.GAME_QUESTIONS.world = [
           "90",
           "98"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "22-23"
       }
     ],
     "fact": "1665 veba karantinasında henüz 22–23 yaşındayken kalkülüs ve optiği geliştiren Newton, Principia'yı 1687 yılında yayımlamıştır."
@@ -8034,20 +8508,21 @@ window.GAME_QUESTIONS.world = [
         "label": "Her Bir Başkan Yüzünün Kayaya Oyulmuş Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "1 m",
-          "5 m",
-          "9 m",
-          "13 m",
-          "18 m",
-          "26 m",
-          "38 m",
-          "55 m",
-          "78 m",
-          "110 m",
-          "155 m",
-          "215 m"
+          "1",
+          "5",
+          "9",
+          "13",
+          "18",
+          "26",
+          "38",
+          "55",
+          "78",
+          "110",
+          "155",
+          "215"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       },
       {
         "label": "Anıtın Dinamit ve Çekiçlerle Tamamlandığı Yıl",
@@ -8066,7 +8541,9 @@ window.GAME_QUESTIONS.world = [
           "2002",
           "2012"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Güney Dakota'daki Rushmore Dağı'nda 1927–1941 yılları arasında oyulan 4 başkanın yüzleri 18 metre yüksekliğindedir."
@@ -8088,39 +8565,41 @@ window.GAME_QUESTIONS.world = [
         "label": "Gölün Toplam Yüzölçümü",
         "unit": "km²",
         "ranges": [
-          "6.000",
-          "12.000",
-          "25.000",
-          "44.000",
-          "68.800",
-          "105.000",
-          "155.000",
-          "225.000",
-          "325.000",
-          "465.000",
-          "660.000",
-          "930.000"
+          "6000",
+          "12000",
+          "25000",
+          "44000",
+          "68800",
+          "105000",
+          "155000",
+          "225000",
+          "325000",
+          "465000",
+          "660000",
+          "930000"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       },
       {
         "label": "Gölün Maksimum Derinliği (Genişliğine Kıyasla Oldukça Sığ)",
         "unit": "metre",
         "ranges": [
-          "5 m",
-          "10 m",
-          "14 m",
-          "18 m",
-          "38 m",
-          "60 m",
-          "84 m",
-          "125 m",
-          "185 m",
-          "270 m",
-          "390 m",
-          "560 m"
+          "5",
+          "10",
+          "14",
+          "18",
+          "38",
+          "60",
+          "84",
+          "125",
+          "185",
+          "270",
+          "390",
+          "560"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       }
     ],
     "fact": "Kenya, Tanzanya ve Uganda arasındaki 68.800 km²'lik Victoria Gölü, Nil Nehri'nin ana kaynağıdır ve en derin yeri sadece 84 metredir."
@@ -8140,39 +8619,42 @@ window.GAME_QUESTIONS.world = [
         "label": "Tapınağın Girişindeki Oturan Dev II. Ramses Heykellerinin Boyu",
         "unit": "metre",
         "ranges": [
-          "10 m",
-          "15 m",
-          "20 m",
-          "29 m",
-          "42 m",
-          "60 m",
-          "84 m",
-          "116 m",
-          "158 m",
-          "215 m",
-          "290 m",
-          "365 m"
+          "10",
+          "15",
+          "20",
+          "29",
+          "42",
+          "60",
+          "84",
+          "116",
+          "158",
+          "215",
+          "290",
+          "365"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Güneş Işınlarının Yılda Tam 2 Kez Tapınağın En İçindeki Heykelleri Aydınlattığı Derinlik",
         "unit": "metre",
         "ranges": [
-          "15 m",
-          "28 m",
-          "44 m",
-          "60-65 m",
-          "95 m",
-          "138 m",
-          "198 m",
-          "280 m",
-          "395 m",
-          "550 m",
-          "760 m",
-          "1.050 m"
+          "15",
+          "28",
+          "44",
+          "63",
+          "95",
+          "138",
+          "198",
+          "280",
+          "395",
+          "550",
+          "760",
+          "1050"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "60-65 m"
       }
     ],
     "fact": "Güney Mısır'daki 20 metre yüksekliğinde heykellere sahip Abu Simbel, UNESCO öncülüğünde taşınarak sular altında kalmaktan kurtarılmıştır."
@@ -8207,7 +8689,8 @@ window.GAME_QUESTIONS.world = [
           "430",
           "515"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       },
       {
         "label": "Ülkenin Bağımsızlığını Kazandığı Yıl",
@@ -8226,7 +8709,9 @@ window.GAME_QUESTIONS.world = [
           "1947",
           "1955"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Hindistan ve Nepal'de bahar dolunayında kutlanan Holi binlerce yıllıktır; Hindistan Anayasası'nda 22 tanınmış resmi dil yer alır."
@@ -8248,20 +8733,22 @@ window.GAME_QUESTIONS.world = [
         "label": "Kulenin Toplam Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "30 m",
-          "55 m",
-          "85 m",
-          "110 m",
-          "140 m",
-          "165 m",
-          "195 m",
-          "220 m",
-          "310 m",
-          "420 m",
-          "553,3 m",
-          "710 m"
+          "30",
+          "55",
+          "85",
+          "110",
+          "140",
+          "165",
+          "195",
+          "220",
+          "310",
+          "420",
+          "553",
+          "710"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0,
+        "exactAnswer": "553,3 m"
       },
       {
         "label": "Resmi Açılış Yılı",
@@ -8280,7 +8767,9 @@ window.GAME_QUESTIONS.world = [
           "2004",
           "2010"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Toronto'da 1976'da açılan 553,3 metrelik CN Kulesi, 2007'ye kadar dünyanın en yüksek bağımsız yapısı unvanını taşımıştır."
@@ -8314,26 +8803,29 @@ window.GAME_QUESTIONS.world = [
           "285",
           "350"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       },
       {
         "label": "Tek Bir Devekuşu Yumurtasının Ortalama Ağırlığı (~24 Tavuk Yumurtasına Eşit)",
         "unit": "kg",
         "ranges": [
-          "0,3 kg",
-          "0,6 kg",
-          "1,0 kg",
-          "1,4-1,5 kg",
-          "2,4 kg",
-          "3,6 kg",
-          "5,2 kg",
-          "7,4 kg",
-          "10,4 kg",
-          "14,5 kg",
-          "20 kg",
-          "28 kg"
+          "0.3",
+          "0.6",
+          "1.0",
+          "1.5",
+          "2.4",
+          "3.6",
+          "5.2",
+          "7.4",
+          "10.4",
+          "14.5",
+          "20.0",
+          "28.0"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 1,
+        "exactAnswer": "1,4-1,5 kg"
       }
     ],
     "fact": "Afrika savanlarında yaşayan devekuşları saatte 70 km hızla koşar ve 1,4–1,5 kg ağırlığında dünyanın en büyük kuş yumurtasını bırakır."
@@ -8369,26 +8861,28 @@ window.GAME_QUESTIONS.world = [
           "95",
           "110"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       },
       {
         "label": "Nehrin Toplam Uzunluğu",
         "unit": "km",
         "ranges": [
-          "120 km",
-          "240 km",
-          "360 km",
-          "490 km",
-          "610 km",
-          "730 km",
-          "850 km",
-          "1.400 km",
-          "2.050 km",
-          "2.850 km",
-          "3.850 km",
-          "5.100 km"
+          "120",
+          "240",
+          "360",
+          "490",
+          "610",
+          "730",
+          "850",
+          "1400",
+          "2050",
+          "2850",
+          "3850",
+          "5100"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       }
     ],
     "fact": "Almanya'dan doğup 10 ülkeden ve 4 başkentten (Viyana, Bratislava, Budapeşte, Belgrad) geçerek Karadeniz'e dökülen Tuna 2.850 km uzunluğundadır."
@@ -8422,26 +8916,30 @@ window.GAME_QUESTIONS.world = [
           "2024",
           "2026"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "2026 İtibarıyla Dünyadaki Aktif İnternet Kullanıcısı Sayısı (Yaklaşık)",
         "unit": "milyar",
         "ranges": [
-          "1,2",
-          "2,1",
-          "3,2",
-          "4,4",
-          "5,5-6,0",
-          "7,0",
-          "7,6",
-          "8,0",
-          "8,2",
-          "8,5",
-          "9,0",
-          "10,0"
+          "1.2",
+          "2.1",
+          "3.2",
+          "4.4",
+          "5.8",
+          "7.0",
+          "7.6",
+          "8.0",
+          "8.2",
+          "8.5",
+          "9.0",
+          "10.0"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 1,
+        "exactAnswer": "5,5-6,0"
       }
     ],
     "fact": "İngiliz bilim insanı Tim Berners-Lee 1989'da Cenevre'deki CERN'de WWW'yi tasarlamış ve ilk web sitesini 1991'de dünyaya açmıştır."
@@ -8464,20 +8962,21 @@ window.GAME_QUESTIONS.world = [
         "label": "Sarayın Deniz Seviyesinden Yüksekliği (Dünyanın En Yüksek Sarayı)",
         "unit": "metre",
         "ranges": [
-          "300 m",
-          "600 m",
-          "900 m",
-          "1.200 m",
-          "1.900 m",
-          "2.750 m",
-          "3.700 m",
-          "4.750 m",
-          "5.950 m",
-          "7.300 m",
-          "8.800 m",
-          "10.500 m"
+          "300",
+          "600",
+          "900",
+          "1200",
+          "1900",
+          "2750",
+          "3700",
+          "4750",
+          "5950",
+          "7300",
+          "8800",
+          "10500"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       },
       {
         "label": "13 Katlı Saray Kompleksindeki Oda Sayısı",
@@ -8487,16 +8986,17 @@ window.GAME_QUESTIONS.world = [
           "120",
           "300",
           "600",
-          "1.000",
-          "1.650",
-          "2.600",
-          "4.000",
-          "6.000",
-          "8.800",
-          "12.800",
-          "18.500"
+          "1000",
+          "1650",
+          "2600",
+          "4000",
+          "6000",
+          "8800",
+          "12800",
+          "18500"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       }
     ],
     "fact": "Tibet Lhasa'da 3.700 metre yüksekliğindeki Kızıl Tepe üzerinde kurulu Potala Sarayı 13 katlıdır ve yaklaşık 1.000 odadan oluşur."
@@ -8516,39 +9016,43 @@ window.GAME_QUESTIONS.world = [
         "label": "Yetişkin Dişi Bir Yeşil Anakondanın Ulaşabildiği Maksimum Ağırlık",
         "unit": "kg",
         "ranges": [
-          "25 kg",
-          "60 kg",
-          "120 kg",
-          "220-250 kg",
-          "400 kg",
-          "620 kg",
-          "950 kg",
-          "1.400 kg",
-          "2.050 kg",
-          "2.950 kg",
-          "4.200 kg",
-          "6.000 kg"
+          "25",
+          "60",
+          "120",
+          "235",
+          "400",
+          "620",
+          "950",
+          "1400",
+          "2050",
+          "2950",
+          "4200",
+          "6000"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "220-250 kg"
       },
       {
         "label": "Ulaşabildiği Maksimum Uzunluk",
         "unit": "metre",
         "ranges": [
-          "2,5 m",
-          "4,2 m",
-          "6,2 m",
-          "8-9 m",
-          "12 m",
-          "16 m",
-          "21 m",
-          "28 m",
-          "36 m",
-          "47 m",
-          "60 m",
-          "78 m"
+          "3",
+          "4",
+          "6",
+          "9",
+          "12",
+          "16",
+          "21",
+          "28",
+          "36",
+          "47",
+          "60",
+          "78"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "8-9 m"
       }
     ],
     "fact": "Güney Amerika'nın Amazon ve Orinoco havzalarında yaşayan Yeşil Anakondalar 8–9 metre uzunluğa ve 220–250 kg ağırlığa ulaşabilir."
@@ -8568,39 +9072,41 @@ window.GAME_QUESTIONS.world = [
         "label": "Ülkenin En Uzun ve En Derin Fiyordu Sognefjord'un Uzunluğu",
         "unit": "km",
         "ranges": [
-          "130 km",
-          "205 km",
-          "310 km",
-          "455 km",
-          "650 km",
-          "910 km",
-          "1.260 km",
-          "1.730 km",
-          "2.350 km",
-          "3.200 km",
-          "4.050 km",
-          "4.900 km"
+          "130",
+          "205",
+          "310",
+          "455",
+          "650",
+          "910",
+          "1260",
+          "1730",
+          "2350",
+          "3200",
+          "4050",
+          "4900"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       },
       {
         "label": "Sognefjord'un Ulaştığı Maksimum Su Derinliği",
         "unit": "metre",
         "ranges": [
-          "840 m",
-          "1.308 m",
-          "1.950 m",
-          "2.800 m",
-          "3.950 m",
-          "5.500 m",
-          "7.500 m",
-          "10.200 m",
-          "13.800 m",
-          "18.500 m",
-          "23.200 m",
-          "27.900 m"
+          "840",
+          "1308",
+          "1950",
+          "2800",
+          "3950",
+          "5500",
+          "7500",
+          "10200",
+          "13800",
+          "18500",
+          "23200",
+          "27900"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "Norveç'teki Sognefjord 205 km boyunca karanın içine sokulur ve 1.308 metre derinliğe iner."
@@ -8633,26 +9139,29 @@ window.GAME_QUESTIONS.world = [
           "1936",
           "1958"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Patlamanın Oluşturduğu Basınç Dalgasının Dünya Çevresinde Döndüğü Tur Sayısı",
         "unit": "tur",
         "ranges": [
-          "2 tur",
-          "4 tur",
-          "7 tur",
-          "12 tur",
-          "19 tur",
-          "28 tur",
-          "40 tur",
-          "56 tur",
-          "78 tur",
-          "108 tur",
-          "150 tur",
-          "190 tur"
+          "2",
+          "4",
+          "7",
+          "12",
+          "19",
+          "28",
+          "40",
+          "56",
+          "78",
+          "108",
+          "150",
+          "190"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Endonezya Sunda Boğazı'ndaki Krakatoa'nın 1883 patlaması öylesine şiddetliydi ki şok dalgası barometrelerde Dünya etrafında tam 7 kez kaydedildi."
@@ -8685,18 +9194,20 @@ window.GAME_QUESTIONS.world = [
           "2019",
           "2026"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "İnsan Genomundaki Toplam DNA Baz Çifti Sayısı (Yaklaşık)",
         "unit": "milyar",
         "ranges": [
-          "0,3",
-          "0,8",
-          "1,7",
-          "3,0-3,2",
-          "5,5",
-          "9,5",
+          "0",
+          "1",
+          "2",
+          "3",
+          "6",
+          "10",
           "16",
           "26",
           "42",
@@ -8704,7 +9215,9 @@ window.GAME_QUESTIONS.world = [
           "110",
           "175"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "3,0-3,2"
       }
     ],
     "fact": "İngiltere'de (Cambridge ve Londra) 1953'te çözülen DNA çift sarmalı, tek bir insan hücresinde yaklaşık 3 milyar baz çifti taşır."
@@ -8724,39 +9237,43 @@ window.GAME_QUESTIONS.world = [
         "label": "Dev Bir Baobab Ağacının Gövdesinde Depolayabildiği Su Miktarı",
         "unit": "litre",
         "ranges": [
-          "3.000",
-          "12.000",
-          "38.000",
-          "100.000-120.000",
-          "250.000",
-          "500.000",
-          "950.000",
-          "1.750.000",
-          "3.200.000",
-          "5.800.000",
-          "10.500.000",
-          "19.000.000"
+          "3000",
+          "12000",
+          "38000",
+          "110000",
+          "250000",
+          "500000",
+          "950000",
+          "1750000",
+          "3200000",
+          "5800000",
+          "10500000",
+          "19000000"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "100.000-120.000"
       },
       {
         "label": "En Yaşlı Baobab Ağaçlarının Radyokarbonla Ölçülen Yaşı",
         "unit": "yıl",
         "ranges": [
-          "250 yıl",
-          "600 yıl",
-          "1.200 yıl",
-          "2.000-2.500 yıl",
-          "4.000 yıl",
-          "6.500 yıl",
-          "10.000 yıl",
-          "15.500 yıl",
-          "24.000 yıl",
-          "36.000 yıl",
-          "55.000 yıl",
-          "82.000 yıl"
+          "250",
+          "600",
+          "1200",
+          "2250",
+          "4000",
+          "6500",
+          "10000",
+          "15500",
+          "24000",
+          "36000",
+          "55000",
+          "82000"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "2.000-2.500 yıl"
       }
     ],
     "fact": "Madagaskar ve Güney Afrika'da yetişen 2.000 yılı aşkın ömürlü Baobab ağaçları kurak mevsim için gövdelerinde 120.000 litreye kadar su saklayabilir."
@@ -8778,20 +9295,22 @@ window.GAME_QUESTIONS.world = [
         "label": "Köprünün Orta Açıklık Uzunluğu (1995 Depremiyle 1 Metre Uzadı!)",
         "unit": "metre",
         "ranges": [
-          "110 m",
-          "220 m",
-          "330 m",
-          "430 m",
-          "540 m",
-          "650 m",
-          "1.050 m",
-          "1.500 m",
-          "1.991 m",
-          "2.600 m",
-          "3.350 m",
-          "4.300 m"
+          "110",
+          "220",
+          "330",
+          "430",
+          "540",
+          "650",
+          "1050",
+          "1500",
+          "1990",
+          "2600",
+          "3350",
+          "4300"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "exactAnswer": "1.991 m"
       },
       {
         "label": "Trafiğe Açıldığı Yıl",
@@ -8810,7 +9329,9 @@ window.GAME_QUESTIONS.world = [
           "2009",
           "2014"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Japonya'da 1998'de açılan köprünün 1.990 metre planlanan orta açıklığı, inşaat sırasında yaşanan 1995 Kobe Depremi'nde yer kabuğunun kaymasıyla 1.991 metreye çıktı."
@@ -8845,26 +9366,29 @@ window.GAME_QUESTIONS.world = [
           "350",
           "550"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       },
       {
         "label": "Yetişkin Bir Arı Sinek Kuşunun Ağırlığı (Bir Madeni Paradan Hafif)",
         "unit": "gram",
         "ranges": [
-          "0,4 g",
-          "0,9 g",
-          "1,6-2,0 g",
-          "4 g",
-          "8 g",
-          "15 g",
-          "28 g",
-          "50 g",
-          "90 g",
-          "160 g",
-          "280 g",
-          "480 g"
+          "0",
+          "1",
+          "2",
+          "4",
+          "8",
+          "15",
+          "28",
+          "50",
+          "90",
+          "160",
+          "280",
+          "480"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "1,6-2,0 g"
       }
     ],
     "fact": "Küba'da yaşayan Arı Sinek Kuşu yalnızca 5–6 cm boyunda ve 2 gram ağırlığındadır; havada asılı kalmak için saniyede 80 kez kanat çırpar."
@@ -8897,7 +9421,9 @@ window.GAME_QUESTIONS.world = [
           "2022",
           "2024"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Profesyonel Bir Flamenko Dansçısının Saniyede Yapabildiği Rekor Ayak Vuruşu (Zapateado)",
@@ -8906,7 +9432,7 @@ window.GAME_QUESTIONS.world = [
           "2",
           "4",
           "7",
-          "12-16",
+          "14",
           "24",
           "35",
           "50",
@@ -8916,7 +9442,9 @@ window.GAME_QUESTIONS.world = [
           "175",
           "235"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "12-16"
       }
     ],
     "fact": "İspanya Endülüs bölgesinde doğan Flamenko 2010'da UNESCO mirası seçilmiştir; usta dansçılar saniyede 12–16 ritmik ayak vuruşuna ulaşabilir."
@@ -8939,20 +9467,22 @@ window.GAME_QUESTIONS.world = [
         "label": "Okyanus Tabanından Zirvesine Toplam Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "1.100 m",
-          "2.800 m",
-          "4.500 m",
-          "6.200 m",
-          "8.100 m",
-          "10.210 m",
-          "12.800 m",
-          "15.800 m",
-          "19.500 m",
-          "24.000 m",
-          "29.500 m",
-          "36.000 m"
+          "1100",
+          "2800",
+          "4500",
+          "6200",
+          "8100",
+          "10200",
+          "12800",
+          "15800",
+          "19500",
+          "24000",
+          "29500",
+          "36000"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "exactAnswer": "10.210 m"
       },
       {
         "label": "Zirvesinde Bulunan Uluslararası Dev Astronomi Teleskobu Sayısı",
@@ -8971,7 +9501,8 @@ window.GAME_QUESTIONS.world = [
           "270",
           "350"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Hawaii'deki Mauna Kea'nın deniz üstü yüksekliği 4.207 metre olsa da okyanus dibinden zirveye 10.210 metredir ve zirvesinde 13 dev teleskop bulunur."
@@ -9004,7 +9535,9 @@ window.GAME_QUESTIONS.world = [
           "1928",
           "1943"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Dünya Çapında Adına Tescil Edilen Yaklaşık Patent Sayısı",
@@ -9019,11 +9552,12 @@ window.GAME_QUESTIONS.world = [
           "300",
           "550",
           "950",
-          "1.600",
-          "2.600",
-          "4.200"
+          "1600",
+          "2600",
+          "4200"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       }
     ],
     "fact": "1856'da bugünkü Hırvatistan topraklarında doğan Nikola Tesla, yaklaşık 300 patentle modern elektrik şebekelerinin temelini atmıştır."
@@ -9045,39 +9579,43 @@ window.GAME_QUESTIONS.world = [
         "label": "Doğrulanmış Maksimum Vücut Uzunluğu",
         "unit": "metre",
         "ranges": [
-          "4 m",
-          "7 m",
-          "12 m",
-          "18-19 m",
-          "26 m",
-          "35 m",
-          "47 m",
-          "63 m",
-          "84 m",
-          "112 m",
-          "148 m",
-          "195 m"
+          "4",
+          "7",
+          "12",
+          "19",
+          "26",
+          "35",
+          "47",
+          "63",
+          "84",
+          "112",
+          "148",
+          "195"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "18-19 m"
       },
       {
         "label": "Deri Kalınlığı (Dünyadaki Tüm Hayvanlar Arasında En Kalın Deri)",
         "unit": "cm",
         "ranges": [
-          "1 cm",
-          "3 cm",
-          "6 cm",
-          "10-15 cm",
-          "24 cm",
-          "36 cm",
-          "54 cm",
-          "78 cm",
-          "112 cm",
-          "160 cm",
-          "225 cm",
-          "315 cm"
+          "1",
+          "3",
+          "6",
+          "13",
+          "24",
+          "36",
+          "54",
+          "78",
+          "112",
+          "160",
+          "225",
+          "315"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "10-15 cm"
       }
     ],
     "fact": "Tropikal okyanuslarda yaşayan Balina Köpekbalığı 18 metreyi aşan boyu ve 10–15 cm kalınlığındaki benekli derisiyle gezegenin en büyük balığıdır."
@@ -9100,39 +9638,41 @@ window.GAME_QUESTIONS.world = [
         "label": "Çölün Toplam Yüzölçümü",
         "unit": "milyon km²",
         "ranges": [
-          "0,45",
-          "0,85",
-          "1,3",
-          "2,1",
-          "3,2",
-          "4,8",
-          "7,0",
-          "10,2",
-          "14,8",
-          "21,5",
-          "31,0",
-          "40"
+          "0.5",
+          "0.9",
+          "1.3",
+          "2.1",
+          "3.2",
+          "4.8",
+          "7.0",
+          "10.2",
+          "14.8",
+          "21.5",
+          "31.0",
+          "40.0"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 1
       },
       {
         "label": "Çölde Kış Aylarında Hava Sıcaklığının Düşebildiği Aşırı Seviye",
         "unit": "°C",
         "ranges": [
-          "-95 °C",
-          "-75 °C",
-          "-58 °C",
-          "-40 °C",
-          "-26 °C",
-          "-15 °C",
-          "-6 °C",
-          "0 °C",
-          "+8 °C",
-          "+18 °C",
-          "+28 °C",
-          "+40 °C"
+          "-95",
+          "-75",
+          "-58",
+          "-40",
+          "-26",
+          "-15",
+          "-6",
+          "0",
+          "8",
+          "18",
+          "28",
+          "40"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0
       }
     ],
     "fact": "Moğolistan ve Kuzey Çin'deki 1,3 milyon km²'lik Gobi Çölü'nde sıcaklık yazın +45 °C'ye çıkıp kışın -40 °C'ye kadar düşebilir."
@@ -9165,7 +9705,9 @@ window.GAME_QUESTIONS.world = [
           "2020",
           "2021"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Kore Mutfağında Kayıtlı Farklı Kimchi Çeşidi Sayısı",
@@ -9174,17 +9716,19 @@ window.GAME_QUESTIONS.world = [
           "12",
           "35",
           "85",
-          "180-200",
+          "190",
           "350",
           "580",
           "920",
-          "1.450",
-          "2.250",
-          "3.500",
-          "5.400",
-          "8.200"
+          "1450",
+          "2250",
+          "3500",
+          "5400",
+          "8200"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "180-200"
       }
     ],
     "fact": "Kore Yarımadası'nda yaklaşık 200 farklı çeşidi yapılan Kimchi geleneği 2013 yılında UNESCO Somut Olmayan Kültürel Miras Listesi'ne girmiştir."
@@ -9207,20 +9751,21 @@ window.GAME_QUESTIONS.world = [
         "label": "Mississippi–Missouri Sisteminin Toplam Uzunluğu",
         "unit": "km",
         "ranges": [
-          "2.900",
-          "4.300",
-          "6.275",
-          "8.400",
-          "11.000",
-          "14.200",
-          "18.200",
-          "23.200",
-          "29.500",
-          "37.500",
-          "47.500",
-          "57.500"
+          "2900",
+          "4300",
+          "6275",
+          "8400",
+          "11000",
+          "14200",
+          "18200",
+          "23200",
+          "29500",
+          "37500",
+          "47500",
+          "57500"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Nehir Havzasının Drenaj Alanının Kapladığı Eyalet Sayısı",
@@ -9239,7 +9784,8 @@ window.GAME_QUESTIONS.world = [
           "90",
           "105"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       }
     ],
     "fact": "6.275 km'lik Mississippi–Missouri sistemi 31 ABD eyaletinin sularını toplayarak denize taşır."
@@ -9260,28 +9806,30 @@ window.GAME_QUESTIONS.world = [
         "label": "Tek Bir Yaprak Öğününü Tamamen Sindirme Süresi",
         "unit": "gün",
         "ranges": [
-          "1 gün",
-          "3 gün",
-          "7 gün",
-          "14-30 gün",
-          "55 gün",
-          "90 gün",
-          "145 gün",
-          "230 gün",
-          "360 gün",
-          "550 gün",
-          "850 gün",
-          "1.300 gün"
+          "1",
+          "3",
+          "7",
+          "22",
+          "55",
+          "90",
+          "145",
+          "230",
+          "360",
+          "550",
+          "850",
+          "1300"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "14-30 gün"
       },
       {
         "label": "Ağaçta İlerlerken Ortalama Hareket Hızı",
         "unit": "metre/dk",
         "ranges": [
-          "0,3",
-          "1,0",
-          "2-4",
+          "0",
+          "1",
+          "3",
           "9",
           "18",
           "34",
@@ -9290,9 +9838,11 @@ window.GAME_QUESTIONS.world = [
           "195",
           "340",
           "590",
-          "1.000"
+          "1000"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "2-4"
       }
     ],
     "fact": "Orta ve Güney Amerika yağmur ormanlarında yaşayan tembel hayvanların metabolizması o kadar yavaştır ki tek bir öğünü sindirmeleri 2–4 hafta sürer."
@@ -9327,7 +9877,9 @@ window.GAME_QUESTIONS.world = [
           "1609",
           "1715"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Kalenin Labirent Savunma Kompleksini Oluşturan Toplam Bina Sayısı",
@@ -9346,7 +9898,8 @@ window.GAME_QUESTIONS.world = [
           "83",
           "130"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0
       }
     ],
     "fact": "Japonya Hyogo'da 1609'da tamamlanan 83 binalık Himeji Kalesi, feodal kale mimarisinin ayakta kalan en iyi örneğidir."
@@ -9379,7 +9932,8 @@ window.GAME_QUESTIONS.world = [
           "108",
           "122"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Nobel Fizik Ödülü'nü Kazandığı Yıl",
@@ -9398,7 +9952,9 @@ window.GAME_QUESTIONS.world = [
           "1962",
           "1971"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "İsviçre Bern'de henüz 26 yaşındayken 4 devrimsel makale yayımlayan Einstein, 1921 Nobel Fizik Ödülü'nü fotoelektrik etki yasasıyla kazanmıştır."
@@ -9418,39 +9974,42 @@ window.GAME_QUESTIONS.world = [
         "label": "Bölgenin Aldığı Yıllık Ortalama Yağış Miktarı (Dünyanın En Yağışlı Yerlerinden)",
         "unit": "mm",
         "ranges": [
-          "850 mm",
-          "1.800 mm",
-          "3.600 mm",
-          "6.400-6.800 mm",
-          "10.500 mm",
-          "15.500 mm",
-          "22.500 mm",
-          "32.000 mm",
-          "45.000 mm",
-          "63.000 mm",
-          "88.000 mm",
-          "122.000 mm"
+          "850",
+          "1800",
+          "3600",
+          "6600",
+          "10500",
+          "15500",
+          "22500",
+          "32000",
+          "45000",
+          "63000",
+          "88000",
+          "122000"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "6.400-6.800 mm"
       },
       {
         "label": "Fiyordun Suyundan Neredeyse Dik Yükselen Mitre Peak Zirvesi",
         "unit": "metre",
         "ranges": [
-          "140 m",
-          "280 m",
-          "420 m",
-          "780 m",
-          "1.200 m",
-          "1.692 m",
-          "2.300 m",
-          "3.050 m",
-          "4.000 m",
-          "5.200 m",
-          "6.700 m",
-          "8.600 m"
+          "140",
+          "280",
+          "420",
+          "780",
+          "1200",
+          "1692",
+          "2300",
+          "3050",
+          "4000",
+          "5200",
+          "6700",
+          "8600"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0
       }
     ],
     "fact": "Yeni Zelanda Güney Adası'ndaki Milford Sound yılda 6.400 mm'den fazla yağış alır ve 1.692 metrelik Mitre Peak doğrudan denizden yükselir."
@@ -9472,20 +10031,21 @@ window.GAME_QUESTIONS.world = [
         "label": "Nehrin Toplam Uzunluğu",
         "unit": "km",
         "ranges": [
-          "95 km",
-          "185 km",
-          "280 km",
-          "370 km",
-          "465 km",
-          "555 km",
-          "650 km",
-          "1.150 km",
-          "1.750 km",
-          "2.525 km",
-          "3.500 km",
-          "4.750 km"
+          "95",
+          "185",
+          "280",
+          "370",
+          "465",
+          "555",
+          "650",
+          "1150",
+          "1750",
+          "2525",
+          "3500",
+          "4750"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       },
       {
         "label": "Ganj Havzasında Yaşayan İnsan Sayısı (Dünya Nüfusunun Önemli Bir Bölümü)",
@@ -9494,17 +10054,19 @@ window.GAME_QUESTIONS.world = [
           "45",
           "110",
           "230",
-          "400+",
+          "400",
           "700",
-          "1.150",
-          "1.850",
-          "2.900",
-          "4.500",
-          "6.800",
-          "10.000",
-          "14.500"
+          "1150",
+          "1850",
+          "2900",
+          "4500",
+          "6800",
+          "10000",
+          "14500"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "400+"
       }
     ],
     "fact": "2.525 km uzunluğundaki Ganj Nehri havzası 400 milyondan fazla insanın su ve tarım kaynağıdır."
@@ -9529,15 +10091,16 @@ window.GAME_QUESTIONS.world = [
           "40",
           "120",
           "350",
-          "1.000",
-          "2.500",
-          "6.000",
-          "14.000",
-          "32.000",
-          "70.000",
-          "150.000"
+          "1000",
+          "2500",
+          "6000",
+          "14000",
+          "32000",
+          "70000",
+          "150000"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0
       },
       {
         "label": "Standart Bir Kağıt Sayfasının Fiziksel Olarak İkiye Katlanabildiği Dünya Rekoru (Britney Gallivan, 1,2 km Kağıt)",
@@ -9556,7 +10119,8 @@ window.GAME_QUESTIONS.world = [
           "48",
           "62"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0
       }
     ],
     "fact": "Japon kültüründe 1.000 kağıt turna (Senbazuru) barış ve şifa dileğini simgeler; matematiksel olarak kağıt 7–8 kez zor katlanırken özel rulo kağıtla rekor 12'dir."
@@ -9591,7 +10155,8 @@ window.GAME_QUESTIONS.world = [
           "465",
           "760"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       },
       {
         "label": "Palmiye Yapraklarını (Fronds) Oluşturan Ana Dal Sayısı",
@@ -9600,7 +10165,7 @@ window.GAME_QUESTIONS.world = [
           "4",
           "8",
           "12",
-          "16-17",
+          "17",
           "26",
           "38",
           "55",
@@ -9610,7 +10175,9 @@ window.GAME_QUESTIONS.world = [
           "215",
           "300"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "16-17"
       }
     ],
     "fact": "Dubai kıyısında 2001–2006 arasında 94 milyon metreküp kum ve 7 milyon ton kaya ile inşa edilen ada 16–17 yapraktan oluşur."
@@ -9640,10 +10207,11 @@ window.GAME_QUESTIONS.world = [
           "360",
           "540",
           "800",
-          "1.180",
-          "1.730"
+          "1180",
+          "1730"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0
       },
       {
         "label": "UNESCO Dünya Mirası Listesine İlk Giren 12 Alandan Biri Olduğu Yıl",
@@ -9662,7 +10230,9 @@ window.GAME_QUESTIONS.world = [
           "2023",
           "2026"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Colorado'daki Mesa Verde uçurum sarayları 150 odalıdır ve 1978'de ilan edilen dünyanın ilk UNESCO Dünya Mirası alanları arasındadır."
@@ -9695,26 +10265,29 @@ window.GAME_QUESTIONS.world = [
           "2025",
           "2026"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Teleskobun Altın Kaplamalı Ana Aynasının Çapı",
         "unit": "metre",
         "ranges": [
-          "0,7 m",
-          "1,2 m",
-          "2,4 m",
-          "4,2 m",
-          "6,5 m",
-          "9,8 m",
-          "14,5 m",
-          "21 m",
-          "30 m",
-          "43 m",
-          "62 m",
-          "88 m"
+          "0.7",
+          "1.2",
+          "2.4",
+          "4.2",
+          "6.5",
+          "9.8",
+          "14.5",
+          "21.0",
+          "30.0",
+          "43.0",
+          "62.0",
+          "88.0"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 1
       }
     ],
     "fact": "Fransız Guyanası'ndaki Kourou üssünden 25 Aralık 2021'de fırlatılan James Webb, 6,5 metrelik 18 altıgen altın aynasıyla evrenin en eski galaksilerini görüntüler."
@@ -9734,20 +10307,22 @@ window.GAME_QUESTIONS.world = [
         "label": "Tünelin Toplam Uzunluğu",
         "unit": "km",
         "ranges": [
-          "4 km",
-          "16 km",
-          "28 km",
-          "40 km",
-          "53,85 km",
-          "74 km",
-          "102 km",
-          "138 km",
-          "185 km",
-          "248 km",
-          "330 km",
-          "440 km"
+          "4",
+          "16",
+          "28",
+          "40",
+          "54",
+          "74",
+          "102",
+          "138",
+          "185",
+          "248",
+          "330",
+          "440"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "53,85 km"
       },
       {
         "label": "Tünelin Hizmete Açıldığı Yıl",
@@ -9766,7 +10341,9 @@ window.GAME_QUESTIONS.world = [
           "2009",
           "2014"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Japonya'da 1988'de açılan 53,85 km'lik Seikan Tüneli, 2016'ya kadar 28 yıl boyunca dünyanın en uzun demiryolu tüneli kalmıştır."
@@ -9789,39 +10366,43 @@ window.GAME_QUESTIONS.world = [
         "label": "Yetişkin Bir Gezgin Albatrosun Ulaşabildiği Maksimum Kanat Açıklığı",
         "unit": "metre",
         "ranges": [
-          "1,2 m",
-          "1,9 m",
-          "2,7 m",
-          "3,5-3,7 m",
-          "5,0 m",
-          "6,8 m",
-          "9,2 m",
-          "12,5 m",
-          "16,8 m",
-          "22,5 m",
-          "30 m",
-          "40 m"
+          "1.2",
+          "1.9",
+          "2.7",
+          "3.6",
+          "5.0",
+          "6.8",
+          "9.2",
+          "12.5",
+          "16.8",
+          "22.5",
+          "30.0",
+          "40.0"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 1,
+        "exactAnswer": "3,5-3,7 m"
       },
       {
         "label": "Tek Bir Uçuşta Dinlenmeden Uçabildiği Mesafe (Güney Okyanusu Turu)",
         "unit": "km",
         "ranges": [
-          "1.200 km",
-          "3.000 km",
-          "6.000 km",
-          "10.000+ km",
-          "17.500 km",
-          "28.000 km",
-          "44.000 km",
-          "68.000 km",
-          "105.000 km",
-          "160.000 km",
-          "240.000 km",
-          "360.000 km"
+          "1200",
+          "3000",
+          "6000",
+          "10000",
+          "17500",
+          "28000",
+          "44000",
+          "68000",
+          "105000",
+          "160000",
+          "240000",
+          "360000"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "10.000+ km"
       }
     ],
     "fact": "3,5 metreyi aşan kanat açıklığıyla Gezgin Albatros, dinamik süzülme tekniği sayesinde tek seferde 10.000 km'den fazla uçabilir."
@@ -9839,22 +10420,25 @@ window.GAME_QUESTIONS.world = [
     "bars": [
       {
         "label": "Kentin Kurulduğu Yaklaşık Dönem (MÖ)",
-        "unit": "MÖ",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 7500",
-          "MÖ 5500",
-          "MÖ 4200",
-          "MÖ 3000-2600",
-          "MÖ 1600",
-          "MÖ 900",
-          "MÖ 300",
-          "MS 200",
-          "MS 700",
-          "MS 1200",
-          "MS 1500",
-          "MS 1750"
+          "-7500",
+          "-5500",
+          "-4200",
+          "-2800",
+          "-1600",
+          "-900",
+          "-300",
+          "200",
+          "700",
+          "1200",
+          "1500",
+          "1750"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true,
+        "exactAnswer": "MÖ 3000-2600"
       },
       {
         "label": "Kentte Bulunan ve Savaş İzine Rastlanmayan Anıtsal Piramit Sayısı",
@@ -9873,7 +10457,8 @@ window.GAME_QUESTIONS.world = [
           "155",
           "200"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Peru'nun Supe Vadisi'ndeki 5.000 yıllık Caral'da 6 piramit, amfitiyatrolar ve 32 kemik flüt bulunmuş ama tek bir silah kalıntısına rastlanmamıştır."
@@ -9893,39 +10478,42 @@ window.GAME_QUESTIONS.world = [
         "label": "Bölgenin Yıllık Ortalama Sıcaklığı (Dünyanın En Sıcak Yerleşik Ortalaması)",
         "unit": "°C",
         "ranges": [
-          "10 °C",
-          "16 °C",
-          "22 °C",
-          "28 °C",
-          "34,4 °C",
-          "42 °C",
-          "51 °C",
-          "62 °C",
-          "75 °C",
-          "90 °C",
-          "108 °C",
-          "130 °C"
+          "10",
+          "16",
+          "22",
+          "28",
+          "34",
+          "42",
+          "51",
+          "62",
+          "75",
+          "90",
+          "108",
+          "130"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "34,4 °C"
       },
       {
         "label": "Çöküntünün Deniz Seviyesinden Alçaklığı",
         "unit": "metre",
         "ranges": [
-          "-2.000 m",
-          "-1.480 m",
-          "-1.080 m",
-          "-780 m",
-          "-560 m",
-          "-400 m",
-          "-280 m",
-          "-190 m",
-          "-125 m",
-          "-80 m",
-          "-45 m",
-          "-20 m"
+          "-2000",
+          "-1480",
+          "-1080",
+          "-780",
+          "-560",
+          "-400",
+          "-280",
+          "-190",
+          "-125",
+          "-80",
+          "-45",
+          "-20"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       }
     ],
     "fact": "Etiyopya'daki Danakil Çöküntüsü deniz seviyesinin 125 metre altındadır ve 34,4 °C ile gezegenin en yüksek yıllık ortalama sıcaklığına sahiptir."
@@ -9945,10 +10533,10 @@ window.GAME_QUESTIONS.world = [
         "label": "Ana Toprak Piramit Monks Mound'un Taban Alanı (Keops'un Tabanına Yakın!)",
         "unit": "hektar",
         "ranges": [
-          "1,8",
-          "3,4",
-          "5,7",
-          "9,5",
+          "2",
+          "3",
+          "6",
+          "10",
           "15",
           "24",
           "38",
@@ -9958,26 +10546,29 @@ window.GAME_QUESTIONS.world = [
           "195",
           "260"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "5,7"
       },
       {
         "label": "Monks Mound'un Yerden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "14 m",
-          "22 m",
-          "30 m",
-          "44 m",
-          "64 m",
-          "92 m",
-          "130 m",
-          "185 m",
-          "260 m",
-          "365 m",
-          "510 m",
-          "660 m"
+          "14",
+          "22",
+          "30",
+          "44",
+          "64",
+          "92",
+          "130",
+          "185",
+          "260",
+          "365",
+          "510",
+          "660"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "ABD Illinois'deki Cahokia'da 120 toprak höyük bulunur; 30 metre yüksekliğindeki Monks Mound 5,7 hektarlık taban alanıyla devasadır."
@@ -9998,39 +10589,42 @@ window.GAME_QUESTIONS.world = [
         "label": "Sondajın Ulaştığı Maksimum Derinlik (Dünya Rekoru)",
         "unit": "km",
         "ranges": [
-          "6,2 km",
-          "9,0 km",
-          "12,26 km",
-          "17 km",
-          "24 km",
-          "34 km",
-          "48 km",
-          "68 km",
-          "96 km",
-          "135 km",
-          "190 km",
-          "245 km"
+          "6",
+          "9",
+          "12",
+          "17",
+          "24",
+          "34",
+          "48",
+          "68",
+          "96",
+          "135",
+          "190",
+          "245"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "12,26 km"
       },
       {
         "label": "12 Kilometre Derinlikte Karşılaşılan ve Sondajı Durduran Kaya Sıcaklığı",
         "unit": "°C",
         "ranges": [
-          "16 °C",
-          "30 °C",
-          "45 °C",
-          "85 °C",
-          "130 °C",
-          "180 °C",
-          "260 °C",
-          "370 °C",
-          "520 °C",
-          "720 °C",
-          "1.000 °C",
-          "1.380 °C"
+          "16",
+          "30",
+          "45",
+          "85",
+          "130",
+          "180",
+          "260",
+          "370",
+          "520",
+          "720",
+          "1000",
+          "1380"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0
       }
     ],
     "fact": "Rusya'nın Kola Yarımadası'nda 1970–1989 arasında açılan delik 12,26 km derinliğe inmiş, ancak 180 °C kaya sıcaklığı yüzünden matkaplar çalışamaz hale gelmiştir."
@@ -10050,20 +10644,21 @@ window.GAME_QUESTIONS.world = [
         "label": "Adadaki Bitki Türlerinin Yaklaşık Yüzde Kaçı Dünyada Başka Hiçbir Yerde Yetişmez?",
         "unit": "%",
         "ranges": [
-          "%3",
-          "%6",
-          "%8",
-          "%16",
-          "%26",
-          "%37",
-          "%50",
-          "%63",
-          "%74",
-          "%83",
-          "%90",
-          "%95"
+          "3",
+          "6",
+          "8",
+          "16",
+          "26",
+          "37",
+          "50",
+          "63",
+          "74",
+          "83",
+          "90",
+          "95"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0
       },
       {
         "label": "UNESCO Dünya Mirası Listesine Alındığı Yıl",
@@ -10082,7 +10677,9 @@ window.GAME_QUESTIONS.world = [
           "2025",
           "2026"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Hint Okyanusu'nda Yemen'e bağlı Sokotra Adası'ndaki 825 bitki türünün %37'si endemiktir ve 2008'de UNESCO Dünya Mirası ilan edilmiştir."
@@ -10107,36 +10704,39 @@ window.GAME_QUESTIONS.world = [
           "12",
           "28",
           "54",
-          "92-100",
+          "96",
           "165",
           "265",
           "420",
           "660",
-          "1.020",
-          "1.580",
-          "2.450",
-          "3.800"
+          "1020",
+          "1580",
+          "2450",
+          "3800"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "92-100"
       },
       {
         "label": "Saudelur Hanedanı Tarafından İnşa Edilen Bazalt Duvarların En Büyük Tek Taş Ağırlığı",
         "unit": "ton",
         "ranges": [
-          "2 ton",
-          "4 ton",
-          "5 ton",
-          "14 ton",
-          "28 ton",
-          "50 ton",
-          "85 ton",
-          "140 ton",
-          "230 ton",
-          "375 ton",
-          "600 ton",
-          "950 ton"
+          "2",
+          "4",
+          "5",
+          "14",
+          "28",
+          "50",
+          "85",
+          "140",
+          "230",
+          "375",
+          "600",
+          "950"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0
       }
     ],
     "fact": "Mikronezya Pohnpei kıyısındaki Nan Madol, 50 tonu bulan bazalt sütunlarla 92 yapay adacık üzerine inşa edilmiştir."
@@ -10156,20 +10756,22 @@ window.GAME_QUESTIONS.world = [
         "label": "Kapan Yapraklarının Avı Yakalamak İçin Kapanma Süresi",
         "unit": "saniye",
         "ranges": [
-          "0,02 sn",
-          "0,05 sn",
-          "0,1-0,3 sn",
-          "1 sn",
-          "3 sn",
-          "8 sn",
-          "20 sn",
-          "45 sn",
-          "90 sn",
-          "3 dk",
-          "8 dk",
-          "20 dk"
+          "0.0",
+          "0.1",
+          "0.2",
+          "1.0",
+          "3.0",
+          "8.0",
+          "20.0",
+          "45.0",
+          "90.0",
+          "180.0",
+          "480.0",
+          "1200.0"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 1,
+        "exactAnswer": "0,1-0,3 sn"
       },
       {
         "label": "Bitkinin Yanlış Alarmı Önlemek İçin Kapanmadan Önce Saydığı Duyarga Teması Sayısı",
@@ -10188,7 +10790,8 @@ window.GAME_QUESTIONS.world = [
           "65",
           "90"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "Yalnızca ABD'nin Kuzey ve Güney Karolina sulak alanlarında doğal yetişen Venüs Sinekkapanı, yağmur damlasıyla böceği ayırmak için 20 saniye içinde 2 kez dokunma şartı arar."
@@ -10210,39 +10813,42 @@ window.GAME_QUESTIONS.world = [
         "label": "En Yüksek Tapınak Olan IV. Tapınağın Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "3 m",
-          "6 m",
-          "8 m",
-          "11 m",
-          "13 m",
-          "16 m",
-          "18 m",
-          "32 m",
-          "48 m",
-          "70 m",
-          "100 m",
-          "140 m"
+          "3",
+          "6",
+          "8",
+          "11",
+          "13",
+          "16",
+          "18",
+          "32",
+          "48",
+          "70",
+          "100",
+          "140"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       },
       {
         "label": "Klasik Maya Zirvesinde Kentin Tahmini Nüfusu",
         "unit": "kişi",
         "ranges": [
-          "8.000",
-          "20.000",
-          "42.000",
-          "60.000-90.000",
-          "150.000",
-          "250.000",
-          "410.000",
-          "670.000",
-          "1.100.000",
-          "1.800.000",
-          "2.900.000",
-          "4.700.000"
+          "8000",
+          "20000",
+          "42000",
+          "75000",
+          "150000",
+          "250000",
+          "410000",
+          "670000",
+          "1100000",
+          "1800000",
+          "2900000",
+          "4700000"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "60.000-90.000"
       }
     ],
     "fact": "Guatemala ormanlarındaki Tikal'in 70 metrelik IV. Tapınağı Star Wars filmindeki Yavin 4 üssüne çekim mekanı olmuştur."
@@ -10264,20 +10870,22 @@ window.GAME_QUESTIONS.world = [
         "label": "Deltanın Yağmur Mevsiminde Ulaştığı Sulak Alan Genişliği",
         "unit": "km²",
         "ranges": [
-          "2.000",
-          "4.800",
-          "9.200",
-          "15.000-20.000",
-          "32.000",
-          "52.000",
-          "84.000",
-          "135.000",
-          "215.000",
-          "340.000",
-          "540.000",
-          "850.000"
+          "2000",
+          "4800",
+          "9200",
+          "17500",
+          "32000",
+          "52000",
+          "84000",
+          "135000",
+          "215000",
+          "340000",
+          "540000",
+          "850000"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "15.000-20.000"
       },
       {
         "label": "UNESCO Dünya Mirası Listesine 1000. Alan Olarak Girdiği Yıl",
@@ -10296,7 +10904,9 @@ window.GAME_QUESTIONS.world = [
           "2014",
           "2017"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Botsvana'daki Okavango Deltası, denize hiç ulaşmayan dev bir iç deltadır ve 2014'te UNESCO'nun tam 1000. Dünya Mirası alanı olmuştur."
@@ -10329,26 +10939,29 @@ window.GAME_QUESTIONS.world = [
           "1938",
           "1962"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Her Yıl Tüm Kasabanın Katıldığı 'Crépissage' Çamur Sıva Yenileme Şenliğinin Süresi",
         "unit": "gün",
         "ranges": [
-          "1 gün",
-          "3 gün",
-          "7 gün",
-          "14 gün",
-          "25 gün",
-          "45 gün",
-          "75 gün",
-          "120 gün",
-          "180 gün",
-          "250 gün",
-          "330 gün",
-          "365 gün"
+          "1",
+          "3",
+          "7",
+          "14",
+          "25",
+          "45",
+          "75",
+          "120",
+          "180",
+          "250",
+          "330",
+          "365"
         ],
-        "answerIndex": 0
+        "answerIndex": 0,
+        "displayPrecision": 0
       }
     ],
     "fact": "Mali'de 1907'de inşa edilen Büyük Djenne Camii'nin duvarları her yıl yağmur mevsimi öncesi tüm halkın katıldığı tek günlük şenlikle yeniden sıvanır."
@@ -10370,39 +10983,43 @@ window.GAME_QUESTIONS.world = [
         "label": "Çarpma Anında Oluşan Kraterin Orijinal Çapı",
         "unit": "km",
         "ranges": [
-          "35 km",
-          "85 km",
-          "165 km",
-          "250-300 km",
-          "480 km",
-          "750 km",
-          "1.150 km",
-          "1.750 km",
-          "2.650 km",
-          "4.000 km",
-          "6.000 km",
-          "9.000 km"
+          "35",
+          "85",
+          "165",
+          "275",
+          "480",
+          "750",
+          "1150",
+          "1750",
+          "2650",
+          "4000",
+          "6000",
+          "9000"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "250-300 km"
       },
       {
         "label": "Bu Dev Göktaşı Çarpmasının Gerçekleştiği Zaman (Günümüzden Önce)",
         "unit": "milyar yıl",
         "ranges": [
-          "0,8",
-          "2,02",
-          "3,2",
-          "4,0",
-          "4,5",
-          "5,5",
-          "7,0",
-          "9,0",
-          "11,5",
-          "13,8",
-          "16",
-          "18"
+          "0.8",
+          "2.0",
+          "3.2",
+          "4.0",
+          "4.5",
+          "5.5",
+          "7.0",
+          "9.0",
+          "11.5",
+          "13.8",
+          "16.0",
+          "18.0"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 1,
+        "exactAnswer": "2,02"
       }
     ],
     "fact": "Güney Afrika'daki 2,02 milyar yıllık Vredefort Krateri yaklaşık 300 km çapıyla dinozorları yok eden Chicxulub kraterinden bile büyüktür."
@@ -10420,41 +11037,45 @@ window.GAME_QUESTIONS.world = [
     "bars": [
       {
         "label": "Sasani İmparatorluğu'nun Taş Surları İnşa Ettiği Yüzyıl",
-        "unit": "MS",
+        "unit": "yüzyıl",
         "ranges": [
-          "MÖ 5. yy",
-          "MÖ 1. yy",
-          "MS 2. yy",
-          "MS 6. yy",
-          "MS 9. yy",
-          "MS 12. yy",
-          "MS 14. yy",
-          "MS 16. yy",
-          "MS 17. yy",
-          "MS 18. yy",
-          "MS 19. yy",
-          "MS 20. yy"
+          "-5",
+          "-1",
+          "2",
+          "6",
+          "9",
+          "12",
+          "14",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Dağdan Denize İnen Çift Sıralı Savunma Duvarının Orijinal Uzunluğu (Kafkas Seddi)",
         "unit": "km",
         "ranges": [
-          "6 km",
-          "14 km",
-          "25 km",
-          "40-42 km",
-          "68 km",
-          "105 km",
-          "160 km",
-          "240 km",
-          "355 km",
-          "520 km",
-          "760 km",
-          "1.100 km"
+          "6",
+          "14",
+          "25",
+          "41",
+          "68",
+          "105",
+          "160",
+          "240",
+          "355",
+          "520",
+          "760",
+          "1100"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "40-42 km"
       }
     ],
     "fact": "Dağıstan'daki Derbent, MS 6. yüzyılda 40 km boyunca dağdan Hazar kıyılarına uzanan taş duvarlarıyla Avrupa–Asya geçişini kontrol ediyordu."
@@ -10487,26 +11108,30 @@ window.GAME_QUESTIONS.world = [
           "1991",
           "1998"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Araçtan Gönderilen Radyo Sinyalinin Işık Hızıyla Dünya'ya Ulaşma Süresi (2025–2026)",
         "unit": "saat",
         "ranges": [
-          "1 saat",
-          "4 saat",
-          "10 saat",
-          "22-24 saat",
-          "42 saat",
-          "72 saat",
-          "120 saat",
-          "200 saat",
-          "340 saat",
-          "580 saat",
-          "980 saat",
-          "1.650 saat"
+          "1",
+          "4",
+          "10",
+          "23",
+          "42",
+          "72",
+          "120",
+          "200",
+          "340",
+          "580",
+          "980",
+          "1650"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "22-24 saat"
       }
     ],
     "fact": "1977'de fırlatılan ve Kaliforniya'daki NASA JPL'den yönetilen Voyager 1 o kadar uzaktadır ki ışık hızındaki sinyalleri Dünya'ya neredeyse 1 tam günde ulaşır."
@@ -10524,22 +11149,24 @@ window.GAME_QUESTIONS.world = [
     "bars": [
       {
         "label": "Kral Kashyapa Tarafından Kaya Zirvesine Kurulduğu Yüzyıl",
-        "unit": "MS",
+        "unit": "yüzyıl",
         "ranges": [
-          "MÖ 5. yy",
-          "MÖ 1. yy",
-          "MS 2. yy",
-          "MS 5. yy",
-          "MS 8. yy",
-          "MS 11. yy",
-          "MS 14. yy",
-          "MS 16. yy",
-          "MS 17. yy",
-          "MS 18. yy",
-          "MS 19. yy",
-          "MS 20. yy"
+          "-5",
+          "-1",
+          "2",
+          "5",
+          "8",
+          "11",
+          "14",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Zirvedeki Saraya Çıkmak İçin Tırmanılan Basamak Sayısı",
@@ -10547,18 +11174,19 @@ window.GAME_QUESTIONS.world = [
         "ranges": [
           "480",
           "820",
-          "1.200",
-          "1.850",
-          "2.800",
-          "4.200",
-          "6.200",
-          "9.100",
-          "13.300",
-          "19.400",
-          "28.200",
-          "37.000"
+          "1200",
+          "1850",
+          "2800",
+          "4200",
+          "6200",
+          "9100",
+          "13300",
+          "19400",
+          "28200",
+          "37000"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Sri Lanka'daki 200 metrelik Sigiriya kayasına MS 5. yüzyılda kurulan saraya 1.200 basamakla çıkılır ve antik su bahçeleri hâlâ çalışır."
@@ -10578,39 +11206,43 @@ window.GAME_QUESTIONS.world = [
         "label": "Bu Kıyısız Denizin Kapladığı Yaklaşık Alan",
         "unit": "milyon km²",
         "ranges": [
-          "0,5",
-          "1,2",
-          "2,4",
-          "3,5-4,0",
-          "6,5",
-          "10,5",
-          "16,5",
-          "26",
-          "40",
-          "62",
-          "95",
-          "145"
+          "0.5",
+          "1.2",
+          "2.4",
+          "3.8",
+          "6.5",
+          "10.5",
+          "16.5",
+          "26.0",
+          "40.0",
+          "62.0",
+          "95.0",
+          "145.0"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 1,
+        "exactAnswer": "3,5-4,0"
       },
       {
         "label": "Yılan Balıklarının Üremek İçin Buraya Yüzdüğü Ortalama Mesafe",
         "unit": "km",
         "ranges": [
-          "800 km",
-          "1.800 km",
-          "3.400 km",
-          "5.000-6.000 km",
-          "9.500 km",
-          "14.500 km",
-          "22.000 km",
-          "33.000 km",
-          "49.000 km",
-          "72.000 km",
-          "105.000 km",
-          "150.000 km"
+          "800",
+          "1800",
+          "3400",
+          "5500",
+          "9500",
+          "14500",
+          "22000",
+          "33000",
+          "49000",
+          "72000",
+          "105000",
+          "150000"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "5.000-6.000 km"
       }
     ],
     "fact": "Kuzey Atlantik'teki akıntıların çevrelediği Sargasso Denizi Dünya'da kara kıyısı olmayan tek denizdir; yılan balıkları yumurtlamak için 5.000 km'den fazla yüzüp buraya gelir."
@@ -10643,7 +11275,9 @@ window.GAME_QUESTIONS.world = [
           "1065",
           "1155"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "'El-Kanun fi't-Tıb' (Tıbbın Kanunu) Başyapıtının Oluştuğu Ana Cilt (Kitap) Sayısı",
@@ -10662,7 +11296,8 @@ window.GAME_QUESTIONS.world = [
           "115",
           "140"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "980'de Özbekistan Buhara yakınlarında doğan İbn-i Sina, 5 ciltlik Tıbbın Kanunu eseriyle modern tıbbın öncüsü kabul edilir."
@@ -10683,20 +11318,21 @@ window.GAME_QUESTIONS.world = [
         "label": "Su Altındaki Obruğun Dikey Derinliği",
         "unit": "metre",
         "ranges": [
-          "55 m",
-          "88 m",
-          "124 m",
-          "185 m",
-          "270 m",
-          "390 m",
-          "560 m",
-          "800 m",
-          "1.140 m",
-          "1.620 m",
-          "2.300 m",
-          "2.980 m"
+          "55",
+          "88",
+          "124",
+          "185",
+          "270",
+          "390",
+          "560",
+          "800",
+          "1140",
+          "1620",
+          "2300",
+          "2980"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Jacques Cousteau'nun Calypso Gemisiyle Burayı Dünyaya Tanıttığı Yıl",
@@ -10715,7 +11351,9 @@ window.GAME_QUESTIONS.world = [
           "2024",
           "2026"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Belize açıklarındaki 318 metre çaplı ve 124 metre derinlikteki Büyük Mavi Çukur, buz çağında kuru bir mağarayken deniz yükselince su altında kalmıştır."

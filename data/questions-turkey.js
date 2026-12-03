@@ -19,41 +19,45 @@ window.GAME_QUESTIONS.turkey = [
     "bars": [
       {
         "label": "Günümüzdeki Yapının Tamamlanma Yılı",
-        "unit": "MS",
+        "unit": "yıl",
         "ranges": [
-          "MS 120",
-          "MS 250",
-          "MS 360",
-          "MS 450",
-          "MS 537",
-          "MS 680",
-          "MS 850",
-          "MS 1050",
-          "MS 1204",
-          "MS 1453",
-          "MS 1575",
-          "MS 1700"
+          "120",
+          "250",
+          "360",
+          "450",
+          "537",
+          "680",
+          "850",
+          "1050",
+          "1204",
+          "1453",
+          "1575",
+          "1700"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Ana Kubbenin Yerden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "22 m",
-          "28 m",
-          "34 m",
-          "40 m",
-          "46 m",
-          "51 m",
-          "55,6 m",
-          "62 m",
-          "69 m",
-          "76 m",
-          "85 m",
-          "95 m"
+          "22",
+          "28",
+          "34",
+          "40",
+          "46",
+          "51",
+          "56",
+          "62",
+          "69",
+          "76",
+          "85",
+          "95"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "exactAnswer": "55,6 m"
       }
     ],
     "fact": "İmparator I. Justinianus tarafından MS 537'de tamamlanan Ayasofya'nın ana kubbesi 55,6 metre yüksekliğindedir."
@@ -88,7 +92,9 @@ window.GAME_QUESTIONS.turkey = [
           "1988",
           "1992"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Aslanlı Yol'daki Taş Aslan Sayısı",
@@ -107,7 +113,8 @@ window.GAME_QUESTIONS.turkey = [
           "40",
           "48"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       }
     ],
     "fact": "Ankara Rasattepe'de 1944–1953 arasında inşa edilen Anıtkabir'in Aslanlı Yol'unda 24 Oğuz boyunu simgeleyen 24 aslan heykeli bulunur."
@@ -129,20 +136,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Termal Kaynak Sularının Ortalama Sıcaklığı",
         "unit": "°C",
         "ranges": [
-          "31 °C",
-          "36 °C",
-          "43 °C",
-          "50 °C",
-          "58 °C",
-          "66 °C",
-          "75 °C",
-          "85 °C",
-          "95 °C",
-          "105 °C",
-          "115 °C",
-          "125 °C"
+          "31",
+          "36",
+          "43",
+          "50",
+          "58",
+          "66",
+          "75",
+          "85",
+          "95",
+          "105",
+          "115",
+          "125"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       },
       {
         "label": "UNESCO Dünya Mirası Listesine Giriş Yılı",
@@ -161,7 +169,9 @@ window.GAME_QUESTIONS.turkey = [
           "2004",
           "2008"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Denizli'deki Pamukkale-Hierapolis, yaklaşık 35–36 °C sıcaklıktaki karbonatlı kaynak sularıyla oluşur ve 1988'de UNESCO mirası seçilmiştir."
@@ -183,20 +193,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Derinkuyu Yeraltı Şehrinin Derinliği",
         "unit": "metre",
         "ranges": [
-          "6 m",
-          "10 m",
-          "15 m",
-          "25 m",
-          "38 m",
-          "52 m",
-          "68 m",
-          "85 m",
-          "105 m",
-          "125 m",
-          "150 m",
-          "180 m"
+          "6",
+          "10",
+          "15",
+          "25",
+          "38",
+          "52",
+          "68",
+          "85",
+          "105",
+          "125",
+          "150",
+          "180"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       },
       {
         "label": "UNESCO Dünya Mirası Listesine Giriş Yılı",
@@ -215,7 +226,9 @@ window.GAME_QUESTIONS.turkey = [
           "2022",
           "2026"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Nevşehir sınırlarındaki Göreme Milli Parkı ve Kapadokya 1985'te UNESCO listesine girmiştir; Derinkuyu Yeraltı Şehri 85 metre derinliğe iner."
@@ -237,39 +250,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Büyük Antik Tiyatronun Seyirci Kapasitesi",
         "unit": "kişi",
         "ranges": [
-          "10.000",
-          "14.000",
-          "18.000",
-          "24.000",
-          "30.000",
-          "36.000",
-          "44.000",
-          "52.000",
-          "60.000",
-          "70.000",
-          "80.000",
-          "90.000"
+          "10000",
+          "14000",
+          "18000",
+          "24000",
+          "30000",
+          "36000",
+          "44000",
+          "52000",
+          "60000",
+          "70000",
+          "80000",
+          "90000"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0
       },
       {
         "label": "Celsus Kütüphanesinin İnşa Dönemi",
-        "unit": "MS",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 250",
-          "MÖ 120",
-          "MÖ 30",
-          "MS 40",
-          "MS 117",
-          "MS 210",
-          "MS 320",
-          "MS 430",
-          "MS 540",
-          "MS 650",
-          "MS 780",
-          "MS 900"
+          "-250",
+          "-120",
+          "-30",
+          "40",
+          "117",
+          "210",
+          "320",
+          "430",
+          "540",
+          "650",
+          "780",
+          "900"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "İzmir Selçuk'taki Efes Antik Kenti'nde MS 117'de tamamlanan Celsus Kütüphanesi ve 24.000 kişilik dev açık hava tiyatrosu yer alır."
@@ -291,39 +307,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Yüzölçümü",
         "unit": "km²",
         "ranges": [
-          "2.700",
-          "3.200",
-          "3.713",
-          "4.200",
-          "4.800",
-          "5.500",
-          "6.200",
-          "7.000",
-          "8.000",
-          "9.000",
-          "10.000",
-          "11.000"
+          "2700",
+          "3200",
+          "3700",
+          "4200",
+          "4800",
+          "5500",
+          "6200",
+          "7000",
+          "8000",
+          "9000",
+          "10000",
+          "11000"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "3.713"
       },
       {
         "label": "En Derin Noktası",
         "unit": "metre",
         "ranges": [
-          "45 m",
-          "85 m",
-          "130 m",
-          "180 m",
-          "240 m",
-          "310 m",
-          "380 m",
-          "451 m",
-          "530 m",
-          "620 m",
-          "720 m",
-          "850 m"
+          "45",
+          "85",
+          "130",
+          "180",
+          "240",
+          "310",
+          "380",
+          "451",
+          "530",
+          "620",
+          "720",
+          "850"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       }
     ],
     "fact": "3.713 km² alana ve 451 metre derinliğe ulaşan Van Gölü, Türkiye'nin en büyük ve dünyanın en büyük sodalı gölüdür."
@@ -349,38 +368,40 @@ window.GAME_QUESTIONS.turkey = [
         "unit": "km²",
         "ranges": [
           "900",
-          "1.250",
-          "1.665",
-          "2.100",
-          "2.600",
-          "3.100",
-          "3.700",
-          "4.300",
-          "5.000",
-          "5.800",
-          "6.600",
-          "7.400"
+          "1250",
+          "1665",
+          "2100",
+          "2600",
+          "3100",
+          "3700",
+          "4300",
+          "5000",
+          "5800",
+          "6600",
+          "7400"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Ortalama Su Derinliği",
         "unit": "cm",
         "ranges": [
-          "20 cm",
-          "45 cm",
-          "80 cm",
-          "120 cm",
-          "180 cm",
-          "250 cm",
-          "400 cm",
-          "600 cm",
-          "900 cm",
-          "12 m",
-          "18 m",
-          "25 m"
+          "20",
+          "45",
+          "80",
+          "120",
+          "180",
+          "250",
+          "400",
+          "600",
+          "900",
+          "1200",
+          "1800",
+          "2500"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "Ankara, Konya ve Aksaray arasında uzanan Tuz Gölü, Türkiye'nin tuz ihtiyacının önemli bölümünü karşılar ve oldukça sığdır."
@@ -403,20 +424,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Resmi Zirve Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "3.400 m",
-          "3.750 m",
-          "4.050 m",
-          "4.350 m",
-          "4.650 m",
-          "4.900 m",
-          "5.137 m",
-          "5.400 m",
-          "5.700 m",
-          "6.000 m",
-          "6.350 m",
-          "6.700 m"
+          "3400",
+          "3750",
+          "4050",
+          "4350",
+          "4650",
+          "4900",
+          "5137",
+          "5400",
+          "5700",
+          "6000",
+          "6350",
+          "6700"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       },
       {
         "label": "Kaydedilen İlk Zirve Tırmanışı Yılı (F. Parrot)",
@@ -435,7 +457,9 @@ window.GAME_QUESTIONS.turkey = [
           "1901",
           "1918"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Ağrı ve Iğdır sınırındaki 5.137 metrelik Ağrı Dağı, Türkiye'nin en yüksek volkanik dağıdır; ilk modern tırmanış 1829'da yapılmıştır."
@@ -455,41 +479,44 @@ window.GAME_QUESTIONS.turkey = [
     "bars": [
       {
         "label": "İlk Kuruluş Yılı",
-        "unit": "MS",
+        "unit": "yıl",
         "ranges": [
-          "MS 100",
-          "MS 240",
-          "MS 386",
-          "MS 520",
-          "MS 680",
-          "MS 850",
-          "MS 1050",
-          "MS 1204",
-          "MS 1340",
-          "MS 1461",
-          "MS 1620",
-          "MS 1840"
+          "100",
+          "240",
+          "386",
+          "520",
+          "680",
+          "850",
+          "1050",
+          "1204",
+          "1340",
+          "1461",
+          "1620",
+          "1840"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Deniz Seviyesinden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "50 m",
-          "250 m",
-          "450 m",
-          "650 m",
-          "850 m",
-          "1.000 m",
-          "1.200 m",
-          "1.450 m",
-          "1.700 m",
-          "2.000 m",
-          "2.300 m",
-          "2.600 m"
+          "50",
+          "250",
+          "450",
+          "650",
+          "850",
+          "1000",
+          "1200",
+          "1450",
+          "1700",
+          "2000",
+          "2300",
+          "2600"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       }
     ],
     "fact": "Trabzon'un Maçka ilçesinde yer alan Sümela Manastırı MS 386 yılında kurulmuştur ve denizden yaklaşık 1.200 metre yüksekliktedir."
@@ -524,26 +551,29 @@ window.GAME_QUESTIONS.turkey = [
           "1835",
           "1895"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Mesnevi'nin Yaklaşık Beyit Sayısı",
         "unit": "beyit",
         "ranges": [
           "750",
-          "1.500",
-          "2.250",
-          "3.000",
-          "6.000",
-          "10.000",
-          "15.000",
-          "20.000",
-          "25.700",
-          "32.000",
-          "40.000",
-          "50.000"
+          "1500",
+          "2250",
+          "3000",
+          "6000",
+          "10000",
+          "15000",
+          "20000",
+          "25700",
+          "32000",
+          "40000",
+          "50000"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       }
     ],
     "fact": "Konya'da 1273'te vefat eden Mevlana'nın türbesi 1926'dan beri müze olarak hizmet verir; ünlü eseri Mesnevi yaklaşık 25.700 beyittir."
@@ -566,38 +596,40 @@ window.GAME_QUESTIONS.turkey = [
         "unit": "yıl önce",
         "ranges": [
           "750",
-          "1.500",
-          "2.250",
-          "3.000",
-          "3.750",
-          "4.500",
-          "6.000",
-          "7.500",
-          "9.000",
-          "10.500",
-          "11.600",
-          "13.000"
+          "1500",
+          "2250",
+          "3000",
+          "3750",
+          "4500",
+          "6000",
+          "7500",
+          "9000",
+          "10500",
+          "11600",
+          "13000"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0
       },
       {
         "label": "En Büyük T Biçimli Dikilitaşın Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "2,8 m",
-          "3,5 m",
-          "4,2 m",
-          "4,8 m",
-          "5,5 m",
-          "6,3 m",
-          "7,2 m",
-          "8,0 m",
-          "9,0 m",
-          "10,5 m",
-          "12,0 m",
-          "13,5 m"
+          "2.8",
+          "3.5",
+          "4.2",
+          "4.8",
+          "5.5",
+          "6.3",
+          "7.2",
+          "8.0",
+          "9.0",
+          "10.5",
+          "12.0",
+          "13.5"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 1
       }
     ],
     "fact": "Şanlıurfa yakınlarındaki Göbeklitepe yaklaşık 11.600 yıl öncesine tarihlenir ve 5,5 metreyi bulan T biçimli dikilitaşlara sahiptir."
@@ -632,26 +664,30 @@ window.GAME_QUESTIONS.turkey = [
           "1683",
           "1725"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Minarelerin Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "65 m",
-          "70,9 m",
-          "78 m",
-          "85 m",
-          "92 m",
-          "100 m",
-          "110 m",
-          "120 m",
-          "130 m",
-          "140 m",
-          "150 m",
-          "160 m"
+          "65",
+          "71",
+          "78",
+          "85",
+          "92",
+          "100",
+          "110",
+          "120",
+          "130",
+          "140",
+          "150",
+          "160"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0,
+        "exactAnswer": "70,9 m"
       }
     ],
     "fact": "Edirne'de 1569–1575 yılları arasında yapılan Selimiye Camii'nin 4 ince minaresi 70,9 metre yüksekliğiyle dönemin zirvesidir."
@@ -686,7 +722,9 @@ window.GAME_QUESTIONS.turkey = [
           "2018",
           "2020"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Geleneksel El Açması Yufka Kat Sayısı",
@@ -705,7 +743,8 @@ window.GAME_QUESTIONS.turkey = [
           "75",
           "90"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       }
     ],
     "fact": "Gaziantep Baklavası 2013 yılında Avrupa Birliği tescili alan ilk Türk ürünüdür ve ustalarca yaklaşık 40 ince yufkadan hazırlanır."
@@ -740,26 +779,30 @@ window.GAME_QUESTIONS.turkey = [
           "1640",
           "1715"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Geleneksel Güreşlerde Giyilen Kispetin Ortalama Ağırlığı",
         "unit": "kg",
         "ranges": [
-          "2 kg",
-          "4 kg",
-          "6 kg",
-          "9 kg",
-          "12-13 kg",
-          "16 kg",
-          "20 kg",
-          "24 kg",
-          "28 kg",
-          "33 kg",
-          "38 kg",
-          "45 kg"
+          "2",
+          "4",
+          "6",
+          "9",
+          "13",
+          "16",
+          "20",
+          "24",
+          "28",
+          "33",
+          "38",
+          "45"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "12-13 kg"
       }
     ],
     "fact": "Edirne Sarayiçi'nde 1361'den bu yana süren Kırkpınar güreşlerinde pehlivanlar yaklaşık 12–13 kg ağırlığındaki manda derisi kispet giyer."
@@ -794,26 +837,29 @@ window.GAME_QUESTIONS.turkey = [
           "2025",
           "2026"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Yetişkin Bir Kedinin Ortalama Ağırlığı",
         "unit": "kg",
         "ranges": [
-          "0,4 kg",
-          "0,6 kg",
-          "0,9 kg",
-          "1,1 kg",
-          "1,3 kg",
-          "1,5 kg",
-          "2,2 kg",
-          "3,0 kg",
-          "4,5 kg",
-          "6,5 kg",
-          "8,5 kg",
-          "10,5 kg"
+          "0.4",
+          "0.6",
+          "0.9",
+          "1.1",
+          "1.3",
+          "1.5",
+          "2.2",
+          "3.0",
+          "4.5",
+          "6.5",
+          "8.5",
+          "10.5"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 1
       }
     ],
     "fact": "Suyu sevmesiyle bilinen Van Kedisi koruma altına alınmış olup yetişkinleri genellikle 3,5–5 kg ağırlığındadır."
@@ -848,26 +894,29 @@ window.GAME_QUESTIONS.turkey = [
           "1954",
           "1961"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Türkiye'nin Yıllık Kişi Başı Ortalama Çay Tüketimi",
         "unit": "kg",
         "ranges": [
-          "1,6 kg",
-          "2,3 kg",
-          "3,2 kg",
-          "4,5 kg",
-          "6,0 kg",
-          "7,5 kg",
-          "9,0 kg",
-          "11 kg",
-          "13 kg",
-          "15 kg",
-          "17 kg",
-          "19 kg"
+          "1.6",
+          "2.3",
+          "3.2",
+          "4.5",
+          "6.0",
+          "7.5",
+          "9.0",
+          "11.0",
+          "13.0",
+          "15.0",
+          "17.0",
+          "19.0"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 1
       }
     ],
     "fact": "Rize'de 1947'de ilk çay fabrikası açılmış olup Türkiye kişi başı yılda yaklaşık 3,2 kg kuru çay tüketimiyle dünya lideridir."
@@ -902,26 +951,30 @@ window.GAME_QUESTIONS.turkey = [
           "1680",
           "1750"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Kulenin Yerden Toplam Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "60 m",
-          "66,9 m",
-          "76 m",
-          "86 m",
-          "98 m",
-          "110 m",
-          "125 m",
-          "140 m",
-          "155 m",
-          "170 m",
-          "185 m",
-          "200 m"
+          "60",
+          "67",
+          "76",
+          "86",
+          "98",
+          "110",
+          "125",
+          "140",
+          "155",
+          "170",
+          "185",
+          "200"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0,
+        "exactAnswer": "66,9 m"
       }
     ],
     "fact": "1348 yılında Cenevizlilerce 'İsa Kulesi' adıyla yapılan Galata Kulesi 66,9 metre yüksekliğindedir."
@@ -956,26 +1009,30 @@ window.GAME_QUESTIONS.turkey = [
           "1975",
           "1982"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Anıtın Toplam Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "3 m",
-          "5 m",
-          "8 m",
-          "10 m",
-          "13 m",
-          "15 m",
-          "22 m",
-          "28 m",
-          "35 m",
-          "41,7 m",
-          "50 m",
-          "58 m"
+          "3",
+          "5",
+          "8",
+          "10",
+          "13",
+          "15",
+          "22",
+          "28",
+          "35",
+          "42",
+          "50",
+          "58"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0,
+        "exactAnswer": "41,7 m"
       }
     ],
     "fact": "Çanakkale Hisarlık Tepe'deki Şehitler Abidesi 41,7 metre yüksekliğindedir ve 21 Ağustos 1960'ta ziyarete açılmıştır."
@@ -997,39 +1054,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Zirve Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "2.050 m",
-          "2.300 m",
-          "2.543 m",
-          "2.800 m",
-          "3.100 m",
-          "3.450 m",
-          "3.800 m",
-          "4.150 m",
-          "4.500 m",
-          "4.850 m",
-          "5.200 m",
-          "5.550 m"
+          "2050",
+          "2300",
+          "2550",
+          "2800",
+          "3100",
+          "3450",
+          "3800",
+          "4150",
+          "4500",
+          "4850",
+          "5200",
+          "5550"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "2.543 m"
       },
       {
         "label": "Dağa Çıkan Teleferik Hattının Toplam Uzunluğu",
         "unit": "km",
         "ranges": [
-          "2,8 km",
-          "4,2 km",
-          "5,8 km",
-          "7,4 km",
-          "9,0 km",
-          "11,2 km",
-          "13,5 km",
-          "16 km",
-          "19 km",
-          "22 km",
-          "26 km",
-          "30 km"
+          "3",
+          "4",
+          "6",
+          "7",
+          "9",
+          "11",
+          "14",
+          "16",
+          "19",
+          "22",
+          "26",
+          "30"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       }
     ],
     "fact": "Bursa'daki 2.543 metrelik Uludağ, 9 km'lik teleferik hattıyla dünyanın en uzun kesintisiz teleferik hatlarından birine sahiptir."
@@ -1062,7 +1122,9 @@ window.GAME_QUESTIONS.turkey = [
           "1938",
           "1955"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Antik Kentte Tespit Edilen Yerleşim Katmanı Sayısı",
@@ -1081,7 +1143,8 @@ window.GAME_QUESTIONS.turkey = [
           "20",
           "25"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       }
     ],
     "fact": "Çanakkale Tevfikiye yakınlarındaki Troya'da 9 farklı tarihi katman tespit edilmiş ve ilk büyük kazılar 1870'te başlamıştır."
@@ -1101,39 +1164,41 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Dünya Kuru Kayısı İhracatında Türkiye'nin Payı",
         "unit": "%",
         "ranges": [
-          "%15",
-          "%25",
-          "%35",
-          "%45",
-          "%55",
-          "%65",
-          "%75",
-          "%82",
-          "%88",
-          "%92",
-          "%96",
-          "%99"
+          "15",
+          "25",
+          "35",
+          "45",
+          "55",
+          "65",
+          "75",
+          "82",
+          "88",
+          "92",
+          "96",
+          "99"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       },
       {
         "label": "Bir Kayısı Ağacının Ortalama Verimli Ömrü",
         "unit": "yıl",
         "ranges": [
-          "32 yıl",
-          "45 yıl",
-          "60 yıl",
-          "75 yıl",
-          "95 yıl",
-          "120 yıl",
-          "150 yıl",
-          "180 yıl",
-          "220 yıl",
-          "260 yıl",
-          "300 yıl",
-          "340 yıl"
+          "32",
+          "45",
+          "60",
+          "75",
+          "95",
+          "120",
+          "150",
+          "180",
+          "220",
+          "260",
+          "300",
+          "340"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "Malatya, dünya kuru kayısı pazarının yaklaşık %70–80'ini karşılar; iyi bakılan kayısı ağaçları 40–50 yıl verim verir."
@@ -1155,39 +1220,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "En Derin Noktası",
         "unit": "metre",
         "ranges": [
-          "70 m",
-          "140 m",
-          "210 m",
-          "280 m",
-          "350 m",
-          "650 m",
-          "1.000 m",
-          "1.400 m",
-          "1.800 m",
-          "2.212 m",
-          "2.700 m",
-          "3.200 m"
+          "70",
+          "140",
+          "210",
+          "280",
+          "350",
+          "650",
+          "1000",
+          "1400",
+          "1800",
+          "2212",
+          "2700",
+          "3200"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       },
       {
         "label": "Canlı Yaşamının Oksijensizlikten Durduğu Yaklaşık Derinlik",
         "unit": "metre",
         "ranges": [
-          "30 m",
-          "60 m",
-          "100 m",
-          "150-200 m",
-          "300 m",
-          "450 m",
-          "650 m",
-          "900 m",
-          "1.200 m",
-          "1.500 m",
-          "1.800 m",
-          "2.100 m"
+          "30",
+          "60",
+          "100",
+          "175",
+          "300",
+          "450",
+          "650",
+          "900",
+          "1200",
+          "1500",
+          "1800",
+          "2100"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "150-200 m"
       }
     ],
     "fact": "Karadeniz 2.212 metre derinliğe ulaşır ancak 150–200 metreden aşağısında hidrojen sülfür nedeniyle oksijenli deniz canlısı yaşamaz."
@@ -1209,39 +1277,41 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Cebelitarık Boğazı'ndaki En Dar Genişlik",
         "unit": "km",
         "ranges": [
-          "6 km",
-          "10 km",
-          "14 km",
-          "20 km",
-          "28 km",
-          "38 km",
-          "50 km",
-          "65 km",
-          "85 km",
-          "110 km",
-          "140 km",
-          "170 km"
+          "6",
+          "10",
+          "14",
+          "20",
+          "28",
+          "38",
+          "50",
+          "65",
+          "85",
+          "110",
+          "140",
+          "170"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Ortalama Tuzluluk Oranı (Binde)",
         "unit": "‰",
         "ranges": [
-          "‰4",
-          "‰7",
-          "‰10",
-          "‰16",
-          "‰22",
-          "‰28",
-          "‰33",
-          "‰38",
-          "‰44",
-          "‰50",
-          "‰58",
-          "‰68"
+          "4",
+          "7",
+          "10",
+          "16",
+          "22",
+          "28",
+          "33",
+          "38",
+          "44",
+          "50",
+          "58",
+          "68"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       }
     ],
     "fact": "Akdeniz yüksek buharlaşma nedeniyle yaklaşık binde 38 tuzluluğa sahiptir ve Atlas Okyanusu'na 14 km darlıktaki Cebelitarık ile bağlanır."
@@ -1263,39 +1333,41 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Orta Açıklık Uzunluğu (Cumhuriyetin 100. Yılına İthafen)",
         "unit": "metre",
         "ranges": [
-          "830 m",
-          "1.074 m",
-          "1.320 m",
-          "1.550 m",
-          "1.780 m",
-          "2.023 m",
-          "2.250 m",
-          "2.500 m",
-          "2.800 m",
-          "3.100 m",
-          "3.450 m",
-          "3.800 m"
+          "830",
+          "1074",
+          "1320",
+          "1550",
+          "1780",
+          "2023",
+          "2250",
+          "2500",
+          "2800",
+          "3100",
+          "3450",
+          "3800"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0
       },
       {
         "label": "Kulelerin Deniz Seviyesinden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "30 m",
-          "55 m",
-          "85 m",
-          "110 m",
-          "140 m",
-          "175 m",
-          "210 m",
-          "245 m",
-          "280 m",
-          "318 m",
-          "355 m",
-          "390 m"
+          "30",
+          "55",
+          "85",
+          "110",
+          "140",
+          "175",
+          "210",
+          "245",
+          "280",
+          "318",
+          "355",
+          "390"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       }
     ],
     "fact": "2022'de açılan köprü 2.023 metre orta açıklığıyla dünya rekorunu kırarken kule yüksekliği 18 Mart'a ithafen 318 metredir."
@@ -1317,39 +1389,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "1 Kilogram Saf Gülyağı İçin Gereken Gül Çiçeği Ağırlığı",
         "unit": "ton",
         "ranges": [
-          "0,2 ton",
-          "0,5 ton",
-          "1,0 ton",
-          "1,8 ton",
-          "2,8 ton",
-          "3,5-4 ton",
-          "5,5 ton",
-          "7,5 ton",
-          "10 ton",
-          "13 ton",
-          "16 ton",
-          "20 ton"
+          "0.2",
+          "0.5",
+          "1.0",
+          "1.8",
+          "2.8",
+          "3.8",
+          "5.5",
+          "7.5",
+          "10.0",
+          "13.0",
+          "16.0",
+          "20.0"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 1,
+        "exactAnswer": "3,5-4 ton"
       },
       {
         "label": "Bölgenin Dünya Gülyağı Üretimindeki Payı",
         "unit": "%",
         "ranges": [
-          "%20",
-          "%30",
-          "%40",
-          "%50",
-          "%65",
-          "%75",
-          "%82",
-          "%88",
-          "%92",
-          "%96",
-          "%99",
-          "%100"
+          "20",
+          "30",
+          "40",
+          "50",
+          "65",
+          "75",
+          "82",
+          "88",
+          "92",
+          "96",
+          "99",
+          "100"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       }
     ],
     "fact": "Isparta dünya gülyağı üretiminin yaklaşık %65'ini karşılar ve yalnızca 1 kg gülyağı elde etmek için 3,5–4 ton gül yaprağı işlenir."
@@ -1384,7 +1459,9 @@ window.GAME_QUESTIONS.turkey = [
           "1512",
           "1535"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Kaşıkçı Elması'nın Ağırlığı",
@@ -1403,7 +1480,8 @@ window.GAME_QUESTIONS.turkey = [
           "260",
           "300"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       }
     ],
     "fact": "1460'ta yapımına başlanan Topkapı Sarayı'nda sergilenen ünlü Kaşıkçı Elması tam 86 karattır."
@@ -1425,20 +1503,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Yetişkin Erkek Bir Kangalın Omuz Yüksekliği",
         "unit": "cm",
         "ranges": [
-          "10 cm",
-          "18 cm",
-          "26 cm",
-          "34 cm",
-          "42 cm",
-          "50 cm",
-          "58 cm",
-          "66 cm",
-          "76 cm",
-          "86 cm",
-          "96 cm",
-          "106 cm"
+          "10",
+          "18",
+          "26",
+          "34",
+          "42",
+          "50",
+          "58",
+          "66",
+          "76",
+          "86",
+          "96",
+          "106"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       },
       {
         "label": "Isırma Basıncı (PSI)",
@@ -1453,11 +1532,12 @@ window.GAME_QUESTIONS.turkey = [
           "743",
           "850",
           "960",
-          "1.100",
-          "1.250",
-          "1.450"
+          "1100",
+          "1250",
+          "1450"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       }
     ],
     "fact": "Sivas'ın Kangal ilçesiyle özdeşleşen Kangal köpeği 75–81 cm omuz yüksekliğine ve yaklaşık 743 PSI çene basıncına sahiptir."
@@ -1492,26 +1572,29 @@ window.GAME_QUESTIONS.turkey = [
           "220",
           "270"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       },
       {
         "label": "İztuzu Kumsalının Toplam Uzunluğu",
         "unit": "km",
         "ranges": [
-          "2,4 km",
-          "3,4 km",
-          "4,5 km",
-          "6,0 km",
-          "7,8 km",
-          "10 km",
-          "13 km",
-          "16 km",
-          "20 km",
-          "25 km",
-          "30 km",
-          "35 km"
+          "2",
+          "3",
+          "5",
+          "6",
+          "8",
+          "10",
+          "13",
+          "16",
+          "20",
+          "25",
+          "30",
+          "35"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "4,5 km"
       }
     ],
     "fact": "Muğla Dalyan'daki 4,5 km uzunluğundaki İztuzu Plajı'nda dişi Caretta Caretta'lar her yuvaya ortalama 80–110 yumurta bırakır."
@@ -1533,39 +1616,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Zirve Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "750 m",
-          "950 m",
-          "1.150 m",
-          "1.350 m",
-          "1.550 m",
-          "1.750 m",
-          "1.950 m",
-          "2.150 m",
-          "2.350 m",
-          "2.600 m",
-          "2.900 m",
-          "3.200 m"
+          "750",
+          "950",
+          "1150",
+          "1350",
+          "1550",
+          "1750",
+          "1950",
+          "2150",
+          "2350",
+          "2600",
+          "2900",
+          "3200"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       },
       {
         "label": "Anıtın İnşa Dönemi (Kommagene Kralı I. Antiochos)",
         "unit": "yıl",
         "ranges": [
-          "MÖ 650",
-          "MÖ 480",
-          "MÖ 330",
-          "MÖ 220",
-          "MÖ 140",
-          "MÖ 62",
-          "MS 10",
-          "MS 90",
-          "MS 180",
-          "MS 280",
-          "MS 390",
-          "MS 500"
+          "-650",
+          "-480",
+          "-330",
+          "-220",
+          "-140",
+          "-62",
+          "10",
+          "90",
+          "180",
+          "280",
+          "390",
+          "500"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Adıyaman Kahta'daki 2.150 metre rakımlı Nemrut Dağı, MÖ 62 civarında Kommagene Kralı I. Antiochos tarafından yaptırılmıştır."
@@ -1587,20 +1673,22 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Geleneksel Dondurmada Kullanılan Salep Hangi Bitki Yumrusundan Elde Edilir?",
         "unit": "tür sayısı",
         "ranges": [
-          "3 tür",
-          "8 tür",
-          "16 tür",
-          "28 tür",
-          "42 tür",
-          "60 tür",
-          "85 tür",
-          "115 tür",
-          "150+ tür",
-          "220 tür",
-          "300 tür",
-          "400 tür"
+          "3",
+          "8",
+          "16",
+          "28",
+          "42",
+          "60",
+          "85",
+          "115",
+          "150",
+          "220",
+          "300",
+          "400"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "exactAnswer": "150+ tür"
       },
       {
         "label": "Bu Şehre 'Kahraman' Unvanının Verildiği Yıl",
@@ -1619,7 +1707,9 @@ window.GAME_QUESTIONS.turkey = [
           "2002",
           "2010"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Kahramanmaraş'a 1973 yılında 'Kahraman' unvanı verilmiştir; Türkiye doğasında salep elde edilen 150'den fazla yabani orkide türü yetişir."
@@ -1654,26 +1744,29 @@ window.GAME_QUESTIONS.turkey = [
           "1931",
           "1939"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Sarayın Toplam Yapım Süresi",
         "unit": "yıl",
         "ranges": [
-          "55 yıl",
-          "75 yıl",
-          "99 yıl",
-          "120 yıl",
-          "145 yıl",
-          "170 yıl",
-          "200 yıl",
-          "230 yıl",
-          "260 yıl",
-          "290 yıl",
-          "320 yıl",
-          "350 yıl"
+          "55",
+          "75",
+          "99",
+          "120",
+          "145",
+          "170",
+          "200",
+          "230",
+          "260",
+          "290",
+          "320",
+          "350"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Ağrı Doğubayazıt'taki İshak Paşa Sarayı 1685'ten 1784'e kadar 99 yılda tamamlanmış olup merkezi ısıtma tesisatıyla ünlüdür."
@@ -1708,7 +1801,9 @@ window.GAME_QUESTIONS.turkey = [
           "2018",
           "2022"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "1 Gram Safran İçin Gereken Çiçek Sayısı",
@@ -1727,7 +1822,8 @@ window.GAME_QUESTIONS.turkey = [
           "320",
           "450"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       }
     ],
     "fact": "Karabük'ün ilçesi Safranbolu 1994'te UNESCO listesine girmiştir; yalnızca 1 gram safran için yaklaşık 150–170 çiçek toplanır."
@@ -1763,26 +1859,29 @@ window.GAME_QUESTIONS.turkey = [
           "2010",
           "2013"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Baraj Gövdesinin Temelden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "14 m",
-          "27 m",
-          "39 m",
-          "52 m",
-          "65 m",
-          "90 m",
-          "115 m",
-          "140 m",
-          "169 m",
-          "195 m",
-          "220 m",
-          "245 m"
+          "14",
+          "27",
+          "39",
+          "52",
+          "65",
+          "90",
+          "115",
+          "140",
+          "169",
+          "195",
+          "220",
+          "245"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       }
     ],
     "fact": "Adıyaman ve Şanlıurfa arasındaki Atatürk Barajı 1992'de açılmış olup 169 metre gövde yüksekliğine sahiptir."
@@ -1804,20 +1903,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Deniz Seviyesinden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "100 m",
-          "350 m",
-          "600 m",
-          "850 m",
-          "1.100 m",
-          "1.350 m",
-          "1.550 m",
-          "1.750 m",
-          "1.959 m",
-          "2.150 m",
-          "2.350 m",
-          "2.600 m"
+          "100",
+          "350",
+          "600",
+          "850",
+          "1100",
+          "1350",
+          "1550",
+          "1750",
+          "1959",
+          "2150",
+          "2350",
+          "2600"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       },
       {
         "label": "Yüzölçümü",
@@ -1836,7 +1936,8 @@ window.GAME_QUESTIONS.turkey = [
           "160",
           "210"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       }
     ],
     "fact": "Ardahan ve Kars arasında 1.959 metre rakımda yer alan Çıldır Gölü, 123 km² alanıyla Doğu Anadolu'nun en büyük tatlı su gölüdür."
@@ -1858,39 +1959,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Kıyıya Olan Uzaklığı",
         "unit": "metre",
         "ranges": [
-          "250 m",
-          "350 m",
-          "450 m",
-          "600 m",
-          "750 m",
-          "950 m",
-          "1.200 m",
-          "1.500 m",
-          "1.900 m",
-          "2.400 m",
-          "2.900 m",
-          "3.400 m"
+          "250",
+          "350",
+          "450",
+          "600",
+          "750",
+          "950",
+          "1200",
+          "1500",
+          "1900",
+          "2400",
+          "2900",
+          "3400"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0
       },
       {
         "label": "İlk İnşa Dönemi (Bizans)",
         "unit": "yüzyıl",
         "ranges": [
-          "MÖ 4. yy",
-          "MÖ 1. yy",
-          "MS 2. yy",
-          "MS 5. yy",
-          "MS 8. yy",
-          "MS 12. yy",
-          "MS 14. yy",
-          "MS 15. yy",
-          "MS 16. yy",
-          "MS 17. yy",
-          "MS 18. yy",
-          "MS 19. yy"
+          "-4",
+          "-1",
+          "2",
+          "5",
+          "8",
+          "12",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Mersin Erdemli'deki Kızkalesi 12. yüzyılda sahilden 600 metre açıktaki bir ada üzerine inşa edilmiştir."
@@ -1925,26 +2029,30 @@ window.GAME_QUESTIONS.turkey = [
           "2018",
           "2022"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Kadeş Antlaşması'nın İmzalandığı Yaklaşık Yıl",
-        "unit": "MÖ",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 2800",
-          "MÖ 2300",
-          "MÖ 1900",
-          "MÖ 1600",
-          "MÖ 1259",
-          "MÖ 1050",
-          "MÖ 850",
-          "MÖ 650",
-          "MÖ 480",
-          "MÖ 330",
-          "MÖ 150",
-          "MS 10"
+          "-2800",
+          "-2300",
+          "-1900",
+          "-1600",
+          "-1259",
+          "-1050",
+          "-850",
+          "-650",
+          "-480",
+          "-330",
+          "-150",
+          "10"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Çorum Boğazkale'deki Hattuşa 1986'da UNESCO mirası olmuştur; tarihin ilk yazılı barış antlaşması Kadeş MÖ 1259 civarında yapılmıştır."
@@ -1966,39 +2074,41 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Maksimum Derinliği (Türkiye'nin En Derin Tatlı Su Gölü)",
         "unit": "metre",
         "ranges": [
-          "135 m",
-          "184 m",
-          "235 m",
-          "290 m",
-          "350 m",
-          "420 m",
-          "500 m",
-          "600 m",
-          "700 m",
-          "800 m",
-          "900 m",
-          "1.000 m"
+          "135",
+          "184",
+          "235",
+          "290",
+          "350",
+          "420",
+          "500",
+          "600",
+          "700",
+          "800",
+          "900",
+          "1000"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       },
       {
         "label": "Deniz Seviyesinden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "70 m",
-          "140 m",
-          "210 m",
-          "280 m",
-          "350 m",
-          "550 m",
-          "750 m",
-          "950 m",
-          "1.140 m",
-          "1.350 m",
-          "1.550 m",
-          "1.800 m"
+          "70",
+          "140",
+          "210",
+          "280",
+          "350",
+          "550",
+          "750",
+          "950",
+          "1140",
+          "1350",
+          "1550",
+          "1800"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       }
     ],
     "fact": "Burdur Yeşilova'daki Salda Gölü 184 metre derinliğiyle Türkiye'nin en derin tatlı su gölüdür ve 1.140 metre rakımda yer alır."
@@ -2033,26 +2143,29 @@ window.GAME_QUESTIONS.turkey = [
           "2025",
           "2026"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Müzede Sergilenen Toplam Mozaik Alanı",
         "unit": "m²",
         "ranges": [
-          "1.150",
-          "1.700",
-          "2.450",
-          "3.200",
-          "4.100",
-          "5.200",
-          "6.500",
-          "8.000",
-          "10.000",
-          "12.500",
-          "15.000",
-          "17.500"
+          "1150",
+          "1700",
+          "2450",
+          "3200",
+          "4100",
+          "5200",
+          "6500",
+          "8000",
+          "10000",
+          "12500",
+          "15000",
+          "17500"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "2011'de Gaziantep'te açılan Zeugma Mozaik Müzesi, yaklaşık 2.450–2.500 m² mozaik koleksiyonuyla dünyanın en büyükleri arasındadır."
@@ -2085,9 +2198,10 @@ window.GAME_QUESTIONS.turkey = [
           "480",
           "656",
           "850",
-          "1.100"
+          "1100"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       },
       {
         "label": "Göl İçindeki Ada Sayısı",
@@ -2106,7 +2220,8 @@ window.GAME_QUESTIONS.turkey = [
           "240",
           "270"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "Konya ve Isparta sınırlarındaki Beyşehir Gölü 656 km² yüzölçümüyle Türkiye'nin en büyük tatlı su gölüdür ve içinde 33 ada barındırır."
@@ -2141,7 +2256,9 @@ window.GAME_QUESTIONS.turkey = [
           "2024",
           "2025"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Anadolu'daki İlk Türk Camisi (Ebul Manuçehr) İnşa Yılı",
@@ -2160,7 +2277,9 @@ window.GAME_QUESTIONS.turkey = [
           "1240",
           "1310"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Kars'taki Arpaçay sınırında yer alan Ani Harabeleri 2016'da UNESCO listesine girmiş olup 1072 yapımı Ebul Manuçehr Camii'ni barındırır."
@@ -2195,26 +2314,29 @@ window.GAME_QUESTIONS.turkey = [
           "1984",
           "1991"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Yetişkin Kelaynağın Kanat Açıklığı",
         "unit": "cm",
         "ranges": [
-          "15 cm",
-          "30 cm",
-          "45 cm",
-          "60 cm",
-          "75 cm",
-          "90 cm",
-          "110 cm",
-          "125 cm",
-          "145 cm",
-          "165 cm",
-          "190 cm",
-          "215 cm"
+          "15",
+          "30",
+          "45",
+          "60",
+          "75",
+          "90",
+          "110",
+          "125",
+          "145",
+          "165",
+          "190",
+          "215"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       }
     ],
     "fact": "Şanlıurfa Birecik'te 1977'de kurulan istasyonda korunan Kelaynakların kanat açıklığı 120–135 cm'ye ulaşır."
@@ -2236,20 +2358,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Kanyonun Ortalama Derinliği",
         "unit": "metre",
         "ranges": [
-          "55 m",
-          "80 m",
-          "110 m",
-          "145 m",
-          "185 m",
-          "230 m",
-          "285 m",
-          "350 m",
-          "430 m",
-          "520 m",
-          "610 m",
-          "700 m"
+          "55",
+          "80",
+          "110",
+          "145",
+          "185",
+          "230",
+          "285",
+          "350",
+          "430",
+          "520",
+          "610",
+          "700"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Vadi Tabanına İnen Merdivendeki Basamak Sayısı",
@@ -2268,7 +2391,8 @@ window.GAME_QUESTIONS.turkey = [
           "382",
           "490"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0
       }
     ],
     "fact": "Aksaray'daki Ihlara Vadisi yaklaşık 100–120 metre derinliğindedir ve vadiye girişte 382 basamaklı merdiven inilir."
@@ -2303,7 +2427,9 @@ window.GAME_QUESTIONS.turkey = [
           "1914",
           "1924"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "UNESCO Tarafından 'Aşık Veysel Yılı' İlan Edilen Yıl",
@@ -2322,7 +2448,9 @@ window.GAME_QUESTIONS.turkey = [
           "2026",
           "2027"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "1894'te Sivas Şarkışla'da doğan Aşık Veysel, vefatının 50. yılı olan 2023'te UNESCO tarafından anma yılına dahil edilmiştir."
@@ -2344,39 +2472,43 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Tiyatronun Seyirci Kapasitesi",
         "unit": "kişi",
         "ranges": [
-          "4.500",
-          "7.000",
-          "10.000",
-          "12.000",
-          "15.000",
-          "20.000",
-          "26.000",
-          "33.000",
-          "42.000",
-          "52.000",
-          "65.000",
-          "78.000"
+          "4500",
+          "7000",
+          "10000",
+          "12000",
+          "15000",
+          "20000",
+          "26000",
+          "33000",
+          "42000",
+          "52000",
+          "65000",
+          "78000"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0
       },
       {
         "label": "İnşa Edildiği Dönem (Marcus Aurelius)",
-        "unit": "MS",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 300",
-          "MÖ 150",
-          "MÖ 20",
-          "MS 60",
-          "MS 161-180",
-          "MS 260",
-          "MS 360",
-          "MS 470",
-          "MS 580",
-          "MS 700",
-          "MS 850",
-          "MS 1000"
+          "-300",
+          "-150",
+          "-20",
+          "60",
+          "171",
+          "260",
+          "360",
+          "470",
+          "580",
+          "700",
+          "850",
+          "1000"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true,
+        "exactAnswer": "MS 161-180"
       }
     ],
     "fact": "Antalya Serik'teki Aspendos Tiyatrosu MS 2. yüzyılda Mimar Zenon tarafından inşa edilmiş olup yaklaşık 12.000 kişiliktir."
@@ -2404,33 +2536,35 @@ window.GAME_QUESTIONS.turkey = [
           "580",
           "720",
           "900",
-          "1.150",
-          "1.450",
-          "1.800",
-          "2.150",
-          "2.500",
-          "2.850"
+          "1150",
+          "1450",
+          "1800",
+          "2150",
+          "2500",
+          "2850"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Deniz Seviyesinden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "600 m",
-          "760 m",
-          "917 m",
-          "1.100 m",
-          "1.300 m",
-          "1.550 m",
-          "1.800 m",
-          "2.100 m",
-          "2.450 m",
-          "2.800 m",
-          "3.150 m",
-          "3.500 m"
+          "600",
+          "760",
+          "917",
+          "1100",
+          "1300",
+          "1550",
+          "1800",
+          "2100",
+          "2450",
+          "2800",
+          "3150",
+          "3500"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Isparta'daki Eğirdir Gölü 468 km² yüzölçümüyle Türkiye'nin dördüncü büyük gölüdür ve 917 metre rakımdadır."
@@ -2452,39 +2586,41 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Doğu Ekspresi Tren Hattının Toplam Uzunluğu",
         "unit": "km",
         "ranges": [
-          "1.050 km",
-          "1.200 km",
-          "1.365 km",
-          "1.550 km",
-          "1.750 km",
-          "1.980 km",
-          "2.250 km",
-          "2.550 km",
-          "2.900 km",
-          "3.250 km",
-          "3.600 km",
-          "3.950 km"
+          "1050",
+          "1200",
+          "1365",
+          "1550",
+          "1750",
+          "1980",
+          "2250",
+          "2550",
+          "2900",
+          "3250",
+          "3600",
+          "3950"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Seferin Ortalama Yolculuk Süresi",
         "unit": "saat",
         "ranges": [
-          "2 saat",
-          "4 saat",
-          "5 saat",
-          "7 saat",
-          "8 saat",
-          "12 saat",
-          "16 saat",
-          "20 saat",
-          "25 saat",
-          "31 saat",
-          "38 saat",
-          "45 saat"
+          "2",
+          "4",
+          "5",
+          "7",
+          "8",
+          "12",
+          "16",
+          "20",
+          "25",
+          "31",
+          "38",
+          "45"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       }
     ],
     "fact": "Doğu Ekspresi yaklaşık 1.365 km'lik güzergahı ortalama 24–26 saatte kat ederek Ankara'dan Kars'a ulaşır."
@@ -2519,7 +2655,9 @@ window.GAME_QUESTIONS.turkey = [
           "1453",
           "1512"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Türkiye'den UNESCO Dünya Mirası Listesine İlk Giren Yıl",
@@ -2538,7 +2676,9 @@ window.GAME_QUESTIONS.turkey = [
           "2003",
           "2007"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Sivas Divriği'de 1228'de inşa edilen külliye, 1985 yılında Türkiye'den UNESCO Dünya Mirası Listesi'ne giren ilk mimari eserdir."
@@ -2560,20 +2700,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "En Derin Çukuru (Çınarcık Çukuru)",
         "unit": "metre",
         "ranges": [
-          "350 m",
-          "550 m",
-          "780 m",
-          "1.020 m",
-          "1.270 m",
-          "1.580 m",
-          "1.950 m",
-          "2.400 m",
-          "2.900 m",
-          "3.500 m",
-          "4.200 m",
-          "4.900 m"
+          "350",
+          "550",
+          "780",
+          "1020",
+          "1270",
+          "1580",
+          "1950",
+          "2400",
+          "2900",
+          "3500",
+          "4200",
+          "4900"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       },
       {
         "label": "Yüzölçümü",
@@ -2581,18 +2722,19 @@ window.GAME_QUESTIONS.turkey = [
         "ranges": [
           "360",
           "720",
-          "1.070",
-          "1.430",
-          "1.790",
-          "2.140",
-          "2.500",
-          "4.800",
-          "7.500",
-          "11.350",
-          "16.000",
-          "22.000"
+          "1070",
+          "1430",
+          "1790",
+          "2140",
+          "2500",
+          "4800",
+          "7500",
+          "11350",
+          "16000",
+          "22000"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       }
     ],
     "fact": "11.350 km² alana sahip Marmara Denizi, Çınarcık Çukuru'nda yaklaşık 1.270 metre derinliğe iner."
@@ -2615,17 +2757,18 @@ window.GAME_QUESTIONS.turkey = [
           "120",
           "300",
           "600",
-          "1.000",
-          "1.500",
-          "2.200",
-          "3.000",
-          "4.000",
-          "5.200",
-          "6.800",
-          "8.500",
-          "11.000"
+          "1000",
+          "1500",
+          "2200",
+          "3000",
+          "4000",
+          "5200",
+          "6800",
+          "8500",
+          "11000"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       },
       {
         "label": "Türkiye'nin En Büyük Adası Gökçeada'nın Yüzölçümü",
@@ -2641,10 +2784,11 @@ window.GAME_QUESTIONS.turkey = [
           "510",
           "650",
           "820",
-          "1.050",
-          "1.350"
+          "1050",
+          "1350"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0
       }
     ],
     "fact": "Ege Denizi'nde irili ufaklı yaklaşık 3.000 ada ve adacık bulunur; Türkiye'nin en büyük adası Gökçeada 289 km²'dir."
@@ -2666,39 +2810,41 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Zirve Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "1.500 m",
-          "1.850 m",
-          "2.200 m",
-          "2.550 m",
-          "2.900 m",
-          "3.250 m",
-          "3.600 m",
-          "3.917 m",
-          "4.250 m",
-          "4.600 m",
-          "4.950 m",
-          "5.300 m"
+          "1500",
+          "1850",
+          "2200",
+          "2550",
+          "2900",
+          "3250",
+          "3600",
+          "3917",
+          "4250",
+          "4600",
+          "4950",
+          "5300"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       },
       {
         "label": "Kayak Merkezindeki Toplam Pist Uzunluğu (Yaklaşık)",
         "unit": "km",
         "ranges": [
-          "40 km",
-          "58 km",
-          "78 km",
-          "102 km",
-          "130 km",
-          "165 km",
-          "205 km",
-          "250 km",
-          "300 km",
-          "360 km",
-          "420 km",
-          "480 km"
+          "40",
+          "58",
+          "78",
+          "102",
+          "130",
+          "165",
+          "205",
+          "250",
+          "300",
+          "360",
+          "420",
+          "480"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0
       }
     ],
     "fact": "Kayseri'deki 3.917 metre yüksekliğindeki Erciyes Dağı, 100 km'yi aşan pist ağıyla Türkiye'nin en büyük kayak merkezlerinden biridir."
@@ -2733,7 +2879,9 @@ window.GAME_QUESTIONS.turkey = [
           "1470",
           "1535"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "İlk Uluslararası Akşehir Nasreddin Hoca Şenliği Yılı",
@@ -2752,7 +2900,9 @@ window.GAME_QUESTIONS.turkey = [
           "1986",
           "1994"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "1208'de Sivrihisar'da doğup Konya Akşehir'de yaşayan Nasreddin Hoca adına 1959'dan beri her yıl uluslararası şenlik düzenlenir."
@@ -2772,22 +2922,24 @@ window.GAME_QUESTIONS.turkey = [
     "bars": [
       {
         "label": "Yerleşimin Başlangıç Dönemi (MÖ)",
-        "unit": "MÖ",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 12.000",
-          "MÖ 10.500",
-          "MÖ 9.000",
-          "MÖ 7.400",
-          "MÖ 6.000",
-          "MÖ 4.800",
-          "MÖ 3.600",
-          "MÖ 2.600",
-          "MÖ 1.800",
-          "MÖ 1.100",
-          "MÖ 600",
-          "MÖ 200"
+          "-12000",
+          "-10500",
+          "-9000",
+          "-7400",
+          "-6000",
+          "-4800",
+          "-3600",
+          "-2600",
+          "-1800",
+          "-1100",
+          "-600",
+          "-200"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "En Kalabalık Dönemindeki Tahmini Nüfusu",
@@ -2798,15 +2950,16 @@ window.GAME_QUESTIONS.turkey = [
           "240",
           "320",
           "400",
-          "1.000",
-          "2.000",
-          "3.500",
-          "5.500",
-          "8.000",
-          "12.000",
-          "17.000"
+          "1000",
+          "2000",
+          "3500",
+          "5500",
+          "8000",
+          "12000",
+          "17000"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       }
     ],
     "fact": "Konya Çumra'daki Çatalhöyük MÖ 7400'lerde kurulmuş, sokaksız damdan girişli evlerinde yaklaşık 8.000 kişiyi barındırmıştır."
@@ -2828,20 +2981,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Gözlemevinin Denizden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "750 m",
-          "1.050 m",
-          "1.350 m",
-          "1.650 m",
-          "1.950 m",
-          "2.250 m",
-          "2.500 m",
-          "2.800 m",
-          "3.150 m",
-          "3.500 m",
-          "3.900 m",
-          "4.300 m"
+          "750",
+          "1050",
+          "1350",
+          "1650",
+          "1950",
+          "2250",
+          "2500",
+          "2800",
+          "3150",
+          "3500",
+          "3900",
+          "4300"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       },
       {
         "label": "Resmi Açılış Yılı",
@@ -2860,7 +3014,9 @@ window.GAME_QUESTIONS.turkey = [
           "2025",
           "2026"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Antalya Saklıkent yakınındaki 2.500 metre rakımlı Bakırlıtepe'de kurulan TÜBİTAK Ulusal Gözlemevi 1997 yılında resmen açılmıştır."
@@ -2883,39 +3039,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Dünya Fındık Üretiminde Türkiye'nin Payı",
         "unit": "%",
         "ranges": [
-          "%15",
-          "%25",
-          "%35",
-          "%45",
-          "%55",
-          "%65-70",
-          "%78",
-          "%84",
-          "%89",
-          "%93",
-          "%96",
-          "%99"
+          "15",
+          "25",
+          "35",
+          "45",
+          "55",
+          "68",
+          "78",
+          "84",
+          "89",
+          "93",
+          "96",
+          "99"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "exactAnswer": "%65-70"
       },
       {
         "label": "Bir Fındık Ocağının Ekonomik Ömrü",
         "unit": "yıl",
         "ranges": [
-          "2 yıl",
-          "4 yıl",
-          "6 yıl",
-          "7 yıl",
-          "8 yıl",
-          "10 yıl",
-          "18 yıl",
-          "28 yıl",
-          "40 yıl",
-          "55 yıl",
-          "75 yıl",
-          "100 yıl"
+          "2",
+          "4",
+          "6",
+          "7",
+          "8",
+          "10",
+          "18",
+          "28",
+          "40",
+          "55",
+          "75",
+          "100"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       }
     ],
     "fact": "Ordu ve Giresun başta olmak üzere Karadeniz kıyıları dünya fındık üretiminin yaklaşık %65–70'ini karşılar."
@@ -2948,7 +3107,9 @@ window.GAME_QUESTIONS.turkey = [
           "1096",
           "1125"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Sultan Alparslan'ın Savaş Sırasındaki Yaşı",
@@ -2967,7 +3128,8 @@ window.GAME_QUESTIONS.turkey = [
           "85",
           "92"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0
       }
     ],
     "fact": "26 Ağustos 1071'de Muş'un Malazgirt Ovası'nda kazanılan zaferde Sultan Alparslan yaklaşık 42 yaşındaydı."
@@ -3000,7 +3162,9 @@ window.GAME_QUESTIONS.turkey = [
           "1991",
           "1999"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Göl Çevresinde Kaydedilen Kuş Türü Sayısı",
@@ -3015,11 +3179,12 @@ window.GAME_QUESTIONS.turkey = [
           "680",
           "800",
           "920",
-          "1.040",
-          "1.160",
-          "1.280"
+          "1040",
+          "1160",
+          "1280"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "Balıkesir'deki Manyas Gölü 1959'da milli park ilan edilmiş olup 260'tan fazla kuş türüne ev sahipliği yapar."
@@ -3039,22 +3204,24 @@ window.GAME_QUESTIONS.turkey = [
     "bars": [
       {
         "label": "Hristiyanlık Tarihindeki Birinci İznik Konsili'nin Yılı",
-        "unit": "MS",
+        "unit": "yıl",
         "ranges": [
-          "MS 50",
-          "MS 120",
-          "MS 210",
-          "MS 325",
-          "MS 451",
-          "MS 553",
-          "MS 680",
-          "MS 787",
-          "MS 920",
-          "MS 1054",
-          "MS 1204",
-          "MS 1331"
+          "50",
+          "120",
+          "210",
+          "325",
+          "451",
+          "553",
+          "680",
+          "787",
+          "920",
+          "1054",
+          "1204",
+          "1331"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Gölün Yüzölçümü",
@@ -3073,7 +3240,8 @@ window.GAME_QUESTIONS.turkey = [
           "395",
           "510"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       }
     ],
     "fact": "Bursa ve Yalova arasındaki 298 km²'lik İznik Gölü, MS 325'teki tarihi Birinci İznik Konsili'ne ve dünyaca ünlü çini atölyelerine ev sahipliği yapmıştır."
@@ -3093,41 +3261,44 @@ window.GAME_QUESTIONS.turkey = [
     "bars": [
       {
         "label": "Deyrulzafaran Manastırı'nın Kuruluş Dönemi",
-        "unit": "MS",
+        "unit": "yıl",
         "ranges": [
-          "MS 100",
-          "MS 250",
-          "MS 493",
-          "MS 720",
-          "MS 950",
-          "MS 1150",
-          "MS 1320",
-          "MS 1480",
-          "MS 1620",
-          "MS 1740",
-          "MS 1840",
-          "MS 1920"
+          "100",
+          "250",
+          "493",
+          "720",
+          "950",
+          "1150",
+          "1320",
+          "1480",
+          "1620",
+          "1740",
+          "1840",
+          "1920"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Tarihi Eski Şehir Merkezinin Ortalama Rakımı",
         "unit": "metre",
         "ranges": [
-          "85 m",
-          "165 m",
-          "250 m",
-          "420 m",
-          "600 m",
-          "800 m",
-          "1.080 m",
-          "1.320 m",
-          "1.580 m",
-          "1.850 m",
-          "2.150 m",
-          "2.450 m"
+          "85",
+          "165",
+          "250",
+          "420",
+          "600",
+          "800",
+          "1080",
+          "1320",
+          "1580",
+          "1850",
+          "2150",
+          "2450"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       }
     ],
     "fact": "Denizden yaklaşık 1.080 metre yükseklikteki Mardin'de bulunan Deyrulzafaran Manastırı'nın temelleri 5. yüzyıla (MS 493) dayanır."
@@ -3149,20 +3320,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Gölün Maksimum Derinliği",
         "unit": "metre",
         "ranges": [
-          "26 m",
-          "38 m",
-          "52 m",
-          "68 m",
-          "88 m",
-          "110 m",
-          "140 m",
-          "175 m",
-          "215 m",
-          "260 m",
-          "305 m",
-          "350 m"
+          "26",
+          "38",
+          "52",
+          "68",
+          "88",
+          "110",
+          "140",
+          "175",
+          "215",
+          "260",
+          "305",
+          "350"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Yüzölçümü",
@@ -3181,7 +3353,8 @@ window.GAME_QUESTIONS.turkey = [
           "68",
           "95"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       }
     ],
     "fact": "Sakarya ve Kocaeli arasında uzanan Sapanca Gölü yaklaşık 45 km² yüzölçümüne ve 52 metre maksimum derinliğe sahiptir."
@@ -3216,26 +3389,29 @@ window.GAME_QUESTIONS.turkey = [
           "2025",
           "2026"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Geleneksel Tasvirlerin Yapıldığı Deri Boyutu (Ortalama Figür Boyu)",
         "unit": "cm",
         "ranges": [
-          "3 cm",
-          "5 cm",
-          "6 cm",
-          "8 cm",
-          "10 cm",
-          "16 cm",
-          "22 cm",
-          "32 cm",
-          "45 cm",
-          "60 cm",
-          "75 cm",
-          "90 cm"
+          "3",
+          "5",
+          "6",
+          "8",
+          "10",
+          "16",
+          "22",
+          "32",
+          "45",
+          "60",
+          "75",
+          "90"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       }
     ],
     "fact": "Bursa ile özdeşleşen Karagöz gölge oyunu 2009'da UNESCO listesine alınmış olup deve/sığır derisinden yapılan figürler genellikle 30–35 cm boyundadır."
@@ -3257,39 +3433,43 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Kentin Deniz Seviyesinden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "700 m",
-          "950 m",
-          "1.200 m",
-          "1.500 m",
-          "1.800 m",
-          "2.150 m",
-          "2.500 m",
-          "2.900 m",
-          "3.300 m",
-          "3.700 m",
-          "4.100 m",
-          "4.500 m"
+          "700",
+          "950",
+          "1200",
+          "1500",
+          "1800",
+          "2150",
+          "2500",
+          "2900",
+          "3300",
+          "3700",
+          "4100",
+          "4500"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0
       },
       {
         "label": "Antoninler Çeşmesi'nin İnşa Dönemi (MS)",
-        "unit": "MS",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 120",
-          "MÖ 30",
-          "MS 40",
-          "MS 110",
-          "MS 161-180",
-          "MS 260",
-          "MS 360",
-          "MS 470",
-          "MS 580",
-          "MS 700",
-          "MS 850",
-          "MS 1000"
+          "-120",
+          "-30",
+          "40",
+          "110",
+          "171",
+          "260",
+          "360",
+          "470",
+          "580",
+          "700",
+          "850",
+          "1000"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true,
+        "exactAnswer": "MS 161-180"
       }
     ],
     "fact": "Burdur Ağlasun'da 1.500 metre rakımda kurulu Sagalassos'un ünlü Antoninler Çeşmesi MS 161–180 yıllarında inşa edilmiştir."
@@ -3324,26 +3504,30 @@ window.GAME_QUESTIONS.turkey = [
           "1210",
           "1280"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Ana Taş Kemerin Açıklığı",
         "unit": "metre",
         "ranges": [
-          "3 m",
-          "5 m",
-          "7 m",
-          "10 m",
-          "12 m",
-          "18 m",
-          "24 m",
-          "31 m",
-          "40,8 m",
-          "52 m",
-          "64 m",
-          "78 m"
+          "3",
+          "5",
+          "7",
+          "10",
+          "12",
+          "18",
+          "24",
+          "31",
+          "41",
+          "52",
+          "64",
+          "78"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "exactAnswer": "40,8 m"
       }
     ],
     "fact": "Diyarbakır Silvan'da 1147 yılında Artuklu döneminde yapılan Malabadi Köprüsü'nün tek kemer açıklığı 40,86 metredir."
@@ -3365,39 +3549,41 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Deniz Seviyesinden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "40 m",
-          "75 m",
-          "110 m",
-          "145 m",
-          "185 m",
-          "220 m",
-          "380 m",
-          "540 m",
-          "700 m",
-          "857 m",
-          "1.020 m",
-          "1.200 m"
+          "40",
+          "75",
+          "110",
+          "145",
+          "185",
+          "220",
+          "380",
+          "540",
+          "700",
+          "857",
+          "1020",
+          "1200"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       },
       {
         "label": "Maksimum Derinliği (Tarihi Ölçüm)",
         "unit": "metre",
         "ranges": [
-          "5 m",
-          "8 m",
-          "12 m",
-          "24 m",
-          "38 m",
-          "55 m",
-          "75 m",
-          "100 m",
-          "130 m",
-          "165 m",
-          "210 m",
-          "260 m"
+          "5",
+          "8",
+          "12",
+          "24",
+          "38",
+          "55",
+          "75",
+          "100",
+          "130",
+          "165",
+          "210",
+          "260"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       }
     ],
     "fact": "Burdur ve Isparta arasındaki tektonik ve acı sulu Burdur Gölü 857 metre rakımda yer alır; son yıllarda ciddi kuraklık tehdidi altındadır."
@@ -3432,26 +3618,28 @@ window.GAME_QUESTIONS.turkey = [
           "320",
           "410"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       },
       {
         "label": "Maksimum Derinliği",
         "unit": "metre",
         "ranges": [
-          "13 m",
-          "21 m",
-          "32 m",
-          "46 m",
-          "64 m",
-          "86 m",
-          "115 m",
-          "150 m",
-          "195 m",
-          "250 m",
-          "305 m",
-          "360 m"
+          "13",
+          "21",
+          "32",
+          "46",
+          "64",
+          "86",
+          "115",
+          "150",
+          "195",
+          "250",
+          "305",
+          "360"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "Aydın ve Muğla sınırındaki Bafa Gölü yaklaşık 60 km² yüzölçümüne ve 21 metre derinliğe sahiptir; kıyısında Herakleia antik kenti yer alır."
@@ -3474,20 +3662,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Tünelin Toplam Uzunluğu (Bağlantılar Hariç Ana Tüp)",
         "unit": "km",
         "ranges": [
-          "0,9 km",
-          "1,5 km",
-          "2,2 km",
-          "2,8 km",
-          "3,5 km",
-          "5,8 km",
-          "8,2 km",
-          "11,0 km",
-          "14,3 km",
-          "17,8 km",
-          "21,5 km",
-          "26 km"
+          "0.9",
+          "1.5",
+          "2.2",
+          "2.8",
+          "3.5",
+          "5.8",
+          "8.2",
+          "11.0",
+          "14.3",
+          "17.8",
+          "21.5",
+          "26.0"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 1
       },
       {
         "label": "Trafiğe Açıldığı Yıl",
@@ -3506,7 +3695,9 @@ window.GAME_QUESTIONS.turkey = [
           "2023",
           "2024"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Rize ile Erzurum'u birbirine bağlayan 14,3 km uzunluğundaki Ovit Tüneli 2018 yılında hizmete açılmıştır."
@@ -3526,41 +3717,44 @@ window.GAME_QUESTIONS.turkey = [
     "bars": [
       {
         "label": "Antik Borsa (Macellum) Duvarındaki Fiyat Listesi Dönemi",
-        "unit": "MS",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 200",
-          "MÖ 50",
-          "MS 60",
-          "MS 150",
-          "MS 301",
-          "MS 450",
-          "MS 600",
-          "MS 760",
-          "MS 920",
-          "MS 1100",
-          "MS 1280",
-          "MS 1450"
+          "-200",
+          "-50",
+          "60",
+          "150",
+          "301",
+          "450",
+          "600",
+          "760",
+          "920",
+          "1100",
+          "1280",
+          "1450"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Antik Stadyumun Seyirci Kapasitesi",
         "unit": "kişi",
         "ranges": [
-          "6.500",
-          "9.500",
-          "13.500",
-          "18.000",
-          "24.000",
-          "32.000",
-          "42.000",
-          "55.000",
-          "70.000",
-          "90.000",
-          "110.000",
-          "130.000"
+          "6500",
+          "9500",
+          "13500",
+          "18000",
+          "24000",
+          "32000",
+          "42000",
+          "55000",
+          "70000",
+          "90000",
+          "110000",
+          "130000"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Kütahya Çavdarhisar'daki Aizanoi'de MS 301 tarihli Roma enflasyon fiyat listesi (Macellum) ve 13.500 kişilik stadyum bulunur."
@@ -3595,7 +3789,9 @@ window.GAME_QUESTIONS.turkey = [
           "2010",
           "2024"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Cezaevinin Kapatılıp Müzeye Dönüştürülme Sürecinin Başladığı Yıl",
@@ -3606,7 +3802,7 @@ window.GAME_QUESTIONS.turkey = [
           "1979",
           "1985",
           "1991",
-          "1997-1999",
+          "1998",
           "2004",
           "2009",
           "2013",
@@ -3614,7 +3810,10 @@ window.GAME_QUESTIONS.turkey = [
           "2020",
           "2023"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "dateScale": true,
+        "exactAnswer": "1997-1999"
       }
     ],
     "fact": "1887'de cezaevine dönüştürülen Sinop Kalesi'ndeki yapı 1997'de boşaltılıp 1999'da müze olarak ziyarete açılmıştır."
@@ -3634,20 +3833,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Kaçkar Kavrun Zirvesinin Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "700 m",
-          "1.050 m",
-          "1.400 m",
-          "1.750 m",
-          "2.100 m",
-          "2.450 m",
-          "2.800 m",
-          "3.150 m",
-          "3.500 m",
-          "3.937 m",
-          "4.300 m",
-          "4.650 m"
+          "700",
+          "1050",
+          "1400",
+          "1750",
+          "2100",
+          "2450",
+          "2800",
+          "3150",
+          "3500",
+          "3937",
+          "4300",
+          "4650"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       },
       {
         "label": "Kaçkar Dağları'nın Milli Park İlan Edildiği Yıl",
@@ -3666,7 +3866,9 @@ window.GAME_QUESTIONS.turkey = [
           "2022",
           "2026"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Rize'de yükselen 3.937 metrelik Kaçkar Dağı 1994'te milli park ilan edilmiş olup buzul gölleri ve yaylalarıyla ünlüdür."
@@ -3688,20 +3890,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Antik Stadyumun Seyirci Kapasitesi (En İyi Korunmuş Stadyumlardan)",
         "unit": "kişi",
         "ranges": [
-          "1.670",
-          "3.330",
-          "5.000",
-          "9.000",
-          "14.000",
-          "20.000",
-          "30.000",
-          "40.000",
-          "52.000",
-          "65.000",
-          "80.000",
-          "95.000"
+          "1670",
+          "3330",
+          "5000",
+          "9000",
+          "14000",
+          "20000",
+          "30000",
+          "40000",
+          "52000",
+          "65000",
+          "80000",
+          "95000"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       },
       {
         "label": "UNESCO Dünya Mirası Listesine Giriş Yılı",
@@ -3720,7 +3923,9 @@ window.GAME_QUESTIONS.turkey = [
           "2023",
           "2025"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Aydın Karacasu'daki Afrodisias 30.000 kişilik dev antik stadyumuna sahiptir ve 2017 yılında UNESCO Dünya Mirası Listesi'ne girmiştir."
@@ -3742,39 +3947,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Kalderanın Deniz Seviyesinden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "190 m",
-          "380 m",
-          "570 m",
-          "760 m",
-          "950 m",
-          "1.250 m",
-          "1.550 m",
-          "1.850 m",
-          "2.250 m",
-          "2.650 m",
-          "3.050 m",
-          "3.450 m"
+          "190",
+          "380",
+          "570",
+          "760",
+          "950",
+          "1250",
+          "1550",
+          "1850",
+          "2250",
+          "2650",
+          "3050",
+          "3450"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       },
       {
         "label": "Krater Ağız Çapı (Genişliği)",
         "unit": "km",
         "ranges": [
-          "2,0 km",
-          "3,2 km",
-          "4,8 km",
-          "6,5 km",
-          "8,5 km",
-          "11 km",
-          "14 km",
-          "18 km",
-          "23 km",
-          "29 km",
-          "36 km",
-          "43 km"
+          "2",
+          "3",
+          "5",
+          "7",
+          "9",
+          "11",
+          "14",
+          "18",
+          "23",
+          "29",
+          "36",
+          "43"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "8,5 km"
       }
     ],
     "fact": "Bitlis Tatvan'daki Nemrut Krater Gölü (Adıyaman'daki Nemrut Dağı ile karıştırılmamalıdır) yaklaşık 8,5 km çapında dev bir volkanik kalderadır."
@@ -3798,37 +4006,40 @@ window.GAME_QUESTIONS.turkey = [
         "ranges": [
           "400",
           "900",
-          "1.600",
-          "2.600",
-          "4.000",
-          "6.000",
-          "8.200",
-          "11.000",
-          "14.500",
-          "19.000",
-          "25.000",
-          "32.000"
+          "1600",
+          "2600",
+          "4000",
+          "6000",
+          "8200",
+          "11000",
+          "14500",
+          "19000",
+          "25000",
+          "32000"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       },
       {
         "label": "En Yüksek Şahide (Mezar Taşı) Boyu",
         "unit": "metre",
         "ranges": [
-          "1,2 m",
-          "1,8 m",
-          "2,5 m",
-          "3,5-4 m",
-          "5,0 m",
-          "6,2 m",
-          "7,5 m",
-          "9,0 m",
-          "11 m",
-          "13 m",
-          "16 m",
-          "20 m"
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "8",
+          "9",
+          "11",
+          "13",
+          "16",
+          "20"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "3,5-4 m"
       }
     ],
     "fact": "Bitlis Ahlat'taki 210 dönümlük alanda 8.000'den fazla Selçuklu mezar taşı bulunur ve en büyükleri 3,5–4 metre yüksekliğe ulaşır."
@@ -3863,7 +4074,9 @@ window.GAME_QUESTIONS.turkey = [
           "1945",
           "1952"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "UNESCO 'Yaşayan İnsan Hazinesi' Seçildiği Yıl",
@@ -3882,7 +4095,9 @@ window.GAME_QUESTIONS.turkey = [
           "2024",
           "2026"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "1938'de Kırşehir'de doğan Neşet Ertaş, 2010 yılında UNESCO tarafından Yaşayan İnsan Hazinesi kabul edilmiştir."
@@ -3915,7 +4130,9 @@ window.GAME_QUESTIONS.turkey = [
           "1918",
           "1929"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Türkiye Taşkömürü Kurumu'nun (Ereğli Kömürleri) Devletleştirilme Yılı",
@@ -3924,7 +4141,7 @@ window.GAME_QUESTIONS.turkey = [
           "1920",
           "1925",
           "1931",
-          "1937-1940",
+          "1939",
           "1948",
           "1955",
           "1962",
@@ -3934,7 +4151,10 @@ window.GAME_QUESTIONS.turkey = [
           "1994",
           "2002"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true,
+        "exactAnswer": "1937-1940"
       }
     ],
     "fact": "Zonguldak'ta 1829'da Uzun Mehmet tarafından bulunan taşkömürü yatakları 1937–1940 döneminde tamamen millileştirilmiştir."
@@ -3969,26 +4189,29 @@ window.GAME_QUESTIONS.turkey = [
           "2025",
           "2026"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Büyük Tümülüs'ün (Midas Tümülüsü) Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "4 m",
-          "12 m",
-          "20 m",
-          "29 m",
-          "40 m",
-          "53 m",
-          "68 m",
-          "85 m",
-          "105 m",
-          "128 m",
-          "155 m",
-          "185 m"
+          "4",
+          "12",
+          "20",
+          "29",
+          "40",
+          "53",
+          "68",
+          "85",
+          "105",
+          "128",
+          "155",
+          "185"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0
       }
     ],
     "fact": "Ankara Polatlı'daki Frig başkenti Gordion 2023 yılında UNESCO Dünya Mirası oldu; dev Kral Tümülüsü 53 metre yüksekliğindedir."
@@ -4008,10 +4231,10 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Mağaranın Tahmini Yaşı",
         "unit": "milyon yıl",
         "ranges": [
-          "2,4",
-          "3,4",
-          "5,0",
-          "7,5",
+          "2",
+          "3",
+          "5",
+          "8",
           "11",
           "16",
           "24",
@@ -4021,26 +4244,29 @@ window.GAME_QUESTIONS.turkey = [
           "80",
           "95"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0,
+        "exactAnswer": "3,4"
       },
       {
         "label": "Ziyarete Açık Güzergah Uzunluğu",
         "unit": "metre",
         "ranges": [
-          "18 m",
-          "35 m",
-          "52 m",
-          "69 m",
-          "86 m",
-          "103 m",
-          "120 m",
-          "240 m",
-          "380 m",
-          "520 m",
-          "680 m",
-          "880 m"
+          "18",
+          "35",
+          "52",
+          "69",
+          "86",
+          "103",
+          "120",
+          "240",
+          "380",
+          "520",
+          "680",
+          "880"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0
       }
     ],
     "fact": "Tokat Pazar'daki yaklaşık 3,4 milyon yıllık Ballıca Mağarası'nın 680 metrelik ve 5 katlı bölümü ziyarete açıktır."
@@ -4073,26 +4299,29 @@ window.GAME_QUESTIONS.turkey = [
           "52",
           "65"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Antik Coğrafyacı Strabon'un Bu Kentte Doğduğu Yaklaşık Yıl",
-        "unit": "MÖ",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 480",
-          "MÖ 360",
-          "MÖ 250",
-          "MÖ 160",
-          "MÖ 64",
-          "MS 15",
-          "MS 95",
-          "MS 190",
-          "MS 310",
-          "MS 440",
-          "MS 580",
-          "MS 720"
+          "-480",
+          "-360",
+          "-250",
+          "-160",
+          "-64",
+          "15",
+          "95",
+          "190",
+          "310",
+          "440",
+          "580",
+          "720"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Amasya'da Pontus Kralları için oyulan 5 anıtsal kral mezarı bulunur; ünlü antik coğrafyacı Strabon MÖ 64'te burada doğmuştur."
@@ -4127,7 +4356,9 @@ window.GAME_QUESTIONS.turkey = [
           "1964",
           "1970"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "İlk Festivalde En İyi Film Ödülünü Alan 'Gurbet Kuşları' Yönetmeni Halit Refiğ'in Doğum Yılı",
@@ -4146,7 +4377,9 @@ window.GAME_QUESTIONS.turkey = [
           "1982",
           "1988"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "1964 yılından bu yana Antalya'da düzenlenen Altın Portakal, Avrupa ve Asya'nın en eski film festivallerinden biridir."
@@ -4168,20 +4401,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Baraj Gövdesinin Temelden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "5 m",
-          "40 m",
-          "75 m",
-          "110 m",
-          "145 m",
-          "180 m",
-          "215 m",
-          "245 m",
-          "275 m",
-          "305 m",
-          "340 m",
-          "380 m"
+          "5",
+          "40",
+          "75",
+          "110",
+          "145",
+          "180",
+          "215",
+          "245",
+          "275",
+          "305",
+          "340",
+          "380"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       },
       {
         "label": "Su Tutmaya Başladığı Yıl",
@@ -4200,7 +4434,9 @@ window.GAME_QUESTIONS.turkey = [
           "2026",
           "2027"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Artvin'de Çoruh Nehri üzerindeki Yusufeli Barajı 275 metre gövde yüksekliğiyle Türkiye'nin en yüksek, dünyanın en yüksek 5. kemer barajıdır."
@@ -4220,20 +4456,22 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Lületaşının Yeraltından Çıkarıldığı Ortalama Derinlik",
         "unit": "metre",
         "ranges": [
-          "5 m",
-          "15 m",
-          "35 m",
-          "60-150 m",
-          "250 m",
-          "400 m",
-          "600 m",
-          "850 m",
-          "1.150 m",
-          "1.500 m",
-          "2.000 m",
-          "2.600 m"
+          "5",
+          "15",
+          "35",
+          "105",
+          "250",
+          "400",
+          "600",
+          "850",
+          "1150",
+          "1500",
+          "2000",
+          "2600"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "60-150 m"
       },
       {
         "label": "Kentteki Köklü Anadolu Üniversitesi'nin Bugünkü Adını Aldığı Yıl",
@@ -4252,7 +4490,9 @@ window.GAME_QUESTIONS.turkey = [
           "2011",
           "2018"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Eskişehir'de yerin 60–150 metre altından nemli ve yumuşak çıkarılan lületaşı havayla temas edince sertleşir; Anadolu Üniversitesi 1982'de bugünkü adını almıştır."
@@ -4287,7 +4527,9 @@ window.GAME_QUESTIONS.turkey = [
           "1790",
           "1860"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Dergahın Müze Olarak Ziyarete Açıldığı Yıl",
@@ -4306,7 +4548,9 @@ window.GAME_QUESTIONS.turkey = [
           "1964",
           "1972"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Nevşehir'in Hacıbektaş ilçesindeki külliye 1964 yılında müze olarak açılmıştır; Hacı Bektaş-ı Veli'nin 1271'de vefat ettiği kabul edilir."
@@ -4341,7 +4585,9 @@ window.GAME_QUESTIONS.turkey = [
           "2021",
           "2024"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Milli Parkın Toplam Alanı",
@@ -4353,14 +4599,15 @@ window.GAME_QUESTIONS.turkey = [
           "360",
           "450",
           "950",
-          "1.600",
-          "2.300",
-          "3.155",
-          "4.300",
-          "5.800",
-          "7.600"
+          "1600",
+          "2300",
+          "3155",
+          "4300",
+          "5800",
+          "7600"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       }
     ],
     "fact": "Kırklareli Demirköy'deki İğneada Longoz Ormanları 3.155 hektar alana yayılır ve 2007 yılında milli park statüsü kazanmıştır."
@@ -4382,39 +4629,41 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Antik Bergama Kütüphanesi'ndeki Tahmini Eser Sayısı",
         "unit": "rulo",
         "ranges": [
-          "120.000",
-          "200.000",
-          "300.000",
-          "420.000",
-          "560.000",
-          "720.000",
-          "900.000",
-          "1.150.000",
-          "1.500.000",
-          "1.850.000",
-          "2.200.000",
-          "2.550.000"
+          "120000",
+          "200000",
+          "300000",
+          "420000",
+          "560000",
+          "720000",
+          "900000",
+          "1150000",
+          "1500000",
+          "1850000",
+          "2200000",
+          "2550000"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       },
       {
         "label": "Dünyanın En Dik Antik Tiyatrolarından Bergama Tiyatrosu'nun Kapasitesi",
         "unit": "kişi",
         "ranges": [
-          "1.000",
-          "2.000",
-          "4.000",
-          "6.500",
-          "10.000",
-          "15.000",
-          "21.000",
-          "28.000",
-          "36.000",
-          "46.000",
-          "58.000",
-          "72.000"
+          "1000",
+          "2000",
+          "4000",
+          "6500",
+          "10000",
+          "15000",
+          "21000",
+          "28000",
+          "36000",
+          "46000",
+          "58000",
+          "72000"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       }
     ],
     "fact": "İzmir Bergama'daki antik kütüphane 200.000 parşömen rulosuyla İskenderiye'ye rakip olmuştu; dik yamaçtaki tiyatrosu 10.000 kişiliktir."
@@ -4436,39 +4685,41 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Mağaranın Deniz Seviyesinden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "1.150 m",
-          "1.550 m",
-          "1.950 m",
-          "2.350 m",
-          "2.800 m",
-          "3.300 m",
-          "3.800 m",
-          "4.350 m",
-          "4.900 m",
-          "5.450 m",
-          "6.000 m",
-          "6.550 m"
+          "1150",
+          "1550",
+          "1950",
+          "2350",
+          "2800",
+          "3300",
+          "3800",
+          "4350",
+          "4900",
+          "5450",
+          "6000",
+          "6550"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       },
       {
         "label": "Mağara İçindeki Sabit Ortalama Hava Sıcaklığı",
         "unit": "°C",
         "ranges": [
-          "6 °C",
-          "10 °C",
-          "14 °C",
-          "18 °C",
-          "22 °C",
-          "26 °C",
-          "30 °C",
-          "35 °C",
-          "40 °C",
-          "46 °C",
-          "52 °C",
-          "58 °C"
+          "6",
+          "10",
+          "14",
+          "18",
+          "22",
+          "26",
+          "30",
+          "35",
+          "40",
+          "46",
+          "52",
+          "58"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0
       }
     ],
     "fact": "Gümüşhane Torul'da 1.550 metre rakımda yer alan Karaca Mağarası'nın içi yıl boyunca yaklaşık 18 °C sıcaklıktadır."
@@ -4490,20 +4741,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Kongrenin Toplam Sürdüğü Gün Sayısı",
         "unit": "gün",
         "ranges": [
-          "4 gün",
-          "6 gün",
-          "8 gün",
-          "11 gün",
-          "15 gün",
-          "20 gün",
-          "26 gün",
-          "33 gün",
-          "42 gün",
-          "52 gün",
-          "65 gün",
-          "78 gün"
+          "4",
+          "6",
+          "8",
+          "11",
+          "15",
+          "20",
+          "26",
+          "33",
+          "42",
+          "52",
+          "65",
+          "78"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Kongreye Katılan Resmi Delege Sayısı",
@@ -4522,7 +4774,8 @@ window.GAME_QUESTIONS.turkey = [
           "400",
           "520"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "4–11 Eylül 1919 tarihleri arasında 8 gün süren Sivas Kongresi'ne yurdun dört bir yanından 38 delege katılmıştır."
@@ -4544,39 +4797,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Ana Krater Gölünün Oluşum Yaşı (Yaklaşık)",
         "unit": "milyon yıl",
         "ranges": [
-          "0,2",
-          "0,6",
-          "1,4",
-          "2,6",
-          "4-5",
-          "8",
-          "13",
-          "20",
-          "30",
-          "45",
-          "65",
-          "90"
+          "0.2",
+          "0.6",
+          "1.4",
+          "2.6",
+          "4.5",
+          "8.0",
+          "13.0",
+          "20.0",
+          "30.0",
+          "45.0",
+          "65.0",
+          "90.0"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 1,
+        "exactAnswer": "4-5"
       },
       {
         "label": "Ortadaki Küçük Volkan Konisinin Gölden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "2 m",
-          "3 m",
-          "4 m",
-          "6 m",
-          "7 m",
-          "8 m",
-          "9 m",
-          "10 m",
-          "22 m",
-          "35 m",
-          "50 m",
-          "72 m"
+          "2",
+          "3",
+          "4",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "22",
+          "35",
+          "50",
+          "72"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0
       }
     ],
     "fact": "Konya Karapınar'daki Meke Gölü yaklaşık 4–5 milyon yıl önce volkanik patlamayla oluşmuştur; ortasındaki ikincil koni 50 metre yüksekliğindedir."
@@ -4598,20 +4854,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Sarp Volkanik Kaya Üzerindeki Tarihi Kalenin Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "7 m",
-          "14 m",
-          "20 m",
-          "26 m",
-          "32 m",
-          "39 m",
-          "45 m",
-          "80 m",
-          "120 m",
-          "170 m",
-          "226 m",
-          "290 m"
+          "7",
+          "14",
+          "20",
+          "26",
+          "32",
+          "39",
+          "45",
+          "80",
+          "120",
+          "170",
+          "226",
+          "290"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0
       },
       {
         "label": "Büyük Taarruz'un Kocatepe'den Başladığı Tarih (Yıl)",
@@ -4630,7 +4887,9 @@ window.GAME_QUESTIONS.turkey = [
           "1926",
           "1928"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "226 metrelik sarp volkanik kaya üzerindeki kalesiyle ünlü Afyonkarahisar, 26 Ağustos 1922'deki Büyük Taarruz'un başlangıç noktasıdır."
@@ -4651,20 +4910,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Kanyon Duvarlarının Yer Yer Ulaştığı Yükseklik",
         "unit": "metre",
         "ranges": [
-          "12 m",
-          "23 m",
-          "34 m",
-          "45 m",
-          "90 m",
-          "145 m",
-          "210 m",
-          "300 m",
-          "410 m",
-          "540 m",
-          "700 m",
-          "880 m"
+          "12",
+          "23",
+          "34",
+          "45",
+          "90",
+          "145",
+          "210",
+          "300",
+          "410",
+          "540",
+          "700",
+          "880"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       },
       {
         "label": "Milli Park İlan Edildiği Yıl",
@@ -4683,7 +4943,9 @@ window.GAME_QUESTIONS.turkey = [
           "2025",
           "2026"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Muğla ve Antalya sınırındaki Saklıkent Kanyonu 1996'da milli park ilan edilmiş olup duvar yüksekliği 200–300 metreyi bulur."
@@ -4705,20 +4967,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Köprünün Vadi Tabanından Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "10 m",
-          "19 m",
-          "28 m",
-          "45 m",
-          "62 m",
-          "80 m",
-          "99 m",
-          "122 m",
-          "148 m",
-          "178 m",
-          "212 m",
-          "250 m"
+          "10",
+          "19",
+          "28",
+          "45",
+          "62",
+          "80",
+          "99",
+          "122",
+          "148",
+          "178",
+          "212",
+          "250"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       },
       {
         "label": "İnşaatının Tamamlandığı Yıl (Bağdat Demiryolu)",
@@ -4737,7 +5000,9 @@ window.GAME_QUESTIONS.turkey = [
           "1928",
           "1936"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Adana Karaisalı'da 1912'de tamamlanan 172 metre uzunluğundaki Varda Köprüsü, vadi tabanından tam 99 metre yüksekliktedir."
@@ -4757,22 +5022,24 @@ window.GAME_QUESTIONS.turkey = [
     "bars": [
       {
         "label": "İlk Temellerinin Urartular Tarafından Atıldığı Dönem",
-        "unit": "MÖ",
+        "unit": "yüzyıl",
         "ranges": [
-          "MÖ 2500",
-          "MÖ 1900",
-          "MÖ 1400",
-          "MÖ 1050",
-          "MÖ 8. yy",
-          "MÖ 5. yy",
-          "MÖ 2. yy",
-          "MS 1. yy",
-          "MS 4. yy",
-          "MS 8. yy",
-          "MS 11. yy",
-          "MS 14. yy"
+          "-2500",
+          "-1900",
+          "-1400",
+          "-1050",
+          "-8",
+          "-5",
+          "-2",
+          "1",
+          "4",
+          "8",
+          "11",
+          "14"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Harput'taki Eğri Minaresiyle Ünlü Ulu Camii'nin İnşa Yılı",
@@ -4791,7 +5058,9 @@ window.GAME_QUESTIONS.turkey = [
           "1445",
           "1520"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Elazığ Harput'taki kale MÖ 8. yüzyılda Urartularca kurulmuş, 1156 yapımı Harput Ulu Camii'nin minaresi Pisa Kulesi'nden daha eğiktir."
@@ -4826,7 +5095,9 @@ window.GAME_QUESTIONS.turkey = [
           "1980",
           "1988"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Park İçinde Tespit Edilen Bitki Türü Sayısı (Yaklaşık)",
@@ -4845,7 +5116,8 @@ window.GAME_QUESTIONS.turkey = [
           "660",
           "850"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       }
     ],
     "fact": "Bolu'daki Yedigöller 1965'te milli park ilan edilmiş olup heyelan sonucu oluşan 7 göl çevresinde 230'dan fazla bitki türü barındırır."
@@ -4880,7 +5152,9 @@ window.GAME_QUESTIONS.turkey = [
           "2024",
           "2025"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Keşfedilen Kerpiç Sarayın Tarihi (Günümüzden Önce)",
@@ -4888,18 +5162,19 @@ window.GAME_QUESTIONS.turkey = [
         "ranges": [
           "370",
           "730",
-          "1.100",
-          "1.470",
-          "1.830",
-          "2.200",
-          "3.000",
-          "3.800",
-          "4.600",
-          "5.500",
-          "6.600",
-          "7.800"
+          "1100",
+          "1470",
+          "1830",
+          "2200",
+          "3000",
+          "3800",
+          "4600",
+          "5500",
+          "6600",
+          "7800"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       }
     ],
     "fact": "Malatya'daki Arslantepe Höyüğü'nde bulunan 5.500 yıllık kerpiç saray, devlet bürokrasisinin ilk izlerini taşır ve 2021'de UNESCO mirası olmuştur."
@@ -4934,26 +5209,29 @@ window.GAME_QUESTIONS.turkey = [
           "2019",
           "2020"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Türbenin Taşındığı Mesafe",
         "unit": "km",
         "ranges": [
-          "0,8 km",
-          "1,4 km",
-          "2,0 km",
-          "3,2 km",
-          "5,0 km",
-          "7,5 km",
-          "11 km",
-          "15 km",
-          "21 km",
-          "28 km",
-          "38 km",
-          "48 km"
+          "0.8",
+          "1.4",
+          "2.0",
+          "3.2",
+          "5.0",
+          "7.5",
+          "11.0",
+          "15.0",
+          "21.0",
+          "28.0",
+          "38.0",
+          "48.0"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 1
       }
     ],
     "fact": "Batman Hasankeyf'teki 550 yıllık Zeynel Bey Türbesi 2017 yılında özel robotik taşıyıcılarla yaklaşık 2 km uzağa taşınmıştır."
@@ -4975,39 +5253,41 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Kanyon Sisteminin Toplam Uzunluğu",
         "unit": "km",
         "ranges": [
-          "5 km",
-          "8 km",
-          "12 km",
-          "24 km",
-          "38 km",
-          "55 km",
-          "75 km",
-          "100 km",
-          "130 km",
-          "165 km",
-          "210 km",
-          "265 km"
+          "5",
+          "8",
+          "12",
+          "24",
+          "38",
+          "55",
+          "75",
+          "100",
+          "130",
+          "165",
+          "210",
+          "265"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       },
       {
         "label": "Cam Seyir Terasının Tabandan Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "95 m",
-          "125 m",
-          "150 m",
-          "190 m",
-          "240 m",
-          "300 m",
-          "370 m",
-          "450 m",
-          "550 m",
-          "680 m",
-          "810 m",
-          "940 m"
+          "95",
+          "125",
+          "150",
+          "190",
+          "240",
+          "300",
+          "370",
+          "450",
+          "550",
+          "680",
+          "810",
+          "940"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Uşak'taki Ulubey Kanyonu yan kollarıyla birlikte yaklaşık 75 km uzunluğa ve 150 metreyi aşan derinliğe ulaşır."
@@ -5042,7 +5322,9 @@ window.GAME_QUESTIONS.turkey = [
           "1763",
           "1805"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "İbrahim Hakkı'nın Ansiklopedik Eseri 'Marifetname'nin Tamamlanma Yılı",
@@ -5061,7 +5343,9 @@ window.GAME_QUESTIONS.turkey = [
           "1875",
           "1910"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Siirt'in Tillo ilçesinde 1763'te kurulan astronomik düzenek, ekinoks sabahlarında 3 km uzaktaki duvar penceresinden gelen ışığı türbeye odaklar."
@@ -5083,39 +5367,41 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Kanyon Duvarlarının Ulaştığı Maksimum Yükseklik",
         "unit": "metre",
         "ranges": [
-          "680 m",
-          "900 m",
-          "1.200 m",
-          "1.550 m",
-          "1.950 m",
-          "2.400 m",
-          "2.950 m",
-          "3.600 m",
-          "4.400 m",
-          "5.200 m",
-          "6.000 m",
-          "6.800 m"
+          "680",
+          "900",
+          "1200",
+          "1550",
+          "1950",
+          "2400",
+          "2950",
+          "3600",
+          "4400",
+          "5200",
+          "6000",
+          "6800"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Kanyonun Toplam Uzunluğu",
         "unit": "km",
         "ranges": [
-          "0,8 km",
-          "1,3 km",
-          "1,9 km",
-          "2,5 km",
-          "5 km",
-          "8 km",
-          "12 km",
-          "18 km",
-          "26 km",
-          "36 km",
-          "48 km",
-          "62 km"
+          "0.8",
+          "1.3",
+          "1.9",
+          "2.5",
+          "5.0",
+          "8.0",
+          "12.0",
+          "18.0",
+          "26.0",
+          "36.0",
+          "48.0",
+          "62.0"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 1
       }
     ],
     "fact": "Kastamonu Pınarbaşı'ndaki 12 km uzunluğundaki Valla Kanyonu'nun duvar yüksekliği yer yer 800 ile 1.200 metreye ulaşır."
@@ -5150,26 +5436,29 @@ window.GAME_QUESTIONS.turkey = [
           "2023",
           "2024"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "2023'te Bulunan Boyalı Dev İnsan Heykelinin Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "1,80 m",
-          "2,30 m",
-          "2,90 m",
-          "3,60 m",
-          "4,50 m",
-          "5,60 m",
-          "7,00 m",
-          "8,50 m",
-          "10,5 m",
-          "12 m",
-          "14 m",
-          "16 m"
+          "1.8",
+          "2.3",
+          "2.9",
+          "3.6",
+          "4.5",
+          "5.6",
+          "7.0",
+          "8.5",
+          "10.5",
+          "12.0",
+          "14.0",
+          "16.0"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 1
       }
     ],
     "fact": "Şanlıurfa Tek Tek Dağları'ndaki Karahantepe'de 2019'da başlayan kazılarda 2,3 metre boyunda gerçekçi bir Neolitik insan heykeli çıkarılmıştır."
@@ -5191,20 +5480,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Uludoruk Tepesinin Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "3.750 m",
-          "4.135 m",
-          "4.500 m",
-          "4.850 m",
-          "5.200 m",
-          "5.600 m",
-          "6.000 m",
-          "6.450 m",
-          "6.900 m",
-          "7.350 m",
-          "7.800 m",
-          "8.250 m"
+          "3750",
+          "4135",
+          "4500",
+          "4850",
+          "5200",
+          "5600",
+          "6000",
+          "6450",
+          "6900",
+          "7350",
+          "7800",
+          "8250"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       },
       {
         "label": "Cilo ve Sat Dağları'nın Milli Park İlan Edildiği Yıl",
@@ -5223,7 +5513,9 @@ window.GAME_QUESTIONS.turkey = [
           "2024",
           "2025"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Hakkari'deki 4.135 metrelik Uludoruk (Reşko) Türkiye'nin ikinci en yüksek zirvesidir ve 2020 yılında milli park ilan edilmiştir."
@@ -5258,7 +5550,9 @@ window.GAME_QUESTIONS.turkey = [
           "2025",
           "2026"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Avrupa Konseyi Müze Ödülü'nü Kazandığı Yıl",
@@ -5277,7 +5571,9 @@ window.GAME_QUESTIONS.turkey = [
           "2016",
           "2018"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Bayburt Bayraktar Köyü'nde Prof. Dr. Hüsamettin Koçan tarafından 2010'da açılan Baksı Müzesi, 2014 Avrupa Konseyi Müze Ödülü'nü kazanmıştır."
@@ -5299,39 +5595,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Kültepe'de Bulunan Çivi Yazılı Kil Tablet Sayısı (Yaklaşık)",
         "unit": "tablet",
         "ranges": [
-          "14.000",
-          "23.500",
-          "35.000",
-          "50.000",
-          "70.000",
-          "95.000",
-          "130.000",
-          "180.000",
-          "230.000",
-          "280.000",
-          "330.000",
-          "380.000"
+          "14000",
+          "23500",
+          "35000",
+          "50000",
+          "70000",
+          "95000",
+          "130000",
+          "180000",
+          "230000",
+          "280000",
+          "330000",
+          "380000"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       },
       {
         "label": "Ticaret Kolonisinin En Parlak Dönemi (MÖ)",
-        "unit": "MÖ",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 4500",
-          "MÖ 3600",
-          "MÖ 2800",
-          "MÖ 1950",
-          "MÖ 1400",
-          "MÖ 1000",
-          "MÖ 700",
-          "MÖ 450",
-          "MÖ 250",
-          "MÖ 50",
-          "MS 120",
-          "MS 350"
+          "-4500",
+          "-3600",
+          "-2800",
+          "-1950",
+          "-1400",
+          "-1000",
+          "-700",
+          "-450",
+          "-250",
+          "-50",
+          "120",
+          "350"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Kayseri'deki Kültepe'de MÖ 1950'lere ait 23.500'ü aşkın çivi yazılı ticari tablet bulunmuş olup UNESCO Dünya Belleği listesindedir."
@@ -5366,26 +5665,29 @@ window.GAME_QUESTIONS.turkey = [
           "1986",
           "1993"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Parkın Toplam Yüzölçümü",
         "unit": "hektar",
         "ranges": [
-          "9.000",
-          "16.000",
-          "26.000",
-          "42.000",
-          "62.000",
-          "88.000",
-          "120.000",
-          "160.000",
-          "210.000",
-          "270.000",
-          "350.000",
-          "430.000"
+          "9000",
+          "16000",
+          "26000",
+          "42000",
+          "62000",
+          "88000",
+          "120000",
+          "160000",
+          "210000",
+          "270000",
+          "350000",
+          "430000"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0
       }
     ],
     "fact": "Tunceli'deki Munzur Vadisi 1971 yılında milli park ilan edilmiş olup 42.000 hektar alanıyla Türkiye'nin en büyük milli parklarındandır."
@@ -5405,41 +5707,44 @@ window.GAME_QUESTIONS.turkey = [
     "bars": [
       {
         "label": "Odeon'daki Ünlü Medusa Mozaiğinin Yapım Dönemi (MS)",
-        "unit": "MS",
+        "unit": "yüzyıl",
         "ranges": [
-          "MÖ 350",
-          "MÖ 180",
-          "MÖ 50",
-          "MS 1. yy",
-          "MS 3. yy",
-          "MS 5. yy",
-          "MS 7. yy",
-          "MS 9. yy",
-          "MS 11. yy",
-          "MS 13. yy",
-          "MS 15. yy",
-          "MS 17. yy"
+          "-350",
+          "-180",
+          "-50",
+          "1",
+          "3",
+          "5",
+          "7",
+          "9",
+          "11",
+          "13",
+          "15",
+          "17"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Antik Stadyumun Uzunluğu",
         "unit": "metre",
         "ranges": [
-          "5 m",
-          "40 m",
-          "75 m",
-          "110 m",
-          "150 m",
-          "200 m",
-          "260 m",
-          "330 m",
-          "410 m",
-          "500 m",
-          "620 m",
-          "760 m"
+          "5",
+          "40",
+          "75",
+          "110",
+          "150",
+          "200",
+          "260",
+          "330",
+          "410",
+          "500",
+          "620",
+          "760"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0
       }
     ],
     "fact": "Burdur Gölhisar'daki Kibyra Antik Kenti'nde MS 1. yüzyıla tarihlenen renkli mermer Medusa mozaiği ve 200 metrelik antik stadyum yer alır."
@@ -5459,39 +5764,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Mağara Sisteminin Toplam Uzunluğu",
         "unit": "metre",
         "ranges": [
-          "1.800 m",
-          "2.720 m",
-          "3.800 m",
-          "5.200 m",
-          "7.000 m",
-          "9.200 m",
-          "12.000 m",
-          "16.000 m",
-          "21.000 m",
-          "26.000 m",
-          "31.000 m",
-          "36.000 m"
+          "1800",
+          "2720",
+          "3800",
+          "5200",
+          "7000",
+          "9200",
+          "12000",
+          "16000",
+          "21000",
+          "26000",
+          "31000",
+          "36000"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       },
       {
         "label": "Kış Aylarında Mağarada Kış Uykusuna Yatan Yarasa Sayısı (Yaklaşık)",
         "unit": "yarasa",
         "ranges": [
-          "1.500",
-          "5.000",
-          "12.000",
-          "25.000",
-          "45.000",
-          "60.000+",
-          "90.000",
-          "130.000",
-          "180.000",
-          "250.000",
-          "350.000",
-          "500.000"
+          "1500",
+          "5000",
+          "12000",
+          "25000",
+          "45000",
+          "60000",
+          "90000",
+          "130000",
+          "180000",
+          "250000",
+          "350000",
+          "500000"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "exactAnswer": "60.000+"
       }
     ],
     "fact": "Kırklareli Demirköy'deki 2.720 metre uzunluğundaki Dupnisa Mağarası, her kış yaklaşık 60.000 yarasaya barınak olduğu için kışın ziyarete kapatılır."
@@ -5526,7 +5834,9 @@ window.GAME_QUESTIONS.turkey = [
           "1790",
           "1875"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Tavanı Taşıyan Sedir Ağacı Ahşap Direk Sayısı",
@@ -5535,7 +5845,7 @@ window.GAME_QUESTIONS.turkey = [
           "12",
           "20",
           "30",
-          "42-46",
+          "44",
           "60",
           "78",
           "98",
@@ -5545,7 +5855,9 @@ window.GAME_QUESTIONS.turkey = [
           "225",
           "275"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "42-46"
       }
     ],
     "fact": "Konya Beyşehir'de 1299'da tamamlanan Eşrefoğlu Camii, 42–46 sedir direğiyle ayakta durur ve 2023'te UNESCO Dünya Mirası olmuştur."
@@ -5578,26 +5890,28 @@ window.GAME_QUESTIONS.turkey = [
           "195",
           "260"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       },
       {
         "label": "Tuz Galerilerinin Tahmini Rezerv Ömrü (Türkiye İhtiyacı)",
         "unit": "yıl",
         "ranges": [
-          "4 yıl",
-          "8 yıl",
-          "12 yıl",
-          "15 yıl",
-          "35 yıl",
-          "65 yıl",
-          "100 yıl",
-          "150 yıl",
-          "220 yıl",
-          "320 yıl",
-          "450 yıl",
-          "650 yıl"
+          "4",
+          "8",
+          "12",
+          "15",
+          "35",
+          "65",
+          "100",
+          "150",
+          "220",
+          "320",
+          "450",
+          "650"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       }
     ],
     "fact": "Iğdır Tuzluca'daki 55 dönümlük tuz galerilerinin tek başına Türkiye'nin yaklaşık 100 yıllık tuz ihtiyacını karşılayacak rezerve sahip olduğu tahmin edilir."
@@ -5632,26 +5946,31 @@ window.GAME_QUESTIONS.turkey = [
           "1972",
           "1979"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Korunan Tarihi Çınar Ağacının Günümüzdeki Tahmini Yaşı",
         "unit": "yıl",
         "ranges": [
-          "80 yıl",
-          "130 yıl",
-          "190 yıl",
-          "260 yıl",
-          "390-400 yıl",
-          "520 yıl",
-          "680 yıl",
-          "860 yıl",
-          "1.080 yıl",
-          "1.350 yıl",
-          "1.700 yıl",
-          "2.200 yıl"
+          "80",
+          "130",
+          "190",
+          "260",
+          "395",
+          "520",
+          "680",
+          "860",
+          "1080",
+          "1350",
+          "1700",
+          "2200"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true,
+        "exactAnswer": "390-400 yıl"
       }
     ],
     "fact": "Yalova sahilindeki Yürüyen Köşk 8 Ağustos 1930'da yaklaşık 400 yıllık ulu çınarın dalına zarar vermemek için 4,8 metre doğuya kaydırılmıştır."
@@ -5671,41 +5990,45 @@ window.GAME_QUESTIONS.turkey = [
     "bars": [
       {
         "label": "İlk Madeni Paranın Basıldığı Yaklaşık Dönem",
-        "unit": "MÖ",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 2500",
-          "MÖ 1800",
-          "MÖ 1300",
-          "MÖ 950",
-          "MÖ 630-600",
-          "MÖ 420",
-          "MÖ 250",
-          "MÖ 100",
-          "MS 50",
-          "MS 220",
-          "MS 450",
-          "MS 700"
+          "-2500",
+          "-1800",
+          "-1300",
+          "-950",
+          "-615",
+          "-420",
+          "-250",
+          "-100",
+          "50",
+          "220",
+          "450",
+          "700"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true,
+        "exactAnswer": "MÖ 630-600"
       },
       {
         "label": "Efes'ten Pers Başkenti Susa'ya Uzanan Kral Yolu'nun Uzunluğu",
         "unit": "km",
         "ranges": [
-          "50 km",
-          "450 km",
-          "850 km",
-          "1.350 km",
-          "1.950 km",
-          "2.600 km",
-          "3.400 km",
-          "4.300 km",
-          "5.400 km",
-          "6.800 km",
-          "8.400 km",
-          "10.500 km"
+          "50",
+          "450",
+          "850",
+          "1350",
+          "1950",
+          "2600",
+          "3400",
+          "4300",
+          "5400",
+          "6800",
+          "8400",
+          "10500"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0
       }
     ],
     "fact": "Manisa Salihli'deki Sardes'te MÖ 7. yüzyıl sonunda elektron (altın-gümüş) sikkeler basılmıştır; Sardes aynı zamanda 2.600 km'lik Kral Yolu'nun başlangıcıdır."
@@ -5740,26 +6063,29 @@ window.GAME_QUESTIONS.turkey = [
           "1790",
           "1850"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Tarihi Kemere Köprüsü'nün Roma Döneminden Kalan Tek Kemer Açıklığı",
         "unit": "metre",
         "ranges": [
-          "4 m",
-          "7 m",
-          "10 m",
-          "14 m",
-          "19 m",
-          "25 m",
-          "33 m",
-          "42 m",
-          "54 m",
-          "68 m",
-          "85 m",
-          "105 m"
+          "4",
+          "7",
+          "10",
+          "14",
+          "19",
+          "25",
+          "33",
+          "42",
+          "54",
+          "68",
+          "85",
+          "105"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0
       }
     ],
     "fact": "Fatih Sultan Mehmet 1460 yılında Amasra'yı savaşsız teslim almıştır; Bartın 1991 yılında Türkiye'nin 74. ili olmuştur."
@@ -5792,26 +6118,30 @@ window.GAME_QUESTIONS.turkey = [
           "1965",
           "1973"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Yazıtların Tarihlendiği Dönem (Geç Hitit)",
-        "unit": "MÖ",
+        "unit": "yüzyıl",
         "ranges": [
-          "MÖ 3200",
-          "MÖ 2400",
-          "MÖ 1750",
-          "MÖ 1250",
-          "MÖ 8. yy",
-          "MÖ 5. yy",
-          "MÖ 2. yy",
-          "MS 1. yy",
-          "MS 4. yy",
-          "MS 7. yy",
-          "MS 10. yy",
-          "MS 13. yy"
+          "-3200",
+          "-2400",
+          "-1750",
+          "-1250",
+          "-8",
+          "-5",
+          "-2",
+          "1",
+          "4",
+          "7",
+          "10",
+          "13"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Osmaniye Kadirli'deki Karatepe-Aslantaş, 1958'de kurulan Türkiye'nin ilk açık hava müzesidir ve MÖ 8. yüzyıl çift dilli yazıtlarıyla tarih aydınlatmıştır."
@@ -5834,39 +6164,41 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Gölün Maksimum Derinliği",
         "unit": "metre",
         "ranges": [
-          "6 m",
-          "12 m",
-          "21 m",
-          "32 m",
-          "48 m",
-          "68 m",
-          "92 m",
-          "125 m",
-          "165 m",
-          "215 m",
-          "275 m",
-          "350 m"
+          "6",
+          "12",
+          "21",
+          "32",
+          "48",
+          "68",
+          "92",
+          "125",
+          "165",
+          "215",
+          "275",
+          "350"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Çevresindeki Termal Kaynak Sularının Sıcaklığı",
         "unit": "°C",
         "ranges": [
-          "5 °C",
-          "10 °C",
-          "14 °C",
-          "18 °C",
-          "28 °C",
-          "38 °C",
-          "50 °C",
-          "65 °C",
-          "80 °C",
-          "96 °C",
-          "115 °C",
-          "140 °C"
+          "5",
+          "10",
+          "14",
+          "18",
+          "28",
+          "38",
+          "50",
+          "65",
+          "80",
+          "96",
+          "115",
+          "140"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       }
     ],
     "fact": "Niğde ve Aksaray sınırındaki kalp şeklindeki Narlıgöl yaklaşık 21 metre derinliğinde olup çevresinde 65 °C'yi bulan termal sular çıkar."
@@ -5892,16 +6224,18 @@ window.GAME_QUESTIONS.turkey = [
           "140",
           "260",
           "420",
-          "600+",
+          "600",
           "850",
-          "1.200",
-          "1.650",
-          "2.200",
-          "3.000",
-          "4.000",
-          "5.500"
+          "1200",
+          "1650",
+          "2200",
+          "3000",
+          "4000",
+          "5500"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "600+"
       },
       {
         "label": "Anavarza Antik Kentinin Surlarla Çevrili Toplam Alanı",
@@ -5910,17 +6244,18 @@ window.GAME_QUESTIONS.turkey = [
           "300",
           "580",
           "950",
-          "1.143",
-          "1.650",
-          "2.300",
-          "3.100",
-          "4.200",
-          "5.600",
-          "7.500",
-          "10.000",
-          "12.500"
+          "1143",
+          "1650",
+          "2300",
+          "3100",
+          "4200",
+          "5600",
+          "7500",
+          "10000",
+          "12500"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0
       }
     ],
     "fact": "Adana Kozan'daki 1.143 dönümlük Anavarza, farmakolojinin kurucusu kabul edilen Dioskorides'in (600+ şifalı bitki) memleketidir."
@@ -5942,39 +6277,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Tünel ve Açık Kanalın Toplam Uzunluğu",
         "unit": "metre",
         "ranges": [
-          "40 m",
-          "75 m",
-          "110 m",
-          "145 m",
-          "185 m",
-          "220 m",
-          "450 m",
-          "720 m",
-          "1.020 m",
-          "1.380 m",
-          "1.800 m",
-          "2.350 m"
+          "40",
+          "75",
+          "110",
+          "145",
+          "185",
+          "220",
+          "450",
+          "720",
+          "1020",
+          "1380",
+          "1800",
+          "2350"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       },
       {
         "label": "Yapımının Başladığı Dönem (İmparator Vespasianus)",
-        "unit": "MS",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 320",
-          "MÖ 160",
-          "MÖ 40",
-          "MS 69",
-          "MS 160",
-          "MS 270",
-          "MS 390",
-          "MS 520",
-          "MS 660",
-          "MS 810",
-          "MS 980",
-          "MS 1150"
+          "-320",
+          "-160",
+          "-40",
+          "69",
+          "160",
+          "270",
+          "390",
+          "520",
+          "660",
+          "810",
+          "980",
+          "1150"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Hatay Samandağ'daki Titus Tüneli MS 69'da başlatılmış olup 1.380 metre uzunluğundaki devasa antik mühendislik eseridir."
@@ -6009,7 +6347,8 @@ window.GAME_QUESTIONS.turkey = [
           "55",
           "70"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Bölgenin Tabiat Anıtı İlan Edildiği Yıl",
@@ -6028,7 +6367,9 @@ window.GAME_QUESTIONS.turkey = [
           "2001",
           "2005"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Bingöl Solhan'daki gölde 3 adet hareketli kara parçası bulunur; suyun derinliğinin 50 metreyi aştığı alan 1997'de Tabiat Anıtı ilan edilmiştir."
@@ -6063,7 +6404,9 @@ window.GAME_QUESTIONS.turkey = [
           "1705",
           "1770"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Ertuğrul Gazi'nin Tahmini Vefat Yılı",
@@ -6082,7 +6425,9 @@ window.GAME_QUESTIONS.turkey = [
           "1380",
           "1410"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Bilecik'in Söğüt ilçesi Osmanlı'nın ilk başkentidir; Ertuğrul Gazi'nin 1281'de vefat ettiği ve beyliğin 1299'da kurulduğu kabul edilir."
@@ -6117,26 +6462,28 @@ window.GAME_QUESTIONS.turkey = [
           "660",
           "800"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       },
       {
         "label": "Kızılırmak'ın Türkiye Sınırları İçindeki Toplam Uzunluğu",
         "unit": "km",
         "ranges": [
-          "1.080 km",
-          "1.355 km",
-          "1.650 km",
-          "2.000 km",
-          "2.400 km",
-          "2.850 km",
-          "3.400 km",
-          "4.000 km",
-          "4.700 km",
-          "5.400 km",
-          "6.100 km",
-          "6.800 km"
+          "1080",
+          "1355",
+          "1650",
+          "2000",
+          "2400",
+          "2850",
+          "3400",
+          "4000",
+          "4700",
+          "5400",
+          "6100",
+          "6800"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "Samsun'dan Karadeniz'e dökülen 1.355 km'lik Kızılırmak'ın oluşturduğu deltada 356 kuş türü kaydedilmiştir."
@@ -6158,39 +6505,41 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Höyüğün Çevre Ovasından Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "1 m",
-          "8 m",
-          "15 m",
-          "24 m",
-          "37 m",
-          "52 m",
-          "70 m",
-          "92 m",
-          "120 m",
-          "155 m",
-          "195 m",
-          "245 m"
+          "1",
+          "8",
+          "15",
+          "24",
+          "37",
+          "52",
+          "70",
+          "92",
+          "120",
+          "155",
+          "195",
+          "245"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       },
       {
         "label": "Höyüğün En Uzun Taban Çapı (Kuzey-Güney)",
         "unit": "metre",
         "ranges": [
-          "90 m",
-          "150 m",
-          "220 m",
-          "310 m",
-          "460 m",
-          "620 m",
-          "820 m",
-          "1.050 m",
-          "1.350 m",
-          "1.700 m",
-          "2.150 m",
-          "2.700 m"
+          "90",
+          "150",
+          "220",
+          "310",
+          "460",
+          "620",
+          "820",
+          "1050",
+          "1350",
+          "1700",
+          "2150",
+          "2700"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       }
     ],
     "fact": "Kilis'te ovadan 37 metre yükselen Oylum Höyük binlerce yıllık Hitit ve Asur izleri taşır; Kilis 1995'te il olmuştur."
@@ -6212,39 +6561,41 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Cudi Dağı'nın En Yüksek Zirvesi",
         "unit": "metre",
         "ranges": [
-          "140 m",
-          "270 m",
-          "410 m",
-          "540 m",
-          "680 m",
-          "810 m",
-          "950 m",
-          "1.250 m",
-          "1.550 m",
-          "1.850 m",
-          "2.114 m",
-          "2.450 m"
+          "140",
+          "270",
+          "410",
+          "540",
+          "680",
+          "810",
+          "950",
+          "1250",
+          "1550",
+          "1850",
+          "2114",
+          "2450"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0
       },
       {
         "label": "Dağ Kütlesinin Yaklaşık Doğudan Batıya Uzunluğu",
         "unit": "km",
         "ranges": [
-          "5 km",
-          "10 km",
-          "17 km",
-          "26 km",
-          "38 km",
-          "52 km",
-          "70 km",
-          "92 km",
-          "120 km",
-          "155 km",
-          "200 km",
-          "260 km"
+          "5",
+          "10",
+          "17",
+          "26",
+          "38",
+          "52",
+          "70",
+          "92",
+          "120",
+          "155",
+          "200",
+          "260"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       }
     ],
     "fact": "Şırnak sınırlarındaki Cudi Dağı 2.114 metre yüksekliğindedir; Şırnak 1990 yılında Türkiye'nin 73. ili olmuştur."
@@ -6277,26 +6628,31 @@ window.GAME_QUESTIONS.turkey = [
           "1964",
           "1971"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Parktaki Anıt Karaçam Ağaçlarının Ortalama Yaşı",
         "unit": "yıl",
         "ranges": [
-          "60 yıl",
-          "110 yıl",
-          "180 yıl",
-          "260 yıl",
-          "400-500 yıl",
-          "650 yıl",
-          "850 yıl",
-          "1.100 yıl",
-          "1.400 yıl",
-          "1.800 yıl",
-          "2.300 yıl",
-          "3.000 yıl"
+          "60",
+          "110",
+          "180",
+          "260",
+          "450",
+          "650",
+          "850",
+          "1100",
+          "1400",
+          "1800",
+          "2300",
+          "3000"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true,
+        "exactAnswer": "400-500 yıl"
       }
     ],
     "fact": "Yozgat Çamlığı 5 Şubat 1958'de Türkiye'nin ilk milli parkı ilan edilmiştir ve 400–500 yaşlarında nadir karaçam türlerini barındırır."
@@ -6318,39 +6674,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Antik Tiyatronun Tahmini Seyirci Kapasitesi",
         "unit": "kişi",
         "ranges": [
-          "8.000",
-          "10.000",
-          "14.000",
-          "19.000",
-          "25.000",
-          "33.000",
-          "42.000",
-          "54.000",
-          "68.000",
-          "82.000",
-          "96.000",
-          "110.000"
+          "8000",
+          "10000",
+          "14000",
+          "19000",
+          "25000",
+          "33000",
+          "42000",
+          "54000",
+          "68000",
+          "82000",
+          "96000",
+          "110000"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       },
       {
         "label": "Antik Tiyatronun İlk İnşa Edildiği Yaklaşık Dönem",
-        "unit": "MÖ",
+        "unit": "yüzyıl",
         "ranges": [
-          "MÖ 1200",
-          "MÖ 850",
-          "MÖ 550",
-          "MÖ 3. yy",
-          "MÖ 1. yy",
-          "MS 2. yy",
-          "MS 4. yy",
-          "MS 6. yy",
-          "MS 9. yy",
-          "MS 12. yy",
-          "MS 15. yy",
-          "MS 18. yy"
+          "-1200",
+          "-850",
+          "-550",
+          "-3",
+          "-1",
+          "2",
+          "4",
+          "6",
+          "9",
+          "12",
+          "15",
+          "18"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Düzce Konuralp'teki 10.000 kişilik antik tiyatro Batı Karadeniz'in en büyük Roma tiyatrosudur; Düzce 1999'da 81. il olmuştur."
@@ -6372,39 +6731,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Mağaranın Tahmini İşletilme Geçmişi",
         "unit": "yıl",
         "ranges": [
-          "2.400 yıl",
-          "3.600 yıl",
-          "5.000 yıl",
-          "7.000 yıl",
-          "9.500 yıl",
-          "13.000 yıl",
-          "18.000 yıl",
-          "25.000 yıl",
-          "35.000 yıl",
-          "45.000 yıl",
-          "55.000 yıl",
-          "65.000 yıl"
+          "2400",
+          "3600",
+          "5000",
+          "7000",
+          "9500",
+          "13000",
+          "18000",
+          "25000",
+          "35000",
+          "45000",
+          "55000",
+          "65000"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Tuz Galerilerinin Yeraltındaki Toplam Uzunluğu (Yaklaşık)",
         "unit": "km",
         "ranges": [
-          "0,5 km",
-          "1,2 km",
-          "2,4 km",
-          "4,2 km",
-          "6,5 km",
-          "8-10 km",
-          "14 km",
-          "20 km",
-          "28 km",
-          "38 km",
-          "52 km",
-          "70 km"
+          "0.5",
+          "1.2",
+          "2.4",
+          "4.2",
+          "6.5",
+          "9.0",
+          "14.0",
+          "20.0",
+          "28.0",
+          "38.0",
+          "52.0",
+          "70.0"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 1,
+        "exactAnswer": "8-10 km"
       }
     ],
     "fact": "Çankırı'da yaklaşık 5.000 yıldır kaya tuzu çıkarılan mağara, 8 km'yi aşan devasa galerilere ve mumyalanmış bir eşek kalıntısına ev sahipliği yapar."
@@ -6436,29 +6798,31 @@ window.GAME_QUESTIONS.turkey = [
           "560",
           "720",
           "920",
-          "1.200",
-          "1.480"
+          "1200",
+          "1480"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       },
       {
         "label": "Kaya Duvarının Yerden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "3 m",
-          "6 m",
-          "8 m",
-          "10 m",
-          "18 m",
-          "28 m",
-          "40 m",
-          "58 m",
-          "80 m",
-          "110 m",
-          "148 m",
-          "195 m"
+          "3",
+          "6",
+          "8",
+          "10",
+          "18",
+          "28",
+          "40",
+          "58",
+          "80",
+          "110",
+          "148",
+          "195"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       }
     ],
     "fact": "Karaman'ın Taşkale beldesinde 40 metre yüksekliğindeki dik kaya bloğuna oyulmuş 251 tahıl ambarı sabit nemiyle buğdayı yıllarca bozulmadan saklar."
@@ -6487,32 +6851,35 @@ window.GAME_QUESTIONS.turkey = [
           "560",
           "700",
           "880",
-          "1.100",
-          "1.350",
-          "1.650",
-          "1.950",
-          "2.250"
+          "1100",
+          "1350",
+          "1650",
+          "1950",
+          "2250"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "İmparator Justinianus Tarafından İnşa Edildiği Yüzyıl",
-        "unit": "MS",
+        "unit": "yüzyıl",
         "ranges": [
-          "MS 1. yy",
-          "MS 2. yy",
-          "MS 4. yy",
-          "MS 6. yy",
-          "MS 8. yy",
-          "MS 10. yy",
-          "MS 12. yy",
-          "MS 14. yy",
-          "MS 15. yy",
-          "MS 16. yy",
-          "MS 17. yy",
-          "MS 18. yy"
+          "1",
+          "2",
+          "4",
+          "6",
+          "8",
+          "10",
+          "12",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "İstanbul Tarihi Yarımada'daki Yerebatan Sarnıcı 6. yüzyılda inşa edilmiş olup 336 mermer sütun üzerinde yükselir."
@@ -6547,26 +6914,30 @@ window.GAME_QUESTIONS.turkey = [
           "1968",
           "1984"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Muayede Salonu'ndaki Dev Kristal Avizenin Ağırlığı",
         "unit": "ton",
         "ranges": [
-          "1,6 ton",
-          "2,8 ton",
-          "4,5 ton",
-          "6,8 ton",
-          "9,5 ton",
-          "13 ton",
-          "17 ton",
-          "22 ton",
-          "28 ton",
-          "35 ton",
-          "42 ton",
-          "49 ton"
+          "2",
+          "3",
+          "5",
+          "7",
+          "10",
+          "13",
+          "17",
+          "22",
+          "28",
+          "35",
+          "42",
+          "49"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "4,5 ton"
       }
     ],
     "fact": "İstanbul Beşiktaş'ta 1856'da açılan Dolmabahçe Sarayı'nın tören salonunda 4,5 ton ağırlığında 750 ampullü dev İngiliz kristal avizesi asılıdır."
@@ -6586,20 +6957,22 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Yamaç Paraşütü Kalkış Noktası Babadağ'ın Zirve Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "110 m",
-          "220 m",
-          "330 m",
-          "430 m",
-          "540 m",
-          "650 m",
-          "950 m",
-          "1.250 m",
-          "1.600 m",
-          "1.969 m",
-          "2.350 m",
-          "2.750 m"
+          "110",
+          "220",
+          "330",
+          "430",
+          "540",
+          "650",
+          "950",
+          "1250",
+          "1600",
+          "1970",
+          "2350",
+          "2750"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0,
+        "exactAnswer": "1.969 m"
       },
       {
         "label": "Lagünün Ortalama Yıllık Güneşli Gün Sayısı",
@@ -6618,7 +6991,8 @@ window.GAME_QUESTIONS.turkey = [
           "345",
           "352"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       }
     ],
     "fact": "Muğla Fethiye'deki 1.969 metre yüksekliğindeki Babadağ'dan havalanan paraşütçüler yılın yaklaşık 300 günü Ölüdeniz kumsalına iniş yapar."
@@ -6640,39 +7014,41 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Gölün Deniz Seviyesinden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "65 m",
-          "125 m",
-          "190 m",
-          "250 m",
-          "450 m",
-          "680 m",
-          "880 m",
-          "1.090 m",
-          "1.350 m",
-          "1.650 m",
-          "2.000 m",
-          "2.400 m"
+          "65",
+          "125",
+          "190",
+          "250",
+          "450",
+          "680",
+          "880",
+          "1090",
+          "1350",
+          "1650",
+          "2000",
+          "2400"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       },
       {
         "label": "Gölün Çevre Yürüyüş Parkuru Uzunluğu",
         "unit": "km",
         "ranges": [
-          "2,0 km",
-          "3,0 km",
-          "4,5 km",
-          "6,5 km",
-          "9,0 km",
-          "12 km",
-          "16 km",
-          "21 km",
-          "27 km",
-          "35 km",
-          "43 km",
-          "51 km"
+          "2",
+          "3",
+          "5",
+          "7",
+          "9",
+          "12",
+          "16",
+          "21",
+          "27",
+          "35",
+          "43",
+          "51"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "Trabzon Çaykara'da 1.090 metre rakımda yer alan heyelan set gölü Uzungöl'ün çevresi yaklaşık 3 kilometrelik yürüyüş yoluna sahiptir."
@@ -6694,39 +7070,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Kıyıya Olan En Kısa Mesafesi",
         "unit": "metre",
         "ranges": [
-          "40 m",
-          "90 m",
-          "180-200 m",
-          "350 m",
-          "550 m",
-          "850 m",
-          "1.250 m",
-          "1.750 m",
-          "2.400 m",
-          "3.200 m",
-          "4.200 m",
-          "5.500 m"
+          "40",
+          "90",
+          "190",
+          "350",
+          "550",
+          "850",
+          "1250",
+          "1750",
+          "2400",
+          "3200",
+          "4200",
+          "5500"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "180-200 m"
       },
       {
         "label": "Kulenin Yerden Aleme Toplam Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "8 m",
-          "14 m",
-          "23 m",
-          "35 m",
-          "48 m",
-          "64 m",
-          "82 m",
-          "105 m",
-          "130 m",
-          "160 m",
-          "195 m",
-          "240 m"
+          "8",
+          "14",
+          "23",
+          "35",
+          "48",
+          "64",
+          "82",
+          "105",
+          "130",
+          "160",
+          "195",
+          "240"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "İstanbul Üsküdar sahilinden yaklaşık 180–200 metre açıkta bulunan Kız Kulesi 23 metre yüksekliğindedir."
@@ -6759,7 +7138,9 @@ window.GAME_QUESTIONS.turkey = [
           "2025",
           "2026"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Bu İlin Türkiye Cumhuriyeti Topraklarına Katıldığı Yıl",
@@ -6778,7 +7159,9 @@ window.GAME_QUESTIONS.turkey = [
           "1955",
           "1960"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Antakya Künefesi 2023'te AB coğrafi işaret tescili almıştır; Hatay 1939 yılında ana vatana katılmıştır."
@@ -6813,26 +7196,29 @@ window.GAME_QUESTIONS.turkey = [
           "1402",
           "1453"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Antik Halikarnas Mozolesi'nin Orijinal Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "6 m",
-          "14 m",
-          "22 m",
-          "32 m",
-          "45 m",
-          "60 m",
-          "78 m",
-          "98 m",
-          "122 m",
-          "150 m",
-          "185 m",
-          "225 m"
+          "6",
+          "14",
+          "22",
+          "32",
+          "45",
+          "60",
+          "78",
+          "98",
+          "122",
+          "150",
+          "185",
+          "225"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       }
     ],
     "fact": "Muğla Bodrum'daki kale 1402'de yapılmaya başlanmıştır; taşlarının alındığı Halikarnas Mozolesi yaklaşık 45 metre yüksekliğindeydi."
@@ -6852,39 +7238,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Karpuzkaldıran (Aşağı Düden) Şelalesi'nin Denizle Buluştuğu Düşüş Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "2 m",
-          "12 m",
-          "22 m",
-          "32 m",
-          "40 m",
-          "55 m",
-          "75 m",
-          "100 m",
-          "130 m",
-          "170 m",
-          "220 m",
-          "280 m"
+          "2",
+          "12",
+          "22",
+          "32",
+          "40",
+          "55",
+          "75",
+          "100",
+          "130",
+          "170",
+          "220",
+          "280"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       },
       {
         "label": "Yukarı Düden Şelalesi'nin Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "5 m",
-          "10 m",
-          "15 m",
-          "20-22 m",
-          "32 m",
-          "45 m",
-          "62 m",
-          "82 m",
-          "108 m",
-          "140 m",
-          "180 m",
-          "230 m"
+          "5",
+          "10",
+          "15",
+          "21",
+          "32",
+          "45",
+          "62",
+          "82",
+          "108",
+          "140",
+          "180",
+          "230"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "20-22 m"
       }
     ],
     "fact": "Antalya'daki Aşağı Düden (Karpuzkaldıran) Şelalesi 40 metrelik falezlerden doğrudan Akdeniz'e dökülür."
@@ -6904,20 +7293,22 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Boğaz Tabanındaki En Derin Batırma Tüp Tünel Derinliği (Dünya Rekoru)",
         "unit": "metre",
         "ranges": [
-          "30 m",
-          "45 m",
-          "60,5 m",
-          "80 m",
-          "105 m",
-          "135 m",
-          "170 m",
-          "215 m",
-          "270 m",
-          "340 m",
-          "420 m",
-          "500 m"
+          "30",
+          "45",
+          "61",
+          "80",
+          "105",
+          "135",
+          "170",
+          "215",
+          "270",
+          "340",
+          "420",
+          "500"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "60,5 m"
       },
       {
         "label": "İlk Etabının (Kazlıçeşme–Ayrılık Çeşmesi) Hizmete Açıldığı Yıl",
@@ -6936,7 +7327,9 @@ window.GAME_QUESTIONS.turkey = [
           "2025",
           "2026"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "29 Ekim 2013'te açılan Marmaray, deniz yüzeyinin 60,46 metre altındaki batırma tüp tüneliyle dünyanın en derin batırma demiryolu tünelidir."
@@ -6958,39 +7351,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Gölün Uzunluğu",
         "unit": "metre",
         "ranges": [
-          "8 m",
-          "15 m",
-          "21 m",
-          "28 m",
-          "35 m",
-          "65 m",
-          "100 m",
-          "150 m",
-          "220 m",
-          "310 m",
-          "420 m",
-          "560 m"
+          "8",
+          "15",
+          "21",
+          "28",
+          "35",
+          "65",
+          "100",
+          "150",
+          "220",
+          "310",
+          "420",
+          "560"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       },
       {
         "label": "Gölün Ortalama Su Derinliği",
         "unit": "metre",
         "ranges": [
-          "0,8 m",
-          "1,8 m",
-          "3-5 m",
-          "8 m",
-          "13 m",
-          "20 m",
-          "30 m",
-          "44 m",
-          "62 m",
-          "85 m",
-          "115 m",
-          "150 m"
+          "1",
+          "2",
+          "4",
+          "8",
+          "13",
+          "20",
+          "30",
+          "44",
+          "62",
+          "85",
+          "115",
+          "150"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "3-5 m"
       }
     ],
     "fact": "Şanlıurfa merkezindeki Balıklıgöl yaklaşık 150 metre uzunluğunda, 30 metre genişliğinde ve 3–5 metre derinliğindedir."
@@ -7010,39 +7406,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Bir Tiftik Keçisinden Yılda Elde Edilen Ortalama Tiftik Miktarı",
         "unit": "kg",
         "ranges": [
-          "1,2 kg",
-          "2,2 kg",
-          "3,5 kg",
-          "5,5 kg",
-          "8 kg",
-          "11 kg",
-          "15 kg",
-          "20 kg",
-          "26 kg",
-          "34 kg",
-          "44 kg",
-          "54 kg"
+          "1",
+          "2",
+          "4",
+          "6",
+          "8",
+          "11",
+          "15",
+          "20",
+          "26",
+          "34",
+          "44",
+          "54"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "3,5 kg"
       },
       {
         "label": "Keçilerin Yıllık Kırkım Sayısı (Tiftik Hasadı)",
         "unit": "kez",
         "ranges": [
-          "1 kez",
-          "2 kez",
-          "3 kez",
-          "4 kez",
-          "5 kez",
-          "6 kez",
-          "8 kez",
-          "10 kez",
-          "12 kez",
-          "15 kez",
-          "18 kez",
-          "24 kez"
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "8",
+          "10",
+          "12",
+          "15",
+          "18",
+          "24"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "Ankara keçisi yılda iki kez kırkılır ve kaliteli ipeksi tiftik lifinden yılda ortalama 3–4 kg ürün verir."
@@ -7077,26 +7476,29 @@ window.GAME_QUESTIONS.turkey = [
           "1867",
           "1892"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Geleneksel Döner Ocağında Tercih Edilen Meşe Kömürü Ateşinin Yaklaşık Sıcaklığı",
         "unit": "°C",
         "ranges": [
-          "300 °C",
-          "450 °C",
-          "600 °C",
-          "800 °C",
-          "1.050 °C",
-          "1.350 °C",
-          "1.700 °C",
-          "2.100 °C",
-          "2.550 °C",
-          "3.050 °C",
-          "3.550 °C",
-          "4.050 °C"
+          "300",
+          "450",
+          "600",
+          "800",
+          "1050",
+          "1350",
+          "1700",
+          "2100",
+          "2550",
+          "3050",
+          "3550",
+          "4050"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Bursa'da 1867 yılında Mehmetoğlu İskender Efendi tarafından dikey ateşte pişirilerek icat edilen döner kebap kısa sürede dünyaya yayılmıştır."
@@ -7116,39 +7518,41 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Kulenin Toplam Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "2 m",
-          "4 m",
-          "5 m",
-          "6 m",
-          "8 m",
-          "9 m",
-          "14 m",
-          "19 m",
-          "25 m",
-          "34 m",
-          "45 m",
-          "58 m"
+          "2",
+          "4",
+          "5",
+          "6",
+          "8",
+          "9",
+          "14",
+          "19",
+          "25",
+          "34",
+          "45",
+          "58"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       },
       {
         "label": "Kule Saatinin Kurulduğundan Beri Hiç Durmadığı Yıl Sayısı (1974 Depremi Hariç)",
         "unit": "yıl",
         "ranges": [
-          "7 yıl",
-          "13 yıl",
-          "19 yıl",
-          "25 yıl",
-          "45 yıl",
-          "70 yıl",
-          "95 yıl",
-          "125 yıl",
-          "160 yıl",
-          "200 yıl",
-          "250 yıl",
-          "310 yıl"
+          "7",
+          "13",
+          "19",
+          "25",
+          "45",
+          "70",
+          "95",
+          "125",
+          "160",
+          "200",
+          "250",
+          "310"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       }
     ],
     "fact": "İzmir Konak Meydanı'ndaki 25 metre yüksekliğindeki Saat Kulesi'nin mekanizması Alman İmparatoru II. Wilhelm tarafından hediye edilmiştir."
@@ -7168,39 +7572,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Yaylanın Deniz Seviyesinden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "1.020 m",
-          "1.350 m",
-          "1.720 m",
-          "2.150 m",
-          "2.650 m",
-          "3.200 m",
-          "3.800 m",
-          "4.450 m",
-          "5.150 m",
-          "5.900 m",
-          "6.650 m",
-          "7.400 m"
+          "1020",
+          "1350",
+          "1720",
+          "2150",
+          "2650",
+          "3200",
+          "3800",
+          "4450",
+          "5150",
+          "5900",
+          "6650",
+          "7400"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       },
       {
         "label": "Yayladaki Şifalı Kaplıca Suyunun Kaynak Sıcaklığı",
         "unit": "°C",
         "ranges": [
-          "18 °C",
-          "28 °C",
-          "38 °C",
-          "50-55 °C",
-          "68 °C",
-          "82 °C",
-          "96 °C",
-          "112 °C",
-          "130 °C",
-          "150 °C",
-          "175 °C",
-          "200 °C"
+          "18",
+          "28",
+          "38",
+          "53",
+          "68",
+          "82",
+          "96",
+          "112",
+          "130",
+          "150",
+          "175",
+          "200"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "50-55 °C"
       }
     ],
     "fact": "Rize Çamlıhemşin'de 1.350 metre rakımda yer alan Ayder Yaylası, 50–55 °C sıcaklığındaki yeraltı termal suyuyla yüzyıllardır bilinir."
@@ -7235,26 +7642,30 @@ window.GAME_QUESTIONS.turkey = [
           "1550",
           "1595"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "İnşaatın Tamamlanma Süresi",
         "unit": "gün",
         "ranges": [
-          "30 gün",
-          "60 gün",
-          "90 gün",
-          "120-130 gün",
-          "200 gün",
-          "300 gün",
-          "450 gün",
-          "650 gün",
-          "900 gün",
-          "1.200 gün",
-          "1.600 gün",
-          "2.200 gün"
+          "30",
+          "60",
+          "90",
+          "125",
+          "200",
+          "300",
+          "450",
+          "650",
+          "900",
+          "1200",
+          "1600",
+          "2200"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "120-130 gün"
       }
     ],
     "fact": "1452 yılında yaklaşık 4 ayda (120–130 gün) tamamlanan Rumeli Hisarı, Boğaz'ın en dar noktasını kontrol altına almak için yapılmıştır."
@@ -7274,20 +7685,22 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Geleneksel Çini Fırınlama Sıcaklığı",
         "unit": "°C",
         "ranges": [
-          "250 °C",
-          "450 °C",
-          "680 °C",
-          "900-950 °C",
-          "1.200 °C",
-          "1.500 °C",
-          "1.850 °C",
-          "2.250 °C",
-          "2.700 °C",
-          "3.200 °C",
-          "3.800 °C",
-          "4.500 °C"
+          "250",
+          "450",
+          "680",
+          "925",
+          "1200",
+          "1500",
+          "1850",
+          "2250",
+          "2700",
+          "3200",
+          "3800",
+          "4500"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "900-950 °C"
       },
       {
         "label": "Bu Kentin UNESCO Yaratıcı Şehirler Ağı'na (Zanaat) Katıldığı Yıl",
@@ -7306,7 +7719,9 @@ window.GAME_QUESTIONS.turkey = [
           "2019",
           "2021"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Kütahya 2017 yılında Zanaat ve Halk Sanatları dalında UNESCO Yaratıcı Şehirler Ağı'na seçilmiştir; çiniler ~900–950 °C'de pişirilir."
@@ -7328,39 +7743,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Gölün Deniz Seviyesinden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "70 m",
-          "140 m",
-          "210 m",
-          "280 m",
-          "350 m",
-          "420 m",
-          "680 m",
-          "980 m",
-          "1.328 m",
-          "1.700 m",
-          "2.100 m",
-          "2.550 m"
+          "70",
+          "140",
+          "210",
+          "280",
+          "350",
+          "420",
+          "680",
+          "980",
+          "1328",
+          "1700",
+          "2100",
+          "2550"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       },
       {
         "label": "Göl Çevresindeki Tam Tur Yürüyüş Yolunun Uzunluğu",
         "unit": "km",
         "ranges": [
-          "1,5 km",
-          "3,0 km",
-          "4,8 km",
-          "6,5-7 km",
-          "10 km",
-          "14 km",
-          "19 km",
-          "25 km",
-          "33 km",
-          "42 km",
-          "54 km",
-          "68 km"
+          "2",
+          "3",
+          "5",
+          "7",
+          "10",
+          "14",
+          "19",
+          "25",
+          "33",
+          "42",
+          "54",
+          "68"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "6,5-7 km"
       }
     ],
     "fact": "Bolu'daki Abant Gölü 1.328 metre yüksekliktedir ve göl etrafındaki yürüyüş/bisiklet parkuru yaklaşık 6,5–7 km sürer."
@@ -7380,20 +7798,22 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Geleneksel Porsiyonda Kullanılan Yassı Demir Şişin Uzunluğu",
         "unit": "cm",
         "ranges": [
-          "20 cm",
-          "35 cm",
-          "50 cm",
-          "70-90 cm",
-          "120 cm",
-          "155 cm",
-          "195 cm",
-          "240 cm",
-          "290 cm",
-          "350 cm",
-          "420 cm",
-          "500 cm"
+          "20",
+          "35",
+          "50",
+          "80",
+          "120",
+          "155",
+          "195",
+          "240",
+          "290",
+          "350",
+          "420",
+          "500"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "70-90 cm"
       },
       {
         "label": "Kentin Simgesi Tarihi Taşköprü'nün Roma Döneminden Kalan Ayakta Kemer Sayısı",
@@ -7412,7 +7832,8 @@ window.GAME_QUESTIONS.turkey = [
           "108",
           "124"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "Adana Kebabı 70–90 cm'lik yassı şişlerde pişirilir; Seyhan Nehri üzerindeki 21 gözlü Taşköprü'nün 14 kemeri günümüzde görünür durumdadır."
@@ -7432,20 +7853,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Ejder Zirvesinin Deniz Seviyesinden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "280 m",
-          "570 m",
-          "850 m",
-          "1.130 m",
-          "1.420 m",
-          "1.700 m",
-          "2.050 m",
-          "2.400 m",
-          "2.750 m",
-          "3.176 m",
-          "3.600 m",
-          "4.050 m"
+          "280",
+          "570",
+          "850",
+          "1130",
+          "1420",
+          "1700",
+          "2050",
+          "2400",
+          "2750",
+          "3176",
+          "3600",
+          "4050"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       },
       {
         "label": "Dünya Üniversiteler Kış Oyunları'nın (Universiade) Burada Düzenlendiği Yıl",
@@ -7464,7 +7886,9 @@ window.GAME_QUESTIONS.turkey = [
           "2021",
           "2023"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Erzurum'daki 3.176 metrelik Palandöken Dağı, 2011 yılında 25. Dünya Üniversiteler Kış Oyunları'na ev sahipliği yapmıştır."
@@ -7485,20 +7909,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "En Yüksek Zirvesi Karataş Tepesinin Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "160 m",
-          "330 m",
-          "490 m",
-          "650 m",
-          "950 m",
-          "1.250 m",
-          "1.500 m",
-          "1.774 m",
-          "2.100 m",
-          "2.450 m",
-          "2.850 m",
-          "3.300 m"
+          "160",
+          "330",
+          "490",
+          "650",
+          "950",
+          "1250",
+          "1500",
+          "1774",
+          "2100",
+          "2450",
+          "2850",
+          "3300"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       },
       {
         "label": "Bölgede Tespit Edilen Sadece Buraya Özgü (Endemik) Bitki Türü Sayısı",
@@ -7517,7 +7942,8 @@ window.GAME_QUESTIONS.turkey = [
           "265",
           "355"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       }
     ],
     "fact": "Balıkesir ve Çanakkale sınırındaki 1.774 metrelik Kaz Dağları'nda yaklaşık 800 bitki türünün 30'dan fazlası yalnızca burada yetişir."
@@ -7537,39 +7963,44 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Kilisenin Vaspurakan Kralı I. Gagik Tarafından İnşa Edildiği Dönem",
         "unit": "yıl",
         "ranges": [
-          "MS 450",
-          "MS 620",
-          "MS 780",
-          "MS 915-921",
-          "MS 1071",
-          "MS 1210",
-          "MS 1360",
-          "MS 1510",
-          "MS 1650",
-          "MS 1780",
-          "MS 1880",
-          "MS 1940"
+          "450",
+          "620",
+          "780",
+          "918",
+          "1071",
+          "1210",
+          "1360",
+          "1510",
+          "1650",
+          "1780",
+          "1880",
+          "1940"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true,
+        "exactAnswer": "MS 915-921"
       },
       {
         "label": "Adanın Kıyıya Olan Tekne Mesafesi",
         "unit": "km",
         "ranges": [
-          "0,4 km",
-          "1,2 km",
-          "2,4 km",
-          "3,8-4 km",
-          "6,5 km",
-          "10 km",
-          "15 km",
-          "22 km",
-          "31 km",
-          "42 km",
-          "56 km",
-          "74 km"
+          "0",
+          "1",
+          "2",
+          "4",
+          "7",
+          "10",
+          "15",
+          "22",
+          "31",
+          "42",
+          "56",
+          "74"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "3,8-4 km"
       }
     ],
     "fact": "Van Gölü'nde kıyıdan yaklaşık 4 km açıkta yer alan Akdamar Adası'ndaki kilise MS 915–921 yılları arasında inşa edilmiştir."
@@ -7600,28 +8031,30 @@ window.GAME_QUESTIONS.turkey = [
           "580",
           "730",
           "910",
-          "1.120"
+          "1120"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       },
       {
         "label": "Cehennem Çukurunun Dikey Derinliği",
         "unit": "metre",
         "ranges": [
-          "48 m",
-          "78 m",
-          "128 m",
-          "185 m",
-          "255 m",
-          "340 m",
-          "440 m",
-          "560 m",
-          "700 m",
-          "870 m",
-          "1.080 m",
-          "1.290 m"
+          "48",
+          "78",
+          "128",
+          "185",
+          "255",
+          "340",
+          "440",
+          "560",
+          "700",
+          "870",
+          "1080",
+          "1290"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Mersin Silifke'deki Cennet Obruğu'na 452 basamakla inilir; hemen yanındaki Cehennem Çukuru ise 128 metre derinliğindedir."
@@ -7642,39 +8075,43 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Yetişkin Bir Akdeniz Fokunun Ulaşabildiği Ortalama Ağırlık",
         "unit": "kg",
         "ranges": [
-          "45 kg",
-          "95 kg",
-          "165 kg",
-          "260-320 kg",
-          "460 kg",
-          "650 kg",
-          "900 kg",
-          "1.200 kg",
-          "1.600 kg",
-          "2.100 kg",
-          "2.700 kg",
-          "3.500 kg"
+          "45",
+          "95",
+          "165",
+          "290",
+          "460",
+          "650",
+          "900",
+          "1200",
+          "1600",
+          "2100",
+          "2700",
+          "3500"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "260-320 kg"
       },
       {
         "label": "Su Altında Tek Nefeste Kalabildiği Ortalama Süre",
         "unit": "dakika",
         "ranges": [
-          "1 dk",
-          "3 dk",
-          "6 dk",
-          "10-15 dk",
-          "24 dk",
-          "36 dk",
-          "52 dk",
-          "72 dk",
-          "98 dk",
-          "130 dk",
-          "170 dk",
-          "220 dk"
+          "1",
+          "3",
+          "6",
+          "13",
+          "24",
+          "36",
+          "52",
+          "72",
+          "98",
+          "130",
+          "170",
+          "220"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "10-15 dk"
       }
     ],
     "fact": "Ege ve Akdeniz'in sessiz deniz mağaralarında yaşayan Akdeniz fokları 300 kg ağırlığa ulaşır ve su altında 10–15 dakika kalabilir."
@@ -7709,7 +8146,9 @@ window.GAME_QUESTIONS.turkey = [
           "1490",
           "1555"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "UNESCO Tarafından 'Yunus Emre Sevgi Yılı' İlan Edilen İlk Yıl",
@@ -7728,7 +8167,9 @@ window.GAME_QUESTIONS.turkey = [
           "2025",
           "2026"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Eskişehir Mihalıççık'taki Sarıköy'de türbesi bulunan Yunus Emre'nin doğumunun 750. yılı olan 1991 UNESCO tarafından Yunus Emre Yılı ilan edilmiştir."
@@ -7748,20 +8189,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Patara Kumsalının Toplam Uzunluğu (Türkiye'nin En Uzun Plajlarından)",
         "unit": "km",
         "ranges": [
-          "0,5 km",
-          "0,7 km",
-          "1 km",
-          "1,2 km",
-          "1,5 km",
-          "1,7 km",
-          "2 km",
-          "4,5 km",
-          "8 km",
-          "12 km",
-          "18 km",
-          "26 km"
+          "0.5",
+          "0.7",
+          "1.0",
+          "1.2",
+          "1.5",
+          "1.7",
+          "2.0",
+          "4.5",
+          "8.0",
+          "12.0",
+          "18.0",
+          "26.0"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 1
       },
       {
         "label": "Likya Birliği'ni Oluşturan Oy Hakkına Sahip Antik Kent Sayısı",
@@ -7780,7 +8222,8 @@ window.GAME_QUESTIONS.turkey = [
           "235",
           "275"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "Antalya Kaş'taki Patara'da 23 Likya kentinin temsilcilerinin toplandığı meclis binası ABD Anayasası'na bile ilham kaynağı olmuştur."
@@ -7802,39 +8245,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Doğal Metan Alevlerinin Bilinen Yanma Süresi (En Az)",
         "unit": "yıl",
         "ranges": [
-          "150 yıl",
-          "450 yıl",
-          "1.000 yıl",
-          "2.500+ yıl",
-          "5.000 yıl",
-          "9.000 yıl",
-          "15.000 yıl",
-          "25.000 yıl",
-          "40.000 yıl",
-          "65.000 yıl",
-          "100.000 yıl",
-          "150.000 yıl"
+          "150",
+          "450",
+          "1000",
+          "2500",
+          "5000",
+          "9000",
+          "15000",
+          "25000",
+          "40000",
+          "65000",
+          "100000",
+          "150000"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "2.500+ yıl"
       },
       {
         "label": "Antik Çıralı Sahilinden Kayalıklara Tırmanılan Mesafe",
         "unit": "metre",
         "ranges": [
-          "25 m",
-          "50 m",
-          "75 m",
-          "100 m",
-          "125 m",
-          "150 m",
-          "350 m",
-          "650 m",
-          "1.000 m",
-          "1.600 m",
-          "2.400 m",
-          "3.500 m"
+          "25",
+          "50",
+          "75",
+          "100",
+          "125",
+          "150",
+          "350",
+          "650",
+          "1000",
+          "1600",
+          "2400",
+          "3500"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       }
     ],
     "fact": "Antalya Kemer Çıralı'daki Yanartaş'ta yeraltı gaz sızıntıları en az 2.500 yıldır kesintisiz yanmakta olup antik denizcilere doğal fener olmuştur."
@@ -7854,39 +8300,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Medresenin İnşa Edildiği Tahmini Dönem",
         "unit": "yüzyıl",
         "ranges": [
-          "MS 2. yy",
-          "MS 5. yy",
-          "MS 8. yy",
-          "MS 10. yy",
-          "MS 11. yy",
-          "MS 13. yy",
-          "MS 15. yy",
-          "MS 16. yy",
-          "MS 17. yy",
-          "MS 18. yy",
-          "MS 19. yy",
-          "MS 20. yy"
+          "2",
+          "5",
+          "8",
+          "10",
+          "11",
+          "13",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Taç Kapı Üzerindeki İkiz Minarelerin Yerden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "2 m",
-          "3 m",
-          "4 m",
-          "6 m",
-          "7 m",
-          "8 m",
-          "9 m",
-          "14 m",
-          "20 m",
-          "26 m",
-          "35 m",
-          "46 m"
+          "2",
+          "3",
+          "4",
+          "6",
+          "7",
+          "8",
+          "9",
+          "14",
+          "20",
+          "26",
+          "35",
+          "46"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       }
     ],
     "fact": "Erzurum merkezindeki Çifte Minareli Medrese 13. yüzyıl sonlarında yapılmış olup iki katlı avlusu ve 26 metrelik minareleriyle ünlüdür."
@@ -7919,7 +8368,9 @@ window.GAME_QUESTIONS.turkey = [
           "1715",
           "1770"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Haritanın Topkapı Sarayı Kütüphanesi'nde Yeniden Keşfedildiği Yıl",
@@ -7938,7 +8389,9 @@ window.GAME_QUESTIONS.turkey = [
           "1986",
           "1996"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Çanakkale Gelibolu doğumlu Piri Reis'in 1513'te ceylan derisi üzerine çizdiği harita, 1929 yılında Topkapı Sarayı'nda yeniden bulunmuştur."
@@ -7958,39 +8411,41 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Şelalenin Su Düşüş Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "4 m",
-          "6 m",
-          "9 m",
-          "12 m",
-          "22 m",
-          "34 m",
-          "48 m",
-          "68 m",
-          "92 m",
-          "125 m",
-          "165 m",
-          "215 m"
+          "4",
+          "6",
+          "9",
+          "12",
+          "22",
+          "34",
+          "48",
+          "68",
+          "92",
+          "125",
+          "165",
+          "215"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       },
       {
         "label": "Şelalenin Su Dökülen Kısım Genişliği",
         "unit": "metre",
         "ranges": [
-          "10 m",
-          "15 m",
-          "21 m",
-          "32 m",
-          "46 m",
-          "64 m",
-          "88 m",
-          "118 m",
-          "155 m",
-          "205 m",
-          "270 m",
-          "335 m"
+          "10",
+          "15",
+          "21",
+          "32",
+          "46",
+          "64",
+          "88",
+          "118",
+          "155",
+          "205",
+          "270",
+          "335"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Erzurum Uzundere'deki Tortum Şelalesi, 18. yüzyıldaki büyük heyelan sonucu oluşmuş olup 48 metre yükseklikten ve 21 metre genişlikten dökülür."
@@ -8025,7 +8480,9 @@ window.GAME_QUESTIONS.turkey = [
           "1976",
           "1983"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "'İnce Memed'in Bugüne Kadar Çevrildiği Yaklaşık Dil Sayısı",
@@ -8035,7 +8492,7 @@ window.GAME_QUESTIONS.turkey = [
           "12",
           "20",
           "30",
-          "40+",
+          "40",
           "55",
           "75",
           "100",
@@ -8044,7 +8501,9 @@ window.GAME_QUESTIONS.turkey = [
           "210",
           "260"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "40+"
       }
     ],
     "fact": "Osmaniye'nin Hemite köyünde doğan Yaşar Kemal'in 1955'te yayımlanan başyapıtı İnce Memed 40'tan fazla dile çevrilmiştir."
@@ -8064,39 +8523,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Antik Tiyatrosunun Seyirci Kapasitesi",
         "unit": "kişi",
         "ranges": [
-          "2.500",
-          "5.000",
-          "8.500",
-          "12.000-15.000",
-          "22.000",
-          "32.000",
-          "45.000",
-          "62.000",
-          "84.000",
-          "112.000",
-          "148.000",
-          "195.000"
+          "2500",
+          "5000",
+          "8500",
+          "13500",
+          "22000",
+          "32000",
+          "45000",
+          "62000",
+          "84000",
+          "112000",
+          "148000",
+          "195000"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "12.000-15.000"
       },
       {
         "label": "Antik Çift Şeritli Sütunlu Caddenin Yaklaşık Uzunluğu",
         "unit": "metre",
         "ranges": [
-          "25 m",
-          "50 m",
-          "75 m",
-          "140 m",
-          "220 m",
-          "300 m",
-          "450 m",
-          "650 m",
-          "920 m",
-          "1.280 m",
-          "1.750 m",
-          "2.350 m"
+          "25",
+          "50",
+          "75",
+          "140",
+          "220",
+          "300",
+          "450",
+          "650",
+          "920",
+          "1280",
+          "1750",
+          "2350"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0
       }
     ],
     "fact": "Antalya Aksu'daki Perge, ünlü antik matematikçi Pergeli Apollonius'un memleketidir ve 300 metrelik ortasından su akan caddesiyle tanınır."
@@ -8131,7 +8593,9 @@ window.GAME_QUESTIONS.turkey = [
           "1995",
           "2002"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Baraj Gölünün Yüzölçümü (Türkiye'nin En Büyük Yapay Göllerinden)",
@@ -8150,7 +8614,8 @@ window.GAME_QUESTIONS.turkey = [
           "675",
           "880"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0
       }
     ],
     "fact": "Elazığ Keban'da Fırat Nehri üzerinde 1974'te açılan Keban Barajı, 675 km² göl alanıyla dev bir enerji merkezidir."
@@ -8183,7 +8648,9 @@ window.GAME_QUESTIONS.turkey = [
           "1902",
           "1926"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "İnce İpek Bir Halının 1 Santimetrekaresindeki Düğüm Sayısı (10x10 Kalite)",
@@ -8202,7 +8669,8 @@ window.GAME_QUESTIONS.turkey = [
           "145",
           "210"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       }
     ],
     "fact": "Kocaeli Körfez'deki Hereke'de 1843'te kurulan fabrika, santimetrekarede 100 ve üzeri çift düğümlü (Gördes düğümü) ipek halılarıyla ünlenmiştir."
@@ -8223,20 +8691,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Dünya Bilinen Bor Rezervlerinde Türkiye'nin Payı",
         "unit": "%",
         "ranges": [
-          "%6",
-          "%10",
-          "%15",
-          "%25",
-          "%38",
-          "%50",
-          "%62",
-          "%73",
-          "%82",
-          "%88",
-          "%92",
-          "%95"
+          "6",
+          "10",
+          "15",
+          "25",
+          "38",
+          "50",
+          "62",
+          "73",
+          "82",
+          "88",
+          "92",
+          "95"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       },
       {
         "label": "Bor Elementinin Periyodik Tablodaki Atom Numarası",
@@ -8255,7 +8724,8 @@ window.GAME_QUESTIONS.turkey = [
           "78",
           "92"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Eskişehir Kırka, Balıkesir Bigadiç ve Kütahya Emet havzaları dünya bor rezervinin yaklaşık %73'ünü oluşturur; borun atom numarası 5'tir."
@@ -8275,41 +8745,44 @@ window.GAME_QUESTIONS.turkey = [
     "bars": [
       {
         "label": "Aristoteles'in Bu Kentte Felsefe Okulunu Kurduğu Dönem",
-        "unit": "MÖ",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 1200",
-          "MÖ 850",
-          "MÖ 600",
-          "MÖ 450",
-          "MÖ 347",
-          "MÖ 220",
-          "MÖ 80",
-          "MS 60",
-          "MS 220",
-          "MS 450",
-          "MS 720",
-          "MS 1050"
+          "-1200",
+          "-850",
+          "-600",
+          "-450",
+          "-347",
+          "-220",
+          "-80",
+          "60",
+          "220",
+          "450",
+          "720",
+          "1050"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Athena Tapınağı'nın Deniz Seviyesinden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "8 m",
-          "16 m",
-          "23 m",
-          "30 m",
-          "38 m",
-          "45 m",
-          "95 m",
-          "155 m",
-          "238 m",
-          "350 m",
-          "490 m",
-          "670 m"
+          "8",
+          "16",
+          "23",
+          "30",
+          "38",
+          "45",
+          "95",
+          "155",
+          "238",
+          "350",
+          "490",
+          "670"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       }
     ],
     "fact": "Çanakkale Ayvacık'ta 238 metre yüksekliğindeki volkanik tepedeki Assos'ta Aristoteles MÖ 347'de felsefe okulu açmıştır."
@@ -8344,26 +8817,30 @@ window.GAME_QUESTIONS.turkey = [
           "1969",
           "1979"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Mağara İçindeki Sabit Ortalama Hava Sıcaklığı",
         "unit": "°C",
         "ranges": [
-          "4 °C",
-          "8 °C",
-          "12 °C",
-          "17 °C",
-          "22-23 °C",
-          "28 °C",
-          "34 °C",
-          "41 °C",
-          "49 °C",
-          "58 °C",
-          "68 °C",
-          "80 °C"
+          "4",
+          "8",
+          "12",
+          "17",
+          "23",
+          "28",
+          "34",
+          "41",
+          "49",
+          "58",
+          "68",
+          "80"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "22-23 °C"
       }
     ],
     "fact": "Antalya Alanya'da 1948'de tesadüfen bulunan Damlataş Mağarası, yıl boyu 22 °C sabit sıcaklık ve %95–98 nem oranına sahiptir."
@@ -8383,39 +8860,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Manastırın Deniz Seviyesinden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "60 m",
-          "115 m",
-          "175 m",
-          "235 m",
-          "290 m",
-          "350 m",
-          "600 m",
-          "900 m",
-          "1.300 m",
-          "1.750 m",
-          "2.250 m",
-          "2.800 m"
+          "60",
+          "115",
+          "175",
+          "235",
+          "290",
+          "350",
+          "600",
+          "900",
+          "1300",
+          "1750",
+          "2250",
+          "2800"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       },
       {
         "label": "İnşa Edildiği Yaklaşık Yüzyıl (MS)",
-        "unit": "MS",
+        "unit": "yüzyıl",
         "ranges": [
-          "MS 1. yy",
-          "MS 3. yy",
-          "MS 5. yy",
-          "MS 7. yy",
-          "MS 9. yy",
-          "MS 11. yy",
-          "MS 13. yy",
-          "MS 15. yy",
-          "MS 16. yy",
-          "MS 17. yy",
-          "MS 18. yy",
-          "MS 19. yy"
+          "1",
+          "3",
+          "5",
+          "7",
+          "9",
+          "11",
+          "13",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Mersin Mut'ta 1.300 metre rakımda MS 5. yüzyılda inşa edilen Alahan Manastırı, Ayasofya'nın kubbe mimarisine öncülük eden yapılar arasındadır."
@@ -8435,39 +8915,43 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Sığla Ağaçlarının Ulaşabildiği Maksimum Boy",
         "unit": "metre",
         "ranges": [
-          "6 m",
-          "11 m",
-          "17 m",
-          "25-35 m",
-          "48 m",
-          "64 m",
-          "84 m",
-          "108 m",
-          "138 m",
-          "175 m",
-          "220 m",
-          "275 m"
+          "6",
+          "11",
+          "17",
+          "30",
+          "48",
+          "64",
+          "84",
+          "108",
+          "138",
+          "175",
+          "220",
+          "275"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "25-35 m"
       },
       {
         "label": "Ağacın Doğada Ulaşabildiği Ortalama Yaşam Süresi",
         "unit": "yıl",
         "ranges": [
-          "40 yıl",
-          "85 yıl",
-          "145 yıl",
-          "200-300 yıl",
-          "450 yıl",
-          "680 yıl",
-          "1.000 yıl",
-          "1.450 yıl",
-          "2.100 yıl",
-          "3.000 yıl",
-          "4.200 yıl",
-          "6.000 yıl"
+          "40",
+          "85",
+          "145",
+          "250",
+          "450",
+          "680",
+          "1000",
+          "1450",
+          "2100",
+          "3000",
+          "4200",
+          "6000"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "200-300 yıl"
       }
     ],
     "fact": "Muğla Köyceğiz ve Marmaris'teki sulak vadilerde yetişen Anadolu Sığla Ağacı (Liquidambar orientalis) 200–300 yıl yaşar."
@@ -8500,26 +8984,29 @@ window.GAME_QUESTIONS.turkey = [
           "2025",
           "2026"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "T10X Uzun Menzil Modelinin Resmi WLTP Menzili",
         "unit": "km",
         "ranges": [
-          "440 km",
-          "523 km",
-          "640 km",
-          "780 km",
-          "950 km",
-          "1.150 km",
-          "1.400 km",
-          "1.700 km",
-          "2.050 km",
-          "2.400 km",
-          "2.750 km",
-          "3.100 km"
+          "440",
+          "523",
+          "640",
+          "780",
+          "950",
+          "1150",
+          "1400",
+          "1700",
+          "2050",
+          "2400",
+          "2750",
+          "3100"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "Bursa Gemlik'teki Togg Teknoloji Kampüsü 29 Ekim 2022'de açılmıştır; T10X uzun menzil versiyonu 523 km WLTP menziline sahiptir."
@@ -8541,39 +9028,43 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Büyük Antik Tiyatronun Seyirci Kapasitesi",
         "unit": "kişi",
         "ranges": [
-          "3.000",
-          "6.000",
-          "10.000",
-          "15.000-17.000",
-          "25.000",
-          "35.000",
-          "48.000",
-          "65.000",
-          "86.000",
-          "115.000",
-          "150.000",
-          "195.000"
+          "3000",
+          "6000",
+          "10000",
+          "16000",
+          "25000",
+          "35000",
+          "48000",
+          "65000",
+          "86000",
+          "115000",
+          "150000",
+          "195000"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "15.000-17.000"
       },
       {
         "label": "Apollon Tapınağı'nın İnşa Edildiği Dönem (MS)",
-        "unit": "MS",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 450",
-          "MÖ 250",
-          "MÖ 80",
-          "MS 150",
-          "MS 320",
-          "MS 510",
-          "MS 720",
-          "MS 950",
-          "MS 1200",
-          "MS 1450",
-          "MS 1680",
-          "MS 1850"
+          "-450",
+          "-250",
+          "-80",
+          "150",
+          "320",
+          "510",
+          "720",
+          "950",
+          "1200",
+          "1450",
+          "1680",
+          "1850"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Antalya Manavgat'taki Side'de MS 150 civarında yapılan Apollon Tapınağı ve 15.000 kişilik antik tiyatro yer alır."
@@ -8608,7 +9099,8 @@ window.GAME_QUESTIONS.turkey = [
           "95",
           "145"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       },
       {
         "label": "Yeraltındaki Gizemli Mithras Tapınağı'nın Keşfedildiği Yıl",
@@ -8627,7 +9119,9 @@ window.GAME_QUESTIONS.turkey = [
           "2023",
           "2024"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Diyarbakır Çınar'daki 60 dönümlük Zerzevan Kalesi'nde 2017 yılında Roma'nın gizli inancı Mithras'a ait yeraltı tapınağı bulunmuştur."
@@ -8645,41 +9139,44 @@ window.GAME_QUESTIONS.turkey = [
     "bars": [
       {
         "label": "İmparator I. Anastasius Tarafından Garnizon Kent Olarak Kurulduğu Yıl",
-        "unit": "MS",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 250",
-          "MÖ 50",
-          "MS 120",
-          "MS 320",
-          "MS 505",
-          "MS 680",
-          "MS 880",
-          "MS 1080",
-          "MS 1280",
-          "MS 1480",
-          "MS 1680",
-          "MS 1850"
+          "-250",
+          "-50",
+          "120",
+          "320",
+          "505",
+          "680",
+          "880",
+          "1080",
+          "1280",
+          "1480",
+          "1680",
+          "1850"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Antik Kentteki En Büyük Yeraltı Sarnıcının (Zindan) Derinliği",
         "unit": "metre",
         "ranges": [
-          "2 m",
-          "4 m",
-          "5 m",
-          "6 m",
-          "12 m",
-          "20 m",
-          "30 m",
-          "40 m",
-          "55 m",
-          "74 m",
-          "98 m",
-          "130 m"
+          "2",
+          "4",
+          "5",
+          "6",
+          "12",
+          "20",
+          "30",
+          "40",
+          "55",
+          "74",
+          "98",
+          "130"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       }
     ],
     "fact": "Mardin'de MS 505'te kurulan Dara Antik Kenti'nde 40 metre derinliğe inen, bir zamanlar zindan sanılan devasa su sarnıcı bulunur."
@@ -8701,20 +9198,22 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Ters Lale Çiçeğinin Baharda Açık Kaldığı Kısa Ömür Süresi",
         "unit": "gün",
         "ranges": [
-          "3 gün",
-          "7 gün",
-          "15-20 gün",
-          "35 gün",
-          "55 gün",
-          "85 gün",
-          "125 gün",
-          "175 gün",
-          "235 gün",
-          "300 gün",
-          "365 gün",
-          "500 gün"
+          "3",
+          "7",
+          "18",
+          "35",
+          "55",
+          "85",
+          "125",
+          "175",
+          "235",
+          "300",
+          "365",
+          "500"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "15-20 gün"
       },
       {
         "label": "Doğadan Koparmanın 2024–2025 Dönemindeki İdari Para Cezası (Katlarca Artırıldı)",
@@ -8725,15 +9224,17 @@ window.GAME_QUESTIONS.turkey = [
           "45",
           "105",
           "210",
-          "387+",
+          "387",
           "650",
-          "1.050",
-          "1.650",
-          "2.500",
-          "3.800",
-          "5.500"
+          "1050",
+          "1650",
+          "2500",
+          "3800",
+          "5500"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "exactAnswer": "387+"
       }
     ],
     "fact": "Hakkari, Van ve Adıyaman yükseklerinde yılda sadece 15–20 gün açan Ters Lale'yi doğadan koparmanın cezası yüz binlerce lirayı bulur."
@@ -8753,39 +9254,43 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Antik Kentin Bulunduğu Dar Yarımadanın Yaklaşık Uzunluğu",
         "unit": "km",
         "ranges": [
-          "12 km",
-          "25 km",
-          "45 km",
-          "70-80 km",
-          "115 km",
-          "165 km",
-          "235 km",
-          "330 km",
-          "460 km",
-          "640 km",
-          "880 km",
-          "1.200 km"
+          "12",
+          "25",
+          "45",
+          "75",
+          "115",
+          "165",
+          "235",
+          "330",
+          "460",
+          "640",
+          "880",
+          "1200"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "70-80 km"
       },
       {
         "label": "Dünyanın İlk Çıplak Afrodit Heykelini Yapan Praksiteles'in Yaşadığı Yüzyıl",
-        "unit": "MÖ",
+        "unit": "yüzyıl",
         "ranges": [
-          "MÖ 12. yy",
-          "MÖ 9. yy",
-          "MÖ 7. yy",
-          "MÖ 4. yy",
-          "MÖ 1. yy",
-          "MS 2. yy",
-          "MS 5. yy",
-          "MS 8. yy",
-          "MS 11. yy",
-          "MS 14. yy",
-          "MS 17. yy",
-          "MS 19. yy"
+          "-12",
+          "-9",
+          "-7",
+          "-4",
+          "-1",
+          "2",
+          "5",
+          "8",
+          "11",
+          "14",
+          "17",
+          "19"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Muğla Datça Yarımadası'nın ucundaki Knidos, MÖ 4. yüzyılda Praksiteles'in ünlü Afrodit heykeli ve Eudoksos'un güneş saatiyle tanınırdı."
@@ -8820,26 +9325,29 @@ window.GAME_QUESTIONS.turkey = [
           "1795",
           "1855"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Kalenin İçinde Bulunduğu İpek Yolu Vadisinin Ortalama Rakımı",
         "unit": "metre",
         "ranges": [
-          "1.200 m",
-          "1.550 m",
-          "1.950 m",
-          "2.400 m",
-          "2.900 m",
-          "3.450 m",
-          "4.050 m",
-          "4.700 m",
-          "5.400 m",
-          "6.200 m",
-          "7.000 m",
-          "7.800 m"
+          "1200",
+          "1550",
+          "1950",
+          "2400",
+          "2900",
+          "3450",
+          "4050",
+          "4700",
+          "5400",
+          "6200",
+          "7000",
+          "7800"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Van Gürpınar'da 1643 yılında Mahmudi Süleyman Bey tarafından yaptırılan Hoşap Kalesi, İran ticaret yolunu korumak için kurulmuştur."
@@ -8873,26 +9381,30 @@ window.GAME_QUESTIONS.turkey = [
           "1996",
           "2000"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Ünlü Üç Dilli (Likçe, Yunanca, Aramice) Letoon Yazıtının Tarihlendiği Yüzyıl",
-        "unit": "MÖ",
+        "unit": "yüzyıl",
         "ranges": [
-          "MÖ 15. yy",
-          "MÖ 11. yy",
-          "MÖ 8. yy",
-          "MÖ 4. yy",
-          "MÖ 1. yy",
-          "MS 2. yy",
-          "MS 5. yy",
-          "MS 8. yy",
-          "MS 11. yy",
-          "MS 14. yy",
-          "MS 17. yy",
-          "MS 19. yy"
+          "-15",
+          "-11",
+          "-8",
+          "-4",
+          "-1",
+          "2",
+          "5",
+          "8",
+          "11",
+          "14",
+          "17",
+          "19"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Antalya ve Muğla sınırındaki Xanthos-Letoon 1988'de UNESCO mirası olmuş; MÖ 4. yüzyıl üç dilli yazıtı Likya dilinin çözülmesini sağlamıştır."
@@ -8914,20 +9426,22 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Mağaranın Deniz Seviyesinden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "80 m",
-          "180 m",
-          "300 m",
-          "430-450 m",
-          "650 m",
-          "920 m",
-          "1.280 m",
-          "1.750 m",
-          "2.350 m",
-          "3.100 m",
-          "4.000 m",
-          "5.100 m"
+          "80",
+          "180",
+          "300",
+          "440",
+          "650",
+          "920",
+          "1280",
+          "1750",
+          "2350",
+          "3100",
+          "4000",
+          "5100"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "430-450 m"
       },
       {
         "label": "Prof. Dr. İsmail Kılıç Kökten'in İlk Sistematik Kazılara Başladığı Yıl",
@@ -8946,7 +9460,9 @@ window.GAME_QUESTIONS.turkey = [
           "1955",
           "1964"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Antalya Döşemealtı'nda 430–450 metre rakımdaki Karain Mağarası'nda 1946'da başlayan kazılarda Paleolitik çağdan Roma'ya kadar insan izleri bulunmuştur."
@@ -8981,26 +9497,31 @@ window.GAME_QUESTIONS.turkey = [
           "1985",
           "1995"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Kral Mezarlarından Çıkarılan Bronz Güneş Kurslarının Tarihi (MÖ)",
-        "unit": "MÖ",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 6500",
-          "MÖ 4800",
-          "MÖ 3500",
-          "MÖ 2500-2300",
-          "MÖ 1600",
-          "MÖ 1050",
-          "MÖ 650",
-          "MÖ 300",
-          "MS 50",
-          "MS 350",
-          "MS 700",
-          "MS 1100"
+          "-6500",
+          "-4800",
+          "-3500",
+          "-2400",
+          "-1600",
+          "-1050",
+          "-650",
+          "-300",
+          "50",
+          "350",
+          "700",
+          "1100"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true,
+        "exactAnswer": "MÖ 2500-2300"
       }
     ],
     "fact": "Çorum'daki Alacahöyük'te 1935'te Atatürk'ün kişisel desteğiyle ilk Türk arkeolojik kazısı başlatılmış ve MÖ 2500'lere ait kral mezarları bulunmuştur."
@@ -9022,39 +9543,41 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Kanyonun Toplam Uzunluğu",
         "unit": "km",
         "ranges": [
-          "5 km",
-          "9 km",
-          "14 km",
-          "21 km",
-          "31 km",
-          "44 km",
-          "62 km",
-          "85 km",
-          "115 km",
-          "155 km",
-          "210 km",
-          "265 km"
+          "5",
+          "9",
+          "14",
+          "21",
+          "31",
+          "44",
+          "62",
+          "85",
+          "115",
+          "155",
+          "210",
+          "265"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "MS 2. Yüzyıl Yapımı Oluk Köprü'nün Kanyon Suyundan Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "2 m",
-          "3 m",
-          "4 m",
-          "5 m",
-          "6 m",
-          "12 m",
-          "20 m",
-          "27 m",
-          "38 m",
-          "52 m",
-          "70 m",
-          "94 m"
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "12",
+          "20",
+          "27",
+          "38",
+          "52",
+          "70",
+          "94"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0
       }
     ],
     "fact": "Antalya Manavgat'taki 14 km uzunluğundaki Köprülü Kanyon'da MS 2. yüzyıldan kalma 27 metre yüksekliğindeki Oluk Köprü hâlâ kullanılmaktadır."
@@ -9074,39 +9597,43 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Harran Kümbet Evlerinin İçindeki Kubbe Yüksekliği (Sıcak Havayı Yukarı Çeker)",
         "unit": "metre",
         "ranges": [
-          "0,7 m",
-          "1,3 m",
-          "1,8 m",
-          "2,8 m",
-          "3,8 m",
-          "5 m",
-          "7 m",
-          "10 m",
-          "14 m",
-          "19 m",
-          "26 m",
-          "35 m"
+          "0.7",
+          "1.3",
+          "1.8",
+          "2.8",
+          "3.8",
+          "5.0",
+          "7.0",
+          "10.0",
+          "14.0",
+          "19.0",
+          "26.0",
+          "35.0"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 1
       },
       {
         "label": "Ünlü Astronom El-Battani'nin Harran'da Yaptığı Gözlemlerle Yaşadığı Yüzyıl",
-        "unit": "MS",
+        "unit": "yüzyıl",
         "ranges": [
-          "MS 3. yy",
-          "MS 5. yy",
-          "MS 7. yy",
-          "MS 9-10. yy",
-          "MS 12. yy",
-          "MS 14. yy",
-          "MS 15. yy",
-          "MS 16. yy",
-          "MS 17. yy",
-          "MS 18. yy",
-          "MS 19. yy",
-          "MS 20. yy"
+          "3",
+          "5",
+          "7",
+          "10",
+          "12",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true,
+        "exactAnswer": "MS 9-10. yy"
       }
     ],
     "fact": "Şanlıurfa Harran'daki 5 metre yüksekliğindeki konik kubbeli evler yazın serin kışın sıcak kalır; büyük astronom El-Battani 9–10. yüzyılda burada çalışmıştır."
@@ -9141,7 +9668,9 @@ window.GAME_QUESTIONS.turkey = [
           "1958",
           "1974"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Rasathanenin Bir Devlet Üniversitesine Bağlanarak Enstitüleştiği Yıl",
@@ -9160,7 +9689,9 @@ window.GAME_QUESTIONS.turkey = [
           "2019",
           "2025"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "İstanbul'da 1868'de kurulan gözlemevi 1911'de Kandilli sırtlarına taşınmış ve 1982 yılında Boğaziçi Üniversitesi'ne bağlanmıştır."
@@ -9182,39 +9713,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Şelalenin Su Düşüş Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "5 m",
-          "10 m",
-          "18-20 m",
-          "32 m",
-          "48 m",
-          "68 m",
-          "94 m",
-          "128 m",
-          "170 m",
-          "225 m",
-          "295 m",
-          "380 m"
+          "5",
+          "10",
+          "19",
+          "32",
+          "48",
+          "68",
+          "94",
+          "128",
+          "170",
+          "225",
+          "295",
+          "380"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "18-20 m"
       },
       {
         "label": "Şelalenin Bulunduğu Çayın Döküldüğü Büyük Gölün Rakımı",
         "unit": "metre",
         "ranges": [
-          "110 m",
-          "220 m",
-          "330 m",
-          "440 m",
-          "550 m",
-          "850 m",
-          "1.150 m",
-          "1.400 m",
-          "1.646 m",
-          "1.950 m",
-          "2.300 m",
-          "2.700 m"
+          "110",
+          "220",
+          "330",
+          "440",
+          "550",
+          "850",
+          "1150",
+          "1400",
+          "1646",
+          "1950",
+          "2300",
+          "2700"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       }
     ],
     "fact": "Van'daki Muradiye Şelalesi yaklaşık 18–20 metre yükseklikten dökülür ve suyu 1.646 metre rakımlı Van Gölü'ne ulaşır."
@@ -9239,7 +9773,7 @@ window.GAME_QUESTIONS.turkey = [
           "1071",
           "1125",
           "1185",
-          "1260-1264",
+          "1262",
           "1335",
           "1410",
           "1485",
@@ -9249,7 +9783,10 @@ window.GAME_QUESTIONS.turkey = [
           "1785",
           "1860"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true,
+        "exactAnswer": "1260-1264"
       },
       {
         "label": "Yıldırım Düşmesiyle İki Şerefesi Yıkılan Minarenin Hasar Gördüğü Yıl",
@@ -9268,7 +9805,9 @@ window.GAME_QUESTIONS.turkey = [
           "1901",
           "1925"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Konya'da 1264'te tamamlanan medresenin çini bezeli ince minaresi 1901 yılında yıldırım düşmesi sonucu kısmen yıkılmıştır."
@@ -9303,26 +9842,29 @@ window.GAME_QUESTIONS.turkey = [
           "2023",
           "2026"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Adanın Toplam Yüzölçümü",
         "unit": "km²",
         "ranges": [
-          "13 km²",
-          "23 km²",
-          "38 km²",
-          "58 km²",
-          "85 km²",
-          "120 km²",
-          "168 km²",
-          "230 km²",
-          "310 km²",
-          "415 km²",
-          "520 km²",
-          "620 km²"
+          "13",
+          "23",
+          "38",
+          "58",
+          "85",
+          "120",
+          "168",
+          "230",
+          "310",
+          "415",
+          "520",
+          "620"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "Balıkesir Ayvalık'taki 23 km²'lik Cunda Adası, 1964'te yapılan köprüyle Türkiye'de anakaraya köprüyle bağlanan ilk ada olmuştur."
@@ -9340,41 +9882,44 @@ window.GAME_QUESTIONS.turkey = [
     "bars": [
       {
         "label": "Aziz Nikolaos'un Yaşadığı ve Piskoposluk Yaptığı Yüzyıl",
-        "unit": "MS",
+        "unit": "yüzyıl",
         "ranges": [
-          "MS 1. yy",
-          "MS 2. yy",
-          "MS 4. yy",
-          "MS 6. yy",
-          "MS 8. yy",
-          "MS 10. yy",
-          "MS 12. yy",
-          "MS 14. yy",
-          "MS 16. yy",
-          "MS 17. yy",
-          "MS 18. yy",
-          "MS 19. yy"
+          "1",
+          "2",
+          "4",
+          "6",
+          "8",
+          "10",
+          "12",
+          "14",
+          "16",
+          "17",
+          "18",
+          "19"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Myra Antik Tiyatrosu'nun Seyirci Kapasitesi",
         "unit": "kişi",
         "ranges": [
           "500",
-          "1.000",
-          "1.500",
-          "2.000",
-          "4.500",
-          "7.500",
-          "11.000",
-          "16.000",
-          "23.000",
-          "32.000",
-          "44.000",
-          "60.000"
+          "1000",
+          "1500",
+          "2000",
+          "4500",
+          "7500",
+          "11000",
+          "16000",
+          "23000",
+          "32000",
+          "44000",
+          "60000"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       }
     ],
     "fact": "Antalya Demre'deki Myra'da MS 4. yüzyılda yaşayan Aziz Nikolaos, yoksullara gizlice hediyeler dağıtarak tüm dünyada Noel Baba efsanesini doğurmuştur."
@@ -9404,29 +9949,31 @@ window.GAME_QUESTIONS.turkey = [
           "320",
           "520",
           "820",
-          "1.300",
-          "2.000"
+          "1300",
+          "2000"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       },
       {
         "label": "Erkek Bir Alageyiğin Her Yıl Döküp Yeniden Çıkardığı Boynuz Uzunluğu",
         "unit": "cm",
         "ranges": [
-          "48 cm",
-          "70 cm",
-          "98 cm",
-          "132 cm",
-          "172 cm",
-          "220 cm",
-          "278 cm",
-          "345 cm",
-          "425 cm",
-          "520 cm",
-          "615 cm",
-          "710 cm"
+          "48",
+          "70",
+          "98",
+          "132",
+          "172",
+          "220",
+          "278",
+          "345",
+          "425",
+          "520",
+          "615",
+          "710"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "Antalya Düzlerçamı'nda 1966'da yalnızca 7 birey kalmışken koruma altına alınan Anadolu Alageyiği sayesinde türün nesli kurtarılmıştır."
@@ -9448,20 +9995,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Tünelin Deniz Tabanı Altındaki En Derin Noktası (Deniz Yüzeyinden)",
         "unit": "metre",
         "ranges": [
-          "4 m",
-          "8 m",
-          "11 m",
-          "15 m",
-          "18 m",
-          "22 m",
-          "25 m",
-          "45 m",
-          "72 m",
-          "106 m",
-          "148 m",
-          "198 m"
+          "4",
+          "8",
+          "11",
+          "15",
+          "18",
+          "22",
+          "25",
+          "45",
+          "72",
+          "106",
+          "148",
+          "198"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0
       },
       {
         "label": "Trafiğe Açıldığı Yıl",
@@ -9480,7 +10028,9 @@ window.GAME_QUESTIONS.turkey = [
           "2020",
           "2021"
         ],
-        "answerIndex": 7
+        "answerIndex": 7,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "İstanbul'da 20 Aralık 2016'da açılan Avrasya Tüneli deniz yüzeyinin 106 metre altından geçerek iki yaka arasını 15 dakikaya indirir."
@@ -9513,7 +10063,9 @@ window.GAME_QUESTIONS.turkey = [
           "1761",
           "1815"
         ],
-        "answerIndex": 10
+        "answerIndex": 10,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "Birgi Köyünün BM Dünya Turizm Örgütü 'En İyi Turizm Köyü' Seçildiği Yıl",
@@ -9532,7 +10084,9 @@ window.GAME_QUESTIONS.turkey = [
           "2026",
           "2027"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "İzmir Ödemiş'in Birgi köyündeki 1761 yapımı Çakırağa Konağı, yazlık ve kışlık odalarıyla Osmanlı konut mimarisinin başyapıtıdır."
@@ -9552,20 +10106,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Gölün Deniz Seviyesinden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "150 m",
-          "300 m",
-          "450 m",
-          "780 m",
-          "1.150 m",
-          "1.630 m",
-          "2.150 m",
-          "2.750 m",
-          "3.450 m",
-          "4.200 m",
-          "5.050 m",
-          "6.000 m"
+          "150",
+          "300",
+          "450",
+          "780",
+          "1150",
+          "1630",
+          "2150",
+          "2750",
+          "3450",
+          "4200",
+          "5050",
+          "6000"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0
       },
       {
         "label": "Milli Park İlan Edildiği Yıl",
@@ -9584,7 +10139,9 @@ window.GAME_QUESTIONS.turkey = [
           "1999",
           "2004"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Artvin Şavşat'ta 1.630 metre yükseklikte yer alan Karagöl-Sahara 1994 yılında milli park ilan edilmiştir."
@@ -9606,20 +10163,22 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Taşın Çıkarıldığı Dar Yeraltı Ocaklarının Derinliği",
         "unit": "metre",
         "ranges": [
-          "15 m",
-          "45 m",
-          "100 m",
-          "200-350 m",
-          "600 m",
-          "950 m",
-          "1.450 m",
-          "2.100 m",
-          "2.950 m",
-          "4.050 m",
-          "5.450 m",
-          "7.200 m"
+          "15",
+          "45",
+          "100",
+          "275",
+          "600",
+          "950",
+          "1450",
+          "2100",
+          "2950",
+          "4050",
+          "5450",
+          "7200"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "200-350 m"
       },
       {
         "label": "Fosil Ardıç Ağaçlarından Oluşan Oltu Taşının Tahmini Jeolojik Yaşı",
@@ -9628,17 +10187,19 @@ window.GAME_QUESTIONS.turkey = [
           "2",
           "8",
           "22",
-          "50-70",
+          "60",
           "120",
           "200",
           "320",
           "480",
           "700",
-          "1.000",
-          "1.400",
-          "2.000"
+          "1000",
+          "1400",
+          "2000"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "50-70"
       }
     ],
     "fact": "Erzurum'un Oltu ilçesindeki madenlerden çıkarılan taş, yaklaşık 50–70 milyon yıl önce fosilleşmiş ardıç ağaçlarından oluşmuştur."
@@ -9656,22 +10217,24 @@ window.GAME_QUESTIONS.turkey = [
     "bars": [
       {
         "label": "Büyük İskender'in Anadolu Seferi Sonrası Kurulduğu Yüzyıl",
-        "unit": "MÖ",
+        "unit": "yüzyıl",
         "ranges": [
-          "MÖ 15. yy",
-          "MÖ 11. yy",
-          "MÖ 7. yy",
-          "MÖ 4. yy",
-          "MÖ 1. yy",
-          "MS 2. yy",
-          "MS 5. yy",
-          "MS 8. yy",
-          "MS 11. yy",
-          "MS 14. yy",
-          "MS 17. yy",
-          "MS 19. yy"
+          "-15",
+          "-11",
+          "-7",
+          "-4",
+          "-1",
+          "2",
+          "5",
+          "8",
+          "11",
+          "14",
+          "17",
+          "19"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       },
       {
         "label": "2021'de Ortaya Çıkarılan Kaya Mezarı Sayısı (Yaklaşık)",
@@ -9681,16 +10244,18 @@ window.GAME_QUESTIONS.turkey = [
           "70",
           "150",
           "270",
-          "400+",
+          "400",
           "620",
           "920",
-          "1.350",
-          "1.950",
-          "2.800",
-          "4.000",
-          "5.600"
+          "1350",
+          "1950",
+          "2800",
+          "4000",
+          "5600"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0,
+        "exactAnswer": "400+"
       }
     ],
     "fact": "Uşak Ulubey'de derin kanyonların çevrelediği yarımadada kurulu Blaundus'ta MÖ 4. yüzyıldan kalma yapılar ve 400'ü aşkın kaya mezarı bulunmuştur."
@@ -9710,39 +10275,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Bugüne Kadar Haritalanabilen Toplam Uzunluğu",
         "unit": "km",
         "ranges": [
-          "0,5 km",
-          "0,7 km",
-          "1 km",
-          "1,2 km",
-          "1,5 km",
-          "1,7 km",
-          "2 km",
-          "4,5 km",
-          "8 km",
-          "16 km",
-          "26 km",
-          "40 km"
+          "0.5",
+          "0.7",
+          "1.0",
+          "1.2",
+          "1.5",
+          "1.7",
+          "2.0",
+          "4.5",
+          "8.0",
+          "16.0",
+          "26.0",
+          "40.0"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 1
       },
       {
         "label": "Mağara İçindeki Buz Gibi Kaynak Suyunun Sıcaklığı",
         "unit": "°C",
         "ranges": [
-          "0 °C",
-          "2 °C",
-          "4-5 °C",
-          "9 °C",
-          "14 °C",
-          "20 °C",
-          "27 °C",
-          "35 °C",
-          "45 °C",
-          "57 °C",
-          "72 °C",
-          "90 °C"
+          "0",
+          "2",
+          "5",
+          "9",
+          "14",
+          "20",
+          "27",
+          "35",
+          "45",
+          "57",
+          "72",
+          "90"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "4-5 °C"
       }
     ],
     "fact": "Isparta Yenişarbademli'deki Pınargözü Mağarası'nın 16 km'den fazlası ölçülmüştür; içindeki su 4–5 °C sıcaklıktadır ve sonuna hâlâ ulaşılamamıştır."
@@ -9764,39 +10332,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Yerleşimin ve İlk Beyin Ameliyatının Tarihi (Günümüzden Önce)",
         "unit": "yıl önce",
         "ranges": [
-          "1.000",
-          "2.000",
-          "3.000",
-          "4.800",
-          "7.000",
-          "10.000",
-          "14.000",
-          "19.000",
-          "26.000",
-          "36.000",
-          "50.000",
-          "70.000"
+          "1000",
+          "2000",
+          "3000",
+          "4800",
+          "7000",
+          "10000",
+          "14000",
+          "19000",
+          "26000",
+          "36000",
+          "50000",
+          "70000"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0
       },
       {
         "label": "Ameliyat Edilen Genç Kadının Operasyondan Sonra Yaşadığı Kanıtlanan Süre",
         "unit": "gün",
         "ranges": [
-          "0 gün",
-          "2 gün",
-          "7-10 gün",
-          "25 gün",
-          "60 gün",
-          "150 gün",
-          "365 gün",
-          "2 yıl",
-          "5 yıl",
-          "10 yıl",
-          "20 yıl",
-          "35 yıl"
+          "0",
+          "2",
+          "9",
+          "25",
+          "60",
+          "150",
+          "365",
+          "731",
+          "1826",
+          "3653",
+          "7305",
+          "12784"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "7-10 gün"
       }
     ],
     "fact": "Aksaray Kızılkaya'daki 10.000 yıllık Aşıklı Höyük'te obsidyen aletle kafatası delinen kadının kemik iyileşmesi en az 7–10 gün yaşadığını gösterir."
@@ -9816,20 +10387,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Gök Medrese'nin Portalindeki (Taç Kapı) Çini Bezemeli Minare Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "9 m",
-          "15 m",
-          "25 m",
-          "38 m",
-          "54 m",
-          "74 m",
-          "98 m",
-          "128 m",
-          "165 m",
-          "210 m",
-          "265 m",
-          "335 m"
+          "9",
+          "15",
+          "25",
+          "38",
+          "54",
+          "74",
+          "98",
+          "128",
+          "165",
+          "210",
+          "265",
+          "335"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Medresenin Ünlü Mimarı Kaluyan el-Konevi'nin Yapıyı Tamamladığı Yıl",
@@ -9848,7 +10420,9 @@ window.GAME_QUESTIONS.turkey = [
           "1975",
           "2025"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Sivas'ta 1271 yılında Gök Medrese, Buruciye ve Şifaiye/Çifte Minareli yapılarıyla Anadolu Selçuklu mimarisi altın çağını yaşamıştır."
@@ -9876,31 +10450,33 @@ window.GAME_QUESTIONS.turkey = [
           "450",
           "640",
           "900",
-          "1.250",
-          "1.750",
-          "2.250",
-          "2.750"
+          "1250",
+          "1750",
+          "2250",
+          "2750"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       },
       {
         "label": "Volkanik Küllerde Bulunan Fosil İnsan Ayak İzlerinin Tahmini Yaşı",
         "unit": "yıl",
         "ranges": [
-          "7.500",
-          "12.000",
-          "20.000",
-          "34.000",
-          "56.000",
-          "90.000",
-          "145.000",
-          "230.000",
-          "360.000",
-          "550.000",
-          "740.000",
-          "930.000"
+          "7500",
+          "12000",
+          "20000",
+          "34000",
+          "56000",
+          "90000",
+          "145000",
+          "230000",
+          "360000",
+          "550000",
+          "740000",
+          "930000"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "Manisa'daki Kula-Salihli Jeoparkı'nda 80 volkan konisi ve yaklaşık 12.000 yıl önce volkanik küle basmış tarih öncesi insan ayak izleri korunmaktadır."
@@ -9920,39 +10496,44 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Büyük Batı Tiyatrosu'nun Seyirci Kapasitesi",
         "unit": "kişi",
         "ranges": [
-          "2.500",
-          "5.000",
-          "8.000",
-          "12.000-15.000",
-          "22.000",
-          "32.000",
-          "45.000",
-          "62.000",
-          "85.000",
-          "115.000",
-          "155.000",
-          "205.000"
+          "2500",
+          "5000",
+          "8000",
+          "13500",
+          "22000",
+          "32000",
+          "45000",
+          "62000",
+          "85000",
+          "115000",
+          "155000",
+          "205000"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "12.000-15.000"
       },
       {
         "label": "Antik Kentin Seleukos Kralı II. Antiochos Tarafından Kurulduğu Dönem",
-        "unit": "MÖ",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 1800",
-          "MÖ 1200",
-          "MÖ 750",
-          "MÖ 261-253",
-          "MÖ 50",
-          "MS 120",
-          "MS 320",
-          "MS 550",
-          "MS 820",
-          "MS 1100",
-          "MS 1400",
-          "MS 1680"
+          "-1800",
+          "-1200",
+          "-750",
+          "-257",
+          "-50",
+          "120",
+          "320",
+          "550",
+          "820",
+          "1100",
+          "1400",
+          "1680"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true,
+        "exactAnswer": "MÖ 261-253"
       }
     ],
     "fact": "Denizli'deki Laodikeia MÖ 3. yüzyılda kurulmuş olup 2022'de ayağa kaldırılan Batı Tiyatrosu ve antik stadyumuyla dikkat çeker."
@@ -9972,20 +10553,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Mağaranın Ölçülen Maksimum Derinliği",
         "unit": "metre",
         "ranges": [
-          "60 m",
-          "115 m",
-          "175 m",
-          "235 m",
-          "290 m",
-          "350 m",
-          "650 m",
-          "1.000 m",
-          "1.429 m",
-          "1.950 m",
-          "2.600 m",
-          "3.400 m"
+          "60",
+          "115",
+          "175",
+          "235",
+          "290",
+          "350",
+          "650",
+          "1000",
+          "1429",
+          "1950",
+          "2600",
+          "3400"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       },
       {
         "label": "Mağaranın Rekor Derinliğine Ulaşıldığı Uluslararası Keşif Yılı",
@@ -10004,7 +10586,9 @@ window.GAME_QUESTIONS.turkey = [
           "2008",
           "2012"
         ],
-        "answerIndex": 9
+        "answerIndex": 9,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Mersin Anamur'daki Taşeli Platosu'nda yer alan EGMA Düdeni, 2004 yılında 1.429 metre derinliğe ulaşılarak Türkiye rekorunu kırmıştır."
@@ -10027,7 +10611,7 @@ window.GAME_QUESTIONS.turkey = [
           "6",
           "12",
           "20",
-          "30-36",
+          "33",
           "52",
           "72",
           "98",
@@ -10037,26 +10621,30 @@ window.GAME_QUESTIONS.turkey = [
           "295",
           "380"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "30-36"
       },
       {
         "label": "Beş Katlı Helenistik Gözetleme Kulesinin Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "12 m",
-          "17 m",
-          "22,5 m",
-          "32 m",
-          "44 m",
-          "60 m",
-          "80 m",
-          "105 m",
-          "138 m",
-          "180 m",
-          "235 m",
-          "290 m"
+          "12",
+          "17",
+          "23",
+          "32",
+          "44",
+          "60",
+          "80",
+          "105",
+          "138",
+          "180",
+          "235",
+          "290"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "22,5 m"
       }
     ],
     "fact": "Mersin Silifke'deki Uzuncaburç'ta 22,5 metrelik Helenistik kule ve 30'dan fazla sütunu ayakta duran Anadolu'nun en eski Korint tapınağı bulunur."
@@ -10076,39 +10664,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Kanyon Duvarlarının Ulaştığı Maksimum Yükseklik",
         "unit": "metre",
         "ranges": [
-          "150 m",
-          "280 m",
-          "450 m",
-          "600-800 m",
-          "1.150 m",
-          "1.600 m",
-          "2.150 m",
-          "2.850 m",
-          "3.750 m",
-          "4.900 m",
-          "6.300 m",
-          "8.100 m"
+          "150",
+          "280",
+          "450",
+          "700",
+          "1150",
+          "1600",
+          "2150",
+          "2850",
+          "3750",
+          "4900",
+          "6300",
+          "8100"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "600-800 m"
       },
       {
         "label": "Kayalara El Aletleriyle Oyulan Meşhur Taş Yol'un Yapımının Sürdüğü Yıl Sayısı",
         "unit": "yıl",
         "ranges": [
-          "8 yıl",
-          "15 yıl",
-          "35 yıl",
-          "65 yıl",
-          "100 yıl",
-          "132 yıl",
-          "180 yıl",
-          "240 yıl",
-          "315 yıl",
-          "410 yıl",
-          "530 yıl",
-          "680 yıl"
+          "8",
+          "15",
+          "35",
+          "65",
+          "100",
+          "132",
+          "180",
+          "240",
+          "315",
+          "410",
+          "530",
+          "680"
         ],
-        "answerIndex": 5
+        "answerIndex": 5,
+        "displayPrecision": 0
       }
     ],
     "fact": "Erzincan Kemaliye'deki Karanlık Kanyon boyunca 38 tünelli Taş Yol'un kazılması 1870'ten 2002'ye tam 132 yıl sürmüştür."
@@ -10126,41 +10717,45 @@ window.GAME_QUESTIONS.turkey = [
     "bars": [
       {
         "label": "Urartu Kralı II. Sarduri Tarafından İnşa Edildiği Dönem",
-        "unit": "MÖ",
+        "unit": "yıl",
         "ranges": [
-          "MÖ 2500",
-          "MÖ 1800",
-          "MÖ 1250",
-          "MÖ 764-735",
-          "MÖ 420",
-          "MÖ 150",
-          "MS 120",
-          "MS 450",
-          "MS 820",
-          "MS 1180",
-          "MS 1520",
-          "MS 1800"
+          "-2500",
+          "-1800",
+          "-1250",
+          "-749",
+          "-420",
+          "-150",
+          "120",
+          "450",
+          "820",
+          "1180",
+          "1520",
+          "1800"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true,
+        "exactAnswer": "MÖ 764-735"
       },
       {
         "label": "Kalenin Uzun İnce Sırt Boyunca Yayıldığı Toplam Uzunluk",
         "unit": "metre",
         "ranges": [
-          "75 m",
-          "150 m",
-          "320 m",
-          "550 m",
-          "800 m",
-          "1.150 m",
-          "1.600 m",
-          "2.200 m",
-          "3.000 m",
-          "4.050 m",
-          "5.400 m",
-          "7.200 m"
+          "75",
+          "150",
+          "320",
+          "550",
+          "800",
+          "1150",
+          "1600",
+          "2200",
+          "3000",
+          "4050",
+          "5400",
+          "7200"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       }
     ],
     "fact": "Van Gürpınar'da MÖ 8. yüzyılda yapılan 800 metre uzunluğundaki Çavuştepe Kalesi, Urartu saray mimarisinin en sağlam örneklerindendir."
@@ -10180,39 +10775,41 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Kanyon İçindeki Ahşap Yürüyüş Parkurunun Toplam Uzunluğu",
         "unit": "km",
         "ranges": [
-          "1,3 km",
-          "2,1 km",
-          "3 km",
-          "4,8 km",
-          "7,2 km",
-          "10,5 km",
-          "15 km",
-          "21 km",
-          "29 km",
-          "40 km",
-          "55 km",
-          "70 km"
+          "1",
+          "2",
+          "3",
+          "5",
+          "7",
+          "11",
+          "15",
+          "21",
+          "29",
+          "40",
+          "55",
+          "70"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Parkurun Sonunda Ulaşılan Ilıca Şelalesi'nin Düşüş Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "8 m",
-          "12 m",
-          "15 m",
-          "24 m",
-          "36 m",
-          "52 m",
-          "74 m",
-          "104 m",
-          "145 m",
-          "200 m",
-          "275 m",
-          "350 m"
+          "8",
+          "12",
+          "15",
+          "24",
+          "36",
+          "52",
+          "74",
+          "104",
+          "145",
+          "200",
+          "275",
+          "350"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Kastamonu Pınarbaşı'ndaki 3 km'lik Horma Kanyonu ahşap yürüyüş yolu, 15 metre yükseklikten doğal havuza dökülen Ilıca Şelalesi'ne ulaşır."
@@ -10232,39 +10829,41 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Nysa Antik Tiyatrosu'nun Seyirci Kapasitesi",
         "unit": "kişi",
         "ranges": [
-          "8.000",
-          "12.000",
-          "18.000",
-          "26.000",
-          "36.000",
-          "50.000",
-          "68.000",
-          "92.000",
-          "124.000",
-          "165.000",
-          "206.000",
-          "247.000"
+          "8000",
+          "12000",
+          "18000",
+          "26000",
+          "36000",
+          "50000",
+          "68000",
+          "92000",
+          "124000",
+          "165000",
+          "206000",
+          "247000"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       },
       {
         "label": "Kentteki İki Yakayı Birleştiren Antik Roma Tünelinin Uzunluğu",
         "unit": "metre",
         "ranges": [
-          "80 m",
-          "115 m",
-          "165 m",
-          "235 m",
-          "330 m",
-          "460 m",
-          "635 m",
-          "875 m",
-          "1.200 m",
-          "1.650 m",
-          "2.100 m",
-          "2.550 m"
+          "80",
+          "115",
+          "165",
+          "235",
+          "330",
+          "460",
+          "635",
+          "875",
+          "1200",
+          "1650",
+          "2100",
+          "2550"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "Aydın Sultanhisar'daki Nysa'da 12.000 kişilik tiyatro, Efes'ten sonra en iyi korunan antik kütüphane ve 115 metrelik antik nehir tüneli vardır."
@@ -10287,7 +10886,7 @@ window.GAME_QUESTIONS.turkey = [
           "980",
           "1050",
           "1120",
-          "1192-1200",
+          "1196",
           "1280",
           "1365",
           "1453",
@@ -10297,7 +10896,10 @@ window.GAME_QUESTIONS.turkey = [
           "1805",
           "1890"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true,
+        "exactAnswer": "1192-1200"
       },
       {
         "label": "Kümbeti Çevreleyen Dairesel Koruma Duvarının İçindeki Niş (Hücre) Sayısı",
@@ -10316,7 +10918,8 @@ window.GAME_QUESTIONS.turkey = [
           "72",
           "96"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       }
     ],
     "fact": "Erzincan Tercan'daki 12. yüzyıl sonu yapımı Mama Hatun Kümbeti, Anadolu'da dairesel dış ihata duvarına sahip tek anıtsal türbedir."
@@ -10336,39 +10939,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Kanyonun Toplam Uzunluğu",
         "unit": "km",
         "ranges": [
-          "2,5 km",
-          "5 km",
-          "8,5 km",
-          "12-13 km",
-          "19 km",
-          "28 km",
-          "40 km",
-          "56 km",
-          "78 km",
-          "108 km",
-          "148 km",
-          "200 km"
+          "3",
+          "5",
+          "9",
+          "13",
+          "19",
+          "28",
+          "40",
+          "56",
+          "78",
+          "108",
+          "148",
+          "200"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "12-13 km"
       },
       {
         "label": "Kanyon Duvarına Oyulmuş Ana Tanrıça Kybele Kabartmasının Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "1,5 m",
-          "2,4 m",
-          "3,5 m",
-          "5,2 m",
-          "7,5 m",
-          "10,5 m",
-          "14,5 m",
-          "20 m",
-          "27 m",
-          "37 m",
-          "50 m",
-          "63 m"
+          "1.5",
+          "2.4",
+          "3.5",
+          "5.2",
+          "7.5",
+          "10.5",
+          "14.5",
+          "20.0",
+          "27.0",
+          "37.0",
+          "50.0",
+          "63.0"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 1
       }
     ],
     "fact": "Çorum Ortaköy'deki 12 km'lik İncesu Kanyonu'nun kayalık yamacında yaklaşık 3,5 metre yüksekliğinde anıtsal bir Kybele kabartması yer alır."
@@ -10388,39 +10994,43 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Kaya Kabartmasının Boyu (Fırtına Tanrısı Tarhundas)",
         "unit": "metre",
         "ranges": [
-          "2,0 m",
-          "3,0 m",
-          "4,2 m",
-          "5,8 m",
-          "8,0 m",
-          "11 m",
-          "15 m",
-          "20 m",
-          "27 m",
-          "36 m",
-          "48 m",
-          "60 m"
+          "2",
+          "3",
+          "4",
+          "6",
+          "8",
+          "11",
+          "15",
+          "20",
+          "27",
+          "36",
+          "48",
+          "60"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0,
+        "exactAnswer": "4,2 m"
       },
       {
         "label": "Anıtın Tuvana Kralı Warpalawas Tarafından Yaptırıldığı Dönem",
-        "unit": "MÖ",
+        "unit": "yüzyıl",
         "ranges": [
-          "MÖ 2500",
-          "MÖ 1800",
-          "MÖ 1250",
-          "MÖ 8. yy",
-          "MÖ 4. yy",
-          "MÖ 1. yy",
-          "MS 3. yy",
-          "MS 7. yy",
-          "MS 11. yy",
-          "MS 14. yy",
-          "MS 17. yy",
-          "MS 19. yy"
+          "-2500",
+          "-1800",
+          "-1250",
+          "-8",
+          "-4",
+          "-1",
+          "3",
+          "7",
+          "11",
+          "14",
+          "17",
+          "19"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Konya Ereğli'deki İvriz Kaya Anıtı MÖ 8. yüzyılda yapılmış olup 4,2 metre boyundaki bereket tanrısı kabartmasıyla ünlüdür."
@@ -10448,12 +11058,13 @@ window.GAME_QUESTIONS.turkey = [
           "430",
           "600",
           "820",
-          "1.100",
-          "1.480",
-          "1.980",
-          "2.650"
+          "1100",
+          "1480",
+          "1980",
+          "2650"
         ],
-        "answerIndex": 4
+        "answerIndex": 4,
+        "displayPrecision": 0
       },
       {
         "label": "Milli Park İlan Edildiği Yıl",
@@ -10472,7 +11083,9 @@ window.GAME_QUESTIONS.turkey = [
           "2021",
           "2024"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0,
+        "dateScale": true
       }
     ],
     "fact": "Kayseri Yeşilhisar'daki Sultan Sazlığı 2006'da milli park ilan edilmiş olup 301 kuş türüyle Afrika–Avrupa göç yolunun kritik durağıdır."
@@ -10492,39 +11105,41 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Kalenin İlk Temellerinin Urartu Dönemine Uzandığı Tahmini Rakım",
         "unit": "metre",
         "ranges": [
-          "900 m",
-          "1.350 m",
-          "1.910 m",
-          "2.550 m",
-          "3.300 m",
-          "4.150 m",
-          "5.100 m",
-          "6.200 m",
-          "7.450 m",
-          "8.850 m",
-          "10.400 m",
-          "11.950 m"
+          "900",
+          "1350",
+          "1910",
+          "2550",
+          "3300",
+          "4150",
+          "5100",
+          "6200",
+          "7450",
+          "8850",
+          "10400",
+          "11950"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Kalenin Üç Tarafını Çevreleyen Kanyon Uçurumunun Derinliği",
         "unit": "metre",
         "ranges": [
-          "95 m",
-          "150 m",
-          "225 m",
-          "330 m",
-          "470 m",
-          "660 m",
-          "910 m",
-          "1.250 m",
-          "1.700 m",
-          "2.300 m",
-          "2.900 m",
-          "3.500 m"
+          "95",
+          "150",
+          "225",
+          "330",
+          "470",
+          "660",
+          "910",
+          "1250",
+          "1700",
+          "2300",
+          "2900",
+          "3500"
         ],
-        "answerIndex": 1
+        "answerIndex": 1,
+        "displayPrecision": 0
       }
     ],
     "fact": "Ardahan Çıldır'da 1.910 metre rakımda sarp kayalıklar üzerine kurulan Şeytan Kalesi, üç yanından 150 metrelik uçurumlarla korunur."
@@ -10544,39 +11159,42 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Antik Dünyanın En Büyük Gymnasionlarından (Spor Okulu) Birinin Uzunluğu",
         "unit": "metre",
         "ranges": [
-          "105 m",
-          "175 m",
-          "267 m",
-          "380 m",
-          "530 m",
-          "730 m",
-          "1.000 m",
-          "1.350 m",
-          "1.820 m",
-          "2.450 m",
-          "3.300 m",
-          "4.150 m"
+          "105",
+          "175",
+          "267",
+          "380",
+          "530",
+          "730",
+          "1000",
+          "1350",
+          "1820",
+          "2450",
+          "3300",
+          "4150"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       },
       {
         "label": "Kentte Bulunan Tiyatro Seyirci Kapasitesi",
         "unit": "kişi",
         "ranges": [
-          "2.500",
-          "5.000",
-          "8.500",
-          "12.000-15.000",
-          "22.000",
-          "32.000",
-          "46.000",
-          "65.000",
-          "90.000",
-          "122.000",
-          "165.000",
-          "220.000"
+          "2500",
+          "5000",
+          "8500",
+          "13500",
+          "22000",
+          "32000",
+          "46000",
+          "65000",
+          "90000",
+          "122000",
+          "165000",
+          "220000"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "12.000-15.000"
       }
     ],
     "fact": "Muğla Yatağan'daki Stratonikeia, 267 metrelik dev antik gymnasionu ve gladyatör mezar taşlarıyla dünyanın en büyük mermer kentlerindendir."
@@ -10597,20 +11215,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Gölün Deniz Seviyesinden Yüksekliği",
         "unit": "metre",
         "ranges": [
-          "65 m",
-          "125 m",
-          "190 m",
-          "250 m",
-          "420 m",
-          "620 m",
-          "836 m",
-          "1.100 m",
-          "1.420 m",
-          "1.800 m",
-          "2.250 m",
-          "2.800 m"
+          "65",
+          "125",
+          "190",
+          "250",
+          "420",
+          "620",
+          "836",
+          "1100",
+          "1420",
+          "1800",
+          "2250",
+          "2800"
         ],
-        "answerIndex": 6
+        "answerIndex": 6,
+        "displayPrecision": 0
       },
       {
         "label": "Gölün Maksimum Yüzölçümü (Mevsime Göre Değişir)",
@@ -10619,17 +11238,19 @@ window.GAME_QUESTIONS.turkey = [
           "20",
           "45",
           "85",
-          "150-160",
+          "155",
           "250",
           "380",
           "560",
           "800",
-          "1.120",
-          "1.550",
-          "2.150",
-          "2.950"
+          "1120",
+          "1550",
+          "2150",
+          "2950"
         ],
-        "answerIndex": 3
+        "answerIndex": 3,
+        "displayPrecision": 0,
+        "exactAnswer": "150-160"
       }
     ],
     "fact": "Denizli ve Afyonkarahisar sınırındaki Acıgöl, Türkiye'nin doğal sodyum sülfat üretiminin neredeyse tamamını sağlar ve flamingolara ev sahipliği yapar."
@@ -10651,20 +11272,21 @@ window.GAME_QUESTIONS.turkey = [
         "label": "Tarihi Taş Köprünün Toplam Uzunluğu",
         "unit": "metre",
         "ranges": [
-          "4 m",
-          "7 m",
-          "10 m",
-          "14 m",
-          "17 m",
-          "20 m",
-          "38 m",
-          "55 m",
-          "72 m",
-          "98 m",
-          "132 m",
-          "178 m"
+          "4",
+          "7",
+          "10",
+          "14",
+          "17",
+          "20",
+          "38",
+          "55",
+          "72",
+          "98",
+          "132",
+          "178"
         ],
-        "answerIndex": 8
+        "answerIndex": 8,
+        "displayPrecision": 0
       },
       {
         "label": "Köprünün Taş Kemer (Göz) Sayısı",
@@ -10683,7 +11305,8 @@ window.GAME_QUESTIONS.turkey = [
           "72",
           "95"
         ],
-        "answerIndex": 2
+        "answerIndex": 2,
+        "displayPrecision": 0
       }
     ],
     "fact": "Kırklareli Babaeski'de Mimar Sinan'ın 1555'te yaptığı 6 gözlü ve 72 metre uzunluğundaki taş köprü 470 yılı aşkın süredir ayaktadır."
