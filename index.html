@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1120" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Meridyen" />
+  <title>Meridyen — Sıralı Coğrafya & Genel Kültür Tahmin Oyunu</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icons/favicon.svg" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="toast-message" class="toast-message"></div>
+  <div id="turn-spotlight" class="turn-spotlight hidden" aria-live="assertive" aria-atomic="true">
+    <span class="spotlight-eyebrow"></span>
+    <span class="spotlight-player">
+      <span class="spotlight-color-dot"></span>
+      <strong class="spotlight-player-name"></strong>
+    </span>
+    <span class="spotlight-message"></span>
+  </div>
+
+  <!-- 1. LOBİ & KURULUM EKRANI -->
+  <section id="lobby-screen" class="app-screen active">
+    <div class="lobby-container">
+      <div class="brand-header">
+        <span class="brand-badge">TÜRKİYE &amp; DÜNYA • 400 KART</span>
+        <h1>MERİDYEN</h1>
+        <p>Önce bölge, sonra sırayla iki sayısal tahmin — her soru tek tek açılır!</p>
+      </div>
+
+      <div class="setup-section">
+        <label>1. Harita Modu Seçin</label>
+        <div class="mode-grid">
+          <button type="button" class="mode-card active" data-mode="turkey">
+            <h3>Türkiye Haritası Modu</h3>
+            <p>81 İl + 4 Deniz + 10 Ana Göl ve Türkiye genel kültür soruları</p>
+          </button>
+          <button type="button" class="mode-card" data-mode="world">
+            <h3>Dünya Haritası Modu</h3>
+            <p>41 Coğrafi Bölge + 7 Okyanus/Deniz ve dünya keşif soruları</p>
+          </button>
+        </div>
+      </div>
+
+      <div class="setup-section settings-row">
+        <div>
+          <label for="player-count">2. Oyuncu Sayısı (2–6)</label>
+          <select id="player-count">
+            <option value="2" selected>2 Oyuncu</option>
+            <option value="3">3 Oyuncu</option>
+            <option value="4">4 Oyuncu</option>
+            <option value="5">5 Oyuncu</option>
+            <option value="6">6 Oyuncu</option>
+          </select>
+        </div>
+        <div>
+          <label for="round-count">3. Tur Sayısı</label>
+          <select id="round-count">
+            <option value="5">5 Tur (Kısa)</option>
+            <option value="10" selected>10 Tur (Standart)</option>
+            <option value="15">15 Tur</option>
+            <option value="20">20 Tur</option>
+            <option value="30">30 Tur</option>
+            <option value="all">Maraton (Tüm Deste)</option>
+          </select>
+          <small class="setting-help">Tur sayısı desteyi aşarsa seçilen renk sırası yeniden karıştırılır.</small>
+        </div>
+        <div>
+          <label for="turn-duration">4. Hamle Süresi</label>
+          <select id="turn-duration">
+            <option value="0">Kapalı (Süresiz)</option>
+            <option value="15">15 Saniye</option>
+            <option value="20" selected>20 Saniye</option>
+            <option value="30">30 Saniye</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="setup-section">
+        <label>5. Oyuncu İsimleri</label>
+        <div id="players-setup-list" class="players-setup-list"></div>
+      </div>
+
+      <div class="setup-section settings-row settings-grid">
+        <div class="difficulty-setting">
+          <label>6. Başlangıç Zorluğu</label>
+          <div class="difficulty-options" role="group" aria-label="Başlangıç zorluğu">
+            <button type="button" class="difficulty-choice is-selected" data-difficulty="green" aria-pressed="true">Yeşil<span>Kolay</span></button>
+            <button type="button" class="difficulty-choice" data-difficulty="yellow" aria-pressed="false">Sarı<span>Orta</span></button>
+            <button type="button" class="difficulty-choice" data-difficulty="blue" aria-pressed="false">Mavi<span>Zor</span></button>
+            <button type="button" class="difficulty-choice" data-difficulty="red" aria-pressed="false">Kırmızı<span>Uzman</span></button>
+          </div>
+        </div>
+        <div class="progression-setting">
+          <label for="color-progression">7. Renk İlerlemesi</label>
+          <label class="progression-toggle">
+            <input id="color-progression" type="checkbox" checked />
+            <span>Sonraki renge geç</span>
+          </label>
+          <small>Açıkken seçilen renkten başlayıp üst zorluklara ilerler.</small>
+        </div>
+      </div>
+
+      <button type="button" id="start-game-btn" class="btn-primary">Oyunu Başlat</button>
+      <div id="pwa-install-controls" class="pwa-install-controls" hidden>
+        <button type="button" id="install-app-btn" class="pwa-install-btn" hidden>Uygulamayı Yükle</button>
+        <p id="ios-install-hint" class="ios-install-hint" hidden>iPhone'da: Paylaş → Ana Ekrana Ekle</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ANA OYUN MASASI -->
+  <section id="game-screen" class="app-screen">
+    <header class="top-hud">
+      <div class="hud-left">
+        <span id="round-indicator" class="round-badge">Tur 1 / 10</span>
+        <div id="active-player-banner" class="active-player-banner"></div>
+      </div>
+      <div class="hud-right">
+        <div id="mini-scoreboard" class="mini-scoreboard"></div>
+        <div class="hud-actions">
+          <button type="button" id="toggle-sound-btn" class="btn-secondary" aria-pressed="false">Ses Açık</button>
+          <button type="button" id="open-rules-btn" class="btn-secondary">Kurallar</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- KONU BAŞLIĞI VE 3 AŞAMALI SIRALI İLERLEME ÇUBUĞU -->
+    <div class="question-banner">
+      <div class="active-question-card" id="active-question-card" data-difficulty="green">
+        <div class="question-card-art" id="question-card-art">
+          <div class="card-art-fallback" id="card-art-fallback" aria-hidden="true">
+            <svg viewBox="0 0 180 120" role="presentation">
+              <path class="art-contour" d="M-8 30C20 8 48 52 76 27S126 5 188 28M-10 55C20 33 49 75 82 51s60-20 108 1M-8 82c35-30 65 17 95-5s60-22 101 0" />
+              <path class="art-route" d="M28 91 56 65l28 12 28-36 37 18" />
+              <circle class="art-marker" cx="112" cy="41" r="5" />
+              <path class="art-compass" d="m151 82 7-21 7 21-7-5z" />
+            </svg>
+          </div>
+          <button type="button" id="card-image-preview" class="card-image-preview" aria-label="Kart görselini büyüt" hidden>
+            <img id="card-image" alt="" hidden />
+          </button>
+          <span id="card-difficulty-badge" class="card-difficulty-badge">Yeşil • Kolay</span>
+        </div>
+        <div class="question-card-content">
+          <div class="q-top-row">
+            <div class="q-meta">
+              <span id="card-category" class="q-category">Kategori</span>
+              <h2 id="card-title">Konu Başlığı</h2>
+            </div>
+            <div class="stage-stepper" id="stage-stepper">
+              <div class="stage-pill active" data-stage="0">
+                <span class="stage-num">1</span>
+                <span class="stage-label">Bölge</span>
+              </div>
+              <span class="stage-arrow">›</span>
+              <div class="stage-pill locked" data-stage="1">
+                <span class="stage-num">2</span>
+                <span class="stage-label">1. Sayısal</span>
+              </div>
+              <span class="stage-arrow">›</span>
+              <div class="stage-pill locked" data-stage="2">
+                <span class="stage-num">3</span>
+                <span class="stage-label">2. Sayısal</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="active-question-strip">
+            <span id="active-stage-badge" class="stage-badge">SORU 1 / 3 • BÖLGE TAHMİNİ</span>
+            <p id="active-question-text" class="active-question-text">Aktif soru burada görünecek.</p>
+            <div id="turn-timer" class="turn-timer hidden" role="timer" aria-live="polite">
+              <span class="turn-timer-readout"><span id="turn-timer-value">20</span> sn</span>
+              <span class="turn-timer-track"><span id="turn-timer-progress" class="turn-timer-progress"></span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TEK SORU ODAKLI ÇALIŞMA ALANI (Aşamaya göre sadece aktif alan görünür; tur sonu incelemede ikisi de açılır) -->
+    <main id="board-workspace" class="board-workspace stage-mode-map">
+      <!-- AŞAMA 1: ETKİLEŞİMLİ HARİTA -->
+      <div id="map-panel" class="map-panel">
+        <div class="map-toolbar">
+          <div class="map-search-box">
+            <input type="text" id="region-search-input" placeholder="İl, göl veya deniz ara..." autocomplete="off" />
+            <div id="region-search-results" class="search-results-dropdown hidden"></div>
+          </div>
+          <div class="zoom-controls">
+            <button type="button" id="zoom-in-btn" title="Yakınlaştır">+</button>
+            <button type="button" id="zoom-out-btn" title="Uzaklaştır">−</button>
+            <button type="button" id="zoom-reset-btn" title="Sıfırla">Sıfırla</button>
+          </div>
+        </div>
+
+        <div id="map-viewport-wrapper" class="map-viewport-wrapper">
+          <svg id="game-map-svg" xmlns="http://www.w3.org/2000/svg"></svg>
+        </div>
+        <div class="map-legend-hint">Yakınlaştırmak için fare tekerleği veya çift parmak kullanın</div>
+      </div>
+
+      <!-- AŞAMA 2 & 3: TEKİL AKTİF SAYISAL ÇUBUK PANELİ -->
+      <div id="bars-container" class="bars-panel"></div>
+    </main>
+
+    <!-- ALT AKSİYON ÇUBUĞU -->
+    <footer class="action-dock" id="play-action-dock">
+      <div id="pending-selection-label" class="dock-info">Haritadan bir bölge seçin</div>
+      <div class="dock-buttons">
+        <button type="button" id="pass-turn-btn" class="btn-secondary">Pas Geç</button>
+        <button type="button" id="confirm-move-btn" class="btn-primary" disabled>Pulu Bırak</button>
+      </div>
+    </footer>
+
+    <!-- TUR SONU TAHTA İNCELEME ÇUBUĞU -->
+    <footer class="action-dock hidden" id="review-action-dock">
+      <div class="dock-info"><strong>Tur Sonu İnceleme:</strong> Yeşil (+7 Tam İsabet) • Sarı (+3 Komşu)</div>
+      <div class="dock-buttons">
+        <button type="button" id="reopen-summary-btn" class="btn-secondary">Puan Özetine Dön</button>
+        <button type="button" id="review-next-round-btn" class="btn-primary">Sonraki Tura Geç</button>
+      </div>
+    </footer>
+  </section>
+
+  <!-- 3. TUR SONU & PUANLAMA OVERLAY -->
+  <div id="round-summary-overlay" class="overlay-backdrop hidden">
+    <div class="modal-card">
+      <h3 id="summary-title">Tur Sonucu</h3>
+      <div id="summary-answers"></div>
+      <div id="summary-scores" class="summary-scores"></div>
+      <div class="modal-footer-actions">
+        <button type="button" id="inspect-board-btn" class="btn-secondary">Tahtayı İncele</button>
+        <button type="button" id="next-round-btn" class="btn-primary">Sonraki Tura Geç</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- KURALLAR MODALI -->
+  <div id="rules-modal" class="overlay-backdrop hidden">
+    <div class="modal-card">
+      <h3>Nasıl Oynanır? (Sıralı 3 Soru Akışı)</h3>
+      <div class="answer-box">
+        <div><strong>1. Her Turda 3 Sıralı Aşama:</strong> Önce <strong>Bölge Sorusu</strong> açılır ve tüm oyuncular sırayla haritada tahminini yapar. Ardından <strong>1. Sayısal Soru</strong>, sonrasında <strong>2. Sayısal Soru</strong> tek tek açılır.</div>
+        <div><strong>2. Her Soruda 1 Hamle veya Pas:</strong> Sırası gelen oyuncu o soruda boş bir yere 1 pul bırakır veya pulunu korumak için <em>Pas Geçer</em>.</div>
+        <div><strong>3. Puanlama (+7 / +3):</strong> 3. soru tamamlandığında tüm cevaplar açıklanır. Doğru yer/aralık <strong>+7 puan</strong>, doğrudan komşu bölge veya bir sağ/sol kutucuk <strong>+3 puan</strong> kazandırır.</div>
+        <div><strong>4. Üç Pul Kuralı:</strong> Her oyuncu her kartın başında taze 3 pul alır; Bölge, 1. Sayısal ve 2. Sayısal sorularının her birinde en fazla 1 pul kullanır. Pas geçilen veya puan getirmeyen pullar geri gelmez; yeni kartta herkes yeniden 3 pul alır.</div>
+      </div>
+      <button type="button" id="close-rules-btn" class="btn-primary">Anladım</button>
+    </div>
+  </div>
+
+  <dialog id="card-image-lightbox" class="card-image-lightbox" aria-label="Soru kartı görseli">
+    <form method="dialog">
+      <button type="submit" class="card-image-lightbox-close" aria-label="Kapat">×</button>
+      <img id="card-image-lightbox-image" alt="" />
+      <div class="card-image-lightbox-caption">
+        <span id="card-image-lightbox-credit"></span>
+        <a id="card-image-lightbox-source" target="_blank" rel="noopener noreferrer">Kaynak ve lisans</a>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- 4. OYUN SONU PODYUMU -->
+  <section id="gameover-screen" class="app-screen">
+    <div class="lobby-container">
+      <div class="brand-header">
+        <span class="brand-badge">OYUN TAMAMLANDI</span>
+        <h1>Final Sıralaması</h1>
+      </div>
+      <div id="final-podium-list" class="podium-list"></div>
+      <div class="settings-row">
+        <button type="button" id="back-to-lobby-btn" class="btn-secondary">Lobiye Dön</button>
+        <button type="button" id="play-again-btn" class="btn-primary">Aynı Ayarlarla Tekrar Oyna</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sıfır kurulum veri ve motor dosyaları -->
+  <script src="./data/turkey-map.js"></script>
+  <script src="./data/world-map.js"></script>
+  <script src="./data/questions-turkey.js"></script>
+  <script src="./data/questions-world.js"></script>
+  <script src="./js/map-engine.js"></script>
+  <script src="./js/sound.js"></script>
+  <script src="./js/game.js"></script>
+  <script>
+    (() => {
+      const preview = document.getElementById("card-image-preview");
+      const image = document.getElementById("card-image");
+      const lightbox = document.getElementById("card-image-lightbox");
+      const lightboxImage = document.getElementById("card-image-lightbox-image");
+      const lightboxCredit = document.getElementById("card-image-lightbox-credit");
+      const lightboxSource = document.getElementById("card-image-lightbox-source");
+
+      image.addEventListener("load", () => {
+        preview.hidden = false;
+      });
+      image.addEventListener("error", () => {
+        preview.hidden = true;
+      });
+      new MutationObserver(() => {
+        if (image.hidden || !image.getAttribute("src")) preview.hidden = true;
+      }).observe(image, { attributes: true, attributeFilter: ["hidden", "src"] });
+      preview.addEventListener("click", () => {
+        if (image.currentSrc) {
+          lightboxImage.src = image.currentSrc;
+          lightboxImage.alt = image.alt;
+          const cards = Object.values(window.GAME_QUESTIONS || {}).flat();
+          const card = cards.find(item => item.id === image.dataset.cardId);
+          lightboxCredit.textContent = card && card.imageCredit ? card.imageCredit : "";
+          lightboxSource.hidden = !(card && card.imageSource);
+          if (card && card.imageSource) lightboxSource.href = card.imageSource;
+          lightbox.showModal();
+        }
+      });
+      lightbox.addEventListener("click", event => {
+        if (event.target === lightbox) lightbox.close();
+      });
+    })();
+  </script>
+</body>
+</html>
