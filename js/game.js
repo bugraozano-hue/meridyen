@@ -750,6 +750,11 @@ class MeridyenGame {
     document.getElementById("card-image").removeAttribute("src");
     document.getElementById("card-image-preview").hidden = true;
     document.getElementById("card-art-fallback").hidden = false;
+    const gameScreen = document.getElementById("game-screen");
+    gameScreen.classList.remove("is-numeric-stage", "is-my-turn", "is-waiting-turn");
+    gameScreen.style.removeProperty("--active-player-color");
+    document.getElementById("active-player-banner").classList.remove("is-my-turn", "is-waiting-turn");
+    document.getElementById("play-action-dock").classList.remove("has-selection");
     document.getElementById("board-workspace").className = "board-workspace stage-mode-map";
     document.querySelector(".question-banner").classList.remove("is-numeric-card");
     document.getElementById("region-search-input").value = "";
@@ -1376,10 +1381,13 @@ class MeridyenGame {
 
   _renderStageLayout() {
     const workspace = document.getElementById("board-workspace");
+    const gameScreen = document.getElementById("game-screen");
     const questionBanner = document.querySelector(".question-banner");
     const badgeEl = document.getElementById("active-stage-badge");
     const qTextEl = document.getElementById("active-question-text");
-    questionBanner.classList.toggle("is-numeric-card", !this.roundResolved && this.stageIndex > 0);
+    const isNumericStage = !this.roundResolved && this.stageIndex > 0;
+    questionBanner.classList.toggle("is-numeric-card", isNumericStage);
+    gameScreen.classList.toggle("is-numeric-stage", isNumericStage);
 
     // Stepper pill durumlarını güncelle
     document.querySelectorAll("#stage-stepper .stage-pill").forEach(pill => {
@@ -1753,19 +1761,25 @@ class MeridyenGame {
 
   _showTurnSpotlight(player, isFirstTurn) {
     const spotlight = document.getElementById("turn-spotlight");
-    const multipleHumans = this.players.filter(item => !item.isBot).length > 1;
-    const eyebrow = isFirstTurn
-      ? `SORU ${this.stageIndex + 1}/3 • İLK CEVAP`
-      : `SORU ${this.stageIndex + 1}/3 • SIRA DEĞİŞTİ`;
+    const isOnlineLocalTurn = this.onlineMatch && this._isLocalOnlinePlayerTurn();
+    const isYourTurn = !player.isBot && (!this.onlineMatch || isOnlineLocalTurn);
+    const eyebrow = isOnlineLocalTurn
+      ? "SENİN SIRAN!"
+      : player.isBot
+        ? `SORU ${this.stageIndex + 1}/3 • BOT HAMLESİ`
+        : isFirstTurn
+          ? `SORU ${this.stageIndex + 1}/3 • İLK CEVAP`
+          : `SORU ${this.stageIndex + 1}/3 • SIRA DEĞİŞTİ`;
     const message = player.isBot
       ? "Akıllı bot düşünüyor…"
-      : this.onlineMatch && !this._isLocalOnlinePlayerTurn()
-        ? "Sıra bu oyuncuda — hamlesi bekleniyor."
-      : multipleHumans
-        ? "Sıran hazır — başlayabilirsin."
-        : "Tahminini yap veya pas geç.";
+      : this.onlineMatch && !isOnlineLocalTurn
+        ? "Hamle bekleniyor..."
+        : this.stageIndex === 0
+          ? "Haritadan bölge seç veya pas geç!"
+          : "Cetvelden bir değer seç veya pas geç!";
 
     spotlight.style.setProperty("--spotlight-color", player.color);
+    spotlight.classList.toggle("is-your-turn", isYourTurn);
     spotlight.querySelector(".spotlight-eyebrow").textContent = eyebrow;
     spotlight.querySelector(".spotlight-player-name").textContent = player.name;
     spotlight.querySelector(".spotlight-message").textContent = message;
@@ -1777,7 +1791,7 @@ class MeridyenGame {
     const sequence = ++this.spotlightSequence;
     this._scheduleTimeout(() => {
       if (sequence === this.spotlightSequence) this._hideTurnSpotlight();
-    }, multipleHumans && !player.isBot ? 1200 : 900);
+    }, player.isBot ? 900 : 1200);
   }
 
   _hideTurnSpotlight() {
@@ -1960,16 +1974,46 @@ class MeridyenGame {
   }
 
   _updateHUD() {
+    const gameScreen = document.getElementById("game-screen");
     const active = this.players[this.activePlayerIndex];
     const banner = document.getElementById("active-player-banner");
-    if (this.roundResolved) {
+    const isMyTurn = !this.roundResolved && Boolean(active) &&
+      (this.onlineMatch ? this._isLocalOnlinePlayerTurn() : !active.isBot);
+    const isWaitingTurn = !this.roundResolved && Boolean(active) && !isMyTurn;
+
+    if (!this.roundResolved && active) {
+      gameScreen.style.setProperty("--active-player-color", active.color);
+    } else {
+      gameScreen.style.removeProperty("--active-player-color");
+    }
+    gameScreen.classList.toggle("is-my-turn", isMyTurn);
+    gameScreen.classList.toggle("is-waiting-turn", isWaitingTurn);
+    banner.classList.toggle("is-my-turn", isMyTurn);
+    banner.classList.toggle("is-waiting-turn", isWaitingTurn);
+
+    if (this.roundResolved || !active) {
       banner.innerHTML = `<span><strong>Tur Değerlendirildi</strong></span>`;
+    } else if (this.onlineMatch && isMyTurn) {
+      banner.innerHTML = `
+        <span class="color-dot active-player-dot" style="background:${active.color}"></span>
+        <span class="turn-state-pill is-your-turn">SENİN SIRAN!</span>
+        <strong class="active-player-name" title="${escapeHTML(active.name)}">${escapeHTML(active.name)}</strong>
+        <span class="token-pill"><strong>${active.tokensInHand}</strong> pul</span>
+      `;
+    } else if (this.onlineMatch) {
+      banner.innerHTML = `
+        <span class="color-dot active-player-dot" style="background:${active.color}"></span>
+        <span class="turn-state-pill is-waiting">Sıra:</span>
+        <strong class="active-player-name" title="${escapeHTML(active.name)}">${escapeHTML(active.name)}</strong>
+        <span class="turn-wait-tag">(Bekleniyor...)</span>
+        <span class="token-pill"><strong>${active.tokensInHand}</strong> pul</span>
+      `;
     } else {
       banner.innerHTML = `
-        <span class="color-dot" style="background:${active.color}"></span>
-        <span>Sıra:</span>
+        <span class="color-dot active-player-dot" style="background:${active.color}"></span>
+        <span class="turn-state-pill">SIRA:</span>
         <strong class="active-player-name" title="${escapeHTML(active.name)}">${escapeHTML(active.name)}</strong>
-        <span class="token-pill">Kalan: <strong>${active.tokensInHand}</strong> pul</span>
+        <span class="token-pill"><strong>${active.tokensInHand}</strong> pul</span>
       `;
     }
 
@@ -1980,7 +2024,7 @@ class MeridyenGame {
     scoreboard.innerHTML = `
       <span class="scoreboard-heading">PUAN SIRALAMASI</span>
       ${rankedPlayers.map((p, rank) => `
-      <div class="mini-score-chip ${p.id === active?.id && !this.roundResolved ? "is-active" : ""} ${this.actedInCurrentStage.has(p.id) && !this.roundResolved ? "is-done" : ""}">
+      <div class="mini-score-chip ${p.id === active?.id && !this.roundResolved ? "is-active" : ""} ${this.actedInCurrentStage.has(p.id) && !this.roundResolved ? "is-done" : ""}" style="--chip-color:${p.color}">
         <span class="score-rank">${rank + 1}.</span>
         <span class="color-dot" style="background:${p.color}"></span>
         <span class="score-player-name" title="${escapeHTML(p.name)}">${escapeHTML(p.name)}</span>
@@ -2108,21 +2152,48 @@ class MeridyenGame {
     this.turnTimerLastSecond = null;
     this.turnTimerArmed = false;
     const timer = document.getElementById("turn-timer");
+    const cardBar = document.getElementById("card-timer-bar");
+    const cardBarFill = document.getElementById("card-timer-bar-fill");
+    const questionCard = document.getElementById("active-question-card");
     timer.classList.add("hidden");
-    timer.classList.remove("is-warning", "is-danger");
+    timer.classList.remove("is-warning", "is-danger", "is-timer-warning", "is-timer-critical");
     document.getElementById("turn-timer-progress").style.transform = "scaleX(0)";
+    if (cardBar) {
+      cardBar.classList.add("hidden");
+      cardBar.classList.remove("is-timer-warning", "is-timer-critical");
+    }
+    if (cardBarFill) cardBarFill.style.transform = "scaleX(0)";
+    if (questionCard) questionCard.classList.remove("is-timer-warning", "is-timer-critical");
   }
 
   _updateTurnTimerDisplay(remainingMs) {
     const timer = document.getElementById("turn-timer");
+    const cardBar = document.getElementById("card-timer-bar");
+    const cardBarFill = document.getElementById("card-timer-bar-fill");
+    const questionCard = document.getElementById("active-question-card");
     const seconds = Math.max(0, Math.ceil(remainingMs / 1000));
-    const progress = Math.max(0, remainingMs / (this.turnDurationSeconds * 1000));
+    const progress = Math.max(0, Math.min(1, remainingMs / (this.turnDurationSeconds * 1000)));
+    const isWarning = seconds <= 5 && seconds > 3;
+    const isCritical = seconds <= 3;
 
     timer.classList.remove("hidden");
-    timer.classList.toggle("is-warning", seconds <= 10 && seconds > 5);
-    timer.classList.toggle("is-danger", seconds <= 5);
+    timer.classList.toggle("is-warning", isWarning);
+    timer.classList.toggle("is-danger", isCritical);
+    timer.classList.toggle("is-timer-warning", isWarning);
+    timer.classList.toggle("is-timer-critical", isCritical);
     document.getElementById("turn-timer-value").textContent = String(seconds);
     document.getElementById("turn-timer-progress").style.transform = `scaleX(${progress})`;
+
+    if (cardBar) {
+      cardBar.classList.remove("hidden");
+      cardBar.classList.toggle("is-timer-warning", isWarning);
+      cardBar.classList.toggle("is-timer-critical", isCritical);
+    }
+    if (cardBarFill) cardBarFill.style.transform = `scaleX(${progress})`;
+    if (questionCard) {
+      questionCard.classList.toggle("is-timer-warning", isWarning);
+      questionCard.classList.toggle("is-timer-critical", isCritical);
+    }
 
     if (seconds !== this.turnTimerLastSecond) {
       if (seconds > 0 && seconds <= 5) window.SoundFX.tickWarning();
@@ -2215,11 +2286,13 @@ class MeridyenGame {
 
   _updateActionDock() {
     const active = this.players[this.activePlayerIndex];
+    const playDock = document.getElementById("play-action-dock");
     const previewLabel = document.getElementById("pending-selection-label");
     const confirmBtn = document.getElementById("confirm-move-btn");
     const passBtn = document.getElementById("pass-turn-btn");
 
     this._syncInteractionLocks();
+    playDock.classList.toggle("has-selection", Boolean(this.pendingMove && !this.roundResolved));
     if (this.roundResolved) {
       previewLabel.textContent = "Tur tamamlandı";
       confirmBtn.disabled = true;
@@ -2237,7 +2310,9 @@ class MeridyenGame {
     }
 
     if (this.isInputLocked) {
-      previewLabel.textContent = "Sıra geçişi — kısa süre bekleyin";
+      previewLabel.textContent = this.onlineMatch && !this._isLocalOnlinePlayerTurn()
+        ? `Sıra: ${active.name} — hamle bekleniyor...`
+        : "Sıra geçişi — kısa süre bekleyin";
       confirmBtn.disabled = true;
       passBtn.disabled = true;
       return;
@@ -2245,7 +2320,7 @@ class MeridyenGame {
 
     passBtn.disabled = false;
     if (this.pendingMove) {
-      previewLabel.innerHTML = `Seçilen: <strong>${this.pendingMove.label}</strong>`;
+      previewLabel.innerHTML = `Seçilen: <strong>${escapeHTML(this.pendingMove.label)}</strong>`;
       confirmBtn.disabled = false;
     } else {
       previewLabel.textContent =
