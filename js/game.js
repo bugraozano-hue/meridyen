@@ -101,13 +101,29 @@ function getRulerPrecision(bar) {
     .sort((left, right) => right[1] - left[1] || left[0] - right[0])[0]?.[0] || 0;
 }
 
-function isYearRuler(bar) {
-  const unitKey = String(bar.unit || "").trim().toLocaleLowerCase("tr-TR");
-  const isCentury = unitKey === "yüzyıl" || unitKey === "yy";
-  return unitKey === "yıl" || unitKey === "yil" ||
-    unitKey === "mö" || unitKey === "ms" ||
-    (!isCentury && (bar.dateScale === true ||
-      bar.ranges.some(value => /(?:^|\s)(?:MÖ|MS)(?=\s|$)/i.test(String(value)))));
+function normalizeQuestionText(value) {
+  return String(value)
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/\u0131/g, "i")
+    .toLowerCase();
+}
+
+function isCalendarYearQuestion(bar, questionTitle = "") {
+  const unitKey = normalizeQuestionText(bar.unit || "").trim();
+  const isCentury = unitKey === "yuzyil" || unitKey === "yy";
+  if (isCentury) return false;
+
+  const description = normalizeQuestionText(`${questionTitle} ${bar.label || ""}`);
+  const isDurationQuestion =
+    /(?:^|[^a-z0-9])(?:omur\w*|omr\w*|yas(?:i|inda|indaki|ina|inin|lari|lar)?|sure(?:si|sini|leri|lerin|since)?|surdu\w*|kac\s+yil|yilda\s+bir|dongu\w*|aralig\w*)(?=$|[^a-z0-9])/
+      .test(description);
+  if (isDurationQuestion) return false;
+
+  const isYearUnit = unitKey === "yil" || unitKey === "mo" || unitKey === "ms";
+  const hasEraValue = bar.ranges.some(value =>
+    /(?:^|\s)(?:MÖ|MS)(?=\s|$)/i.test(String(value)));
+  return isYearUnit || bar.dateScale === true || hasEraValue;
 }
 
 function getYearValues(bar) {
@@ -133,16 +149,17 @@ function getDisplayYearValue(bar, numericValue) {
   return yearValues.some(value => value < 0) ? -1 : 1;
 }
 
-function formatRulerValue(bar, value) {
+function formatRulerValue(bar, value, questionTitle = "") {
   const numericValue = parseRulerNumber(value);
   const precision = getRulerPrecision(bar);
   const rawUnit = String(bar.unit || "").trim();
   const unitKey = rawUnit.toLocaleLowerCase("tr-TR");
   const isCentury = unitKey === "yüzyıl" || unitKey === "yy";
-  const isYear = isYearRuler(bar);
-  const isDateScale = bar.dateScale === true || isCentury || unitKey === "mö" || unitKey === "ms";
+  const isCalendarYear = isCalendarYearQuestion(bar, questionTitle);
+  const isDateScale = isCentury || isCalendarYear &&
+    (bar.dateScale === true || unitKey === "mö" || unitKey === "ms");
 
-  if (isYear) {
+  if (isCalendarYear) {
     const yearValues = getYearValues(bar);
     const showEra = yearValues.some(year => year < 0) ||
       Math.min(...yearValues) < 1000;
@@ -187,11 +204,11 @@ function formatRulerValue(bar, value) {
   return `${formattedNumber} ${displayUnit}`;
 }
 
-function formatExactAnswer(bar, exactAnswer) {
+function formatExactAnswer(bar, exactAnswer, questionTitle = "") {
   const answer = String(exactAnswer);
-  if (!isYearRuler(bar)) return answer;
+  if (!isCalendarYearQuestion(bar, questionTitle)) return answer;
   return answer.replace(/\b(?:MÖ|MS)?\s*\d[\d.,]*/gi, value =>
-    formatRulerValue(bar, value.trim()));
+    formatRulerValue(bar, value.trim(), questionTitle));
 }
 
 function assignPlayerInitials(players) {
@@ -1112,7 +1129,7 @@ class MeridyenGame {
           type: "bar",
           barIndex: action.barIndex,
           rangeIndex: action.rangeIndex,
-          label: `${bar.label}: ${formatRulerValue(bar, bar.ranges[action.rangeIndex])}`
+          label: `${bar.label}: ${formatRulerValue(bar, bar.ranges[action.rangeIndex], this.currentCard.title)}`
         };
         this.confirmPendingMove();
       } else if (action.type === "pass") {
@@ -1435,7 +1452,7 @@ class MeridyenGame {
       const cellsWrapper = card.querySelector(".bar-cells");
       bar.ranges.forEach((rangeLabel, rangeIdx) => {
         const cell = document.createElement("button");
-        const displayLabel = formatRulerValue(bar, rangeLabel);
+        const displayLabel = formatRulerValue(bar, rangeLabel, this.currentCard.title);
         cell.type = "button";
         cell.className = "bar-cell";
         cell.disabled = showAllForReview;
@@ -1724,7 +1741,7 @@ class MeridyenGame {
           this.actedInCurrentStage.add(player.id);
           window.SoundFX.placeToken();
           this._renderBars(false);
-          this._showToast(`${player.name}: ${formatRulerValue(bar, bar.ranges[chosenRange])}`);
+          this._showToast(`${player.name}: ${formatRulerValue(bar, bar.ranges[chosenRange], this.currentCard.title)}`);
           this._nextTurnInStage();
           return;
         }
@@ -1876,9 +1893,9 @@ class MeridyenGame {
       <div class="answer-box">
         <div><strong>1. Bölge Cevabı:</strong> <span class="badge-green">${correctNames}</span></div>
         ${this.currentCard.bars.map((b, i) => {
-          const answer = formatRulerValue(b, b.ranges[b.answerIndex]);
+          const answer = formatRulerValue(b, b.ranges[b.answerIndex], this.currentCard.title);
           const exactAnswer = b.exactAnswer
-            ? `<small>Asıl bilgi: ${escapeHTML(formatExactAnswer(b, b.exactAnswer))}</small>`
+            ? `<small>Asıl bilgi: ${escapeHTML(formatExactAnswer(b, b.exactAnswer, this.currentCard.title))}</small>`
             : "";
           return `
             <div><strong>${i + 2}. ${escapeHTML(b.label)}:</strong> <span class="badge-green">${escapeHTML(answer)}</span> ${exactAnswer}</div>
