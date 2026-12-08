@@ -101,13 +101,61 @@ function getRulerPrecision(bar) {
     .sort((left, right) => right[1] - left[1] || left[0] - right[0])[0]?.[0] || 0;
 }
 
+function isYearRuler(bar) {
+  const unitKey = String(bar.unit || "").trim().toLocaleLowerCase("tr-TR");
+  const isCentury = unitKey === "yüzyıl" || unitKey === "yy";
+  return unitKey === "yıl" || unitKey === "yil" ||
+    unitKey === "mö" || unitKey === "ms" ||
+    (!isCentury && (bar.dateScale === true ||
+      bar.ranges.some(value => /(?:^|\s)(?:MÖ|MS)(?=\s|$)/i.test(String(value)))));
+}
+
+function getYearValues(bar) {
+  const unitKey = String(bar.unit || "").trim().toLocaleLowerCase("tr-TR");
+  return bar.ranges.map(value => {
+    const parsed = parseRulerNumber(value);
+    return unitKey === "mö" ? -Math.abs(parsed) : parsed;
+  });
+}
+
+function getDisplayYearValue(bar, numericValue) {
+  if (numericValue !== 0) return numericValue;
+  const yearValues = getYearValues(bar);
+  const zeroIndex = yearValues.findIndex(value => value === 0);
+  if (zeroIndex >= 0) {
+    for (let distance = 1; distance < yearValues.length; distance += 1) {
+      const before = yearValues[zeroIndex - distance];
+      const after = yearValues[zeroIndex + distance];
+      if (before !== undefined && before !== 0) return Math.sign(before);
+      if (after !== undefined && after !== 0) return Math.sign(after);
+    }
+  }
+  return yearValues.some(value => value < 0) ? -1 : 1;
+}
+
 function formatRulerValue(bar, value) {
   const numericValue = parseRulerNumber(value);
   const precision = getRulerPrecision(bar);
   const rawUnit = String(bar.unit || "").trim();
   const unitKey = rawUnit.toLocaleLowerCase("tr-TR");
   const isCentury = unitKey === "yüzyıl" || unitKey === "yy";
+  const isYear = isYearRuler(bar);
   const isDateScale = bar.dateScale === true || isCentury || unitKey === "mö" || unitKey === "ms";
+
+  if (isYear) {
+    const yearValues = getYearValues(bar);
+    const showEra = yearValues.some(year => year < 0) ||
+      Math.min(...yearValues) < 1000;
+    const displayValue = getDisplayYearValue(bar, numericValue);
+    const formattedYear = new Intl.NumberFormat("tr-TR", {
+      useGrouping: false,
+      minimumFractionDigits: precision,
+      maximumFractionDigits: precision
+    }).format(Math.abs(displayValue));
+    if (displayValue < 0 || unitKey === "mö") return `MÖ ${formattedYear}`;
+    return showEra ? `MS ${formattedYear}` : formattedYear;
+  }
+
   const formattedNumber = new Intl.NumberFormat("tr-TR", {
     minimumFractionDigits: precision,
     maximumFractionDigits: precision
@@ -137,6 +185,13 @@ function formatRulerValue(bar, value) {
     return `${formattedNumber}${displayUnit}`;
   }
   return `${formattedNumber} ${displayUnit}`;
+}
+
+function formatExactAnswer(bar, exactAnswer) {
+  const answer = String(exactAnswer);
+  if (!isYearRuler(bar)) return answer;
+  return answer.replace(/\b(?:MÖ|MS)?\s*\d[\d.,]*/gi, value =>
+    formatRulerValue(bar, value.trim()));
 }
 
 function assignPlayerInitials(players) {
@@ -1342,7 +1397,7 @@ class MeridyenGame {
       const bar = this.currentCard.bars[barIdx];
       workspace.className = "board-workspace stage-mode-bar";
       badgeEl.textContent = `SORU ${this.stageIndex + 1} / 3 • ${barIdx + 1}. SAYISAL TAHMİN`;
-      qTextEl.textContent = `${bar.label} (${bar.unit}) nedir? Doğru aralığı tahmin edin.`;
+      qTextEl.textContent = `${bar.label} (${bar.unit}) nedir? Doğru değeri tahmin edin.`;
       this._renderBars(false);
     }
 
@@ -1823,7 +1878,7 @@ class MeridyenGame {
         ${this.currentCard.bars.map((b, i) => {
           const answer = formatRulerValue(b, b.ranges[b.answerIndex]);
           const exactAnswer = b.exactAnswer
-            ? `<small>Asıl bilgi: ${escapeHTML(b.exactAnswer)}</small>`
+            ? `<small>Asıl bilgi: ${escapeHTML(formatExactAnswer(b, b.exactAnswer))}</small>`
             : "";
           return `
             <div><strong>${i + 2}. ${escapeHTML(b.label)}:</strong> <span class="badge-green">${escapeHTML(answer)}</span> ${exactAnswer}</div>
@@ -2179,7 +2234,7 @@ class MeridyenGame {
       previewLabel.textContent =
         this.stageIndex === 0
           ? "Haritadan bir il, göl veya deniz seçin (ya da Pas Geçin)"
-          : "Yukarıdaki sayısal çubuktan bir aralık seçin (ya da Pas Geçin)";
+          : "Yukarıdaki sayısal cetvelden bir değer seçin (ya da Pas Geçin)";
       confirmBtn.disabled = true;
     }
   }
