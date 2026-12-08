@@ -284,10 +284,14 @@
             <span id="active-stage-badge" class="stage-badge">SORU 1 / 3 • BÖLGE TAHMİNİ</span>
             <p id="active-question-text" class="active-question-text">Aktif soru burada görünecek.</p>
             <div id="turn-timer" class="turn-timer hidden" role="timer" aria-live="polite">
-              <span class="turn-timer-readout"><span id="turn-timer-value">20</span> sn</span>
+              <span class="turn-timer-icon" aria-hidden="true">⏱</span>
+              <span class="turn-timer-readout"><span id="turn-timer-value">20</span><span class="turn-timer-unit">sn</span></span>
               <span class="turn-timer-track"><span id="turn-timer-progress" class="turn-timer-progress"></span></span>
             </div>
           </div>
+        </div>
+        <div id="card-timer-bar" class="card-timer-bar hidden" aria-hidden="true">
+          <span id="card-timer-bar-fill" class="card-timer-bar-fill"></span>
         </div>
       </div>
     </div>

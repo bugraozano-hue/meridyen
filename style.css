@@ -2090,3 +2090,572 @@ select, input[type="text"] {
     animation: none;
   }
 }
+/* ==========================================================================
+   UX İYİLEŞTİRMELERİ: BELİRGİN GERİ SAYIM, AKTİF SIRA & SIFIR-KAYDIRMALI MOBİL
+   ========================================================================== */
+
+#game-screen {
+  --active-player-color: var(--accent-amber);
+}
+
+/* --- 1. Belirgin Aktif Oyuncu / Sıra Göstergesi --- */
+.top-hud {
+  border-bottom: 2px solid color-mix(in srgb, var(--active-player-color) 55%, var(--border-subtle));
+  transition: border-color 0.25s ease;
+}
+
+.active-player-banner {
+  max-width: min(440px, 50vw);
+  padding: 6px 14px;
+  border: 1.5px solid color-mix(in srgb, var(--active-player-color) 75%, white);
+  border-left: 5px solid var(--active-player-color);
+  background: color-mix(in srgb, var(--active-player-color) 18%, #0f172a);
+  box-shadow: 0 0 18px color-mix(in srgb, var(--active-player-color) 28%, transparent);
+  font-size: 0.94rem;
+  font-weight: 700;
+  transition: border-color 0.22s ease, background 0.22s ease, box-shadow 0.22s ease;
+}
+.active-player-banner.is-my-turn {
+  background: color-mix(in srgb, var(--active-player-color) 24%, #0f172a);
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--active-player-color) 65%, white),
+    0 0 22px color-mix(in srgb, var(--active-player-color) 38%, transparent);
+}
+.active-player-banner.is-waiting-turn {
+  opacity: 0.92;
+  background: color-mix(in srgb, var(--active-player-color) 11%, #0f172a);
+}
+.active-player-dot {
+  width: 13px;
+  height: 13px;
+  border: 2px solid rgba(255, 255, 255, 0.92);
+  box-shadow: 0 0 10px var(--active-player-color);
+}
+.turn-state-pill {
+  flex: 0 0 auto;
+  color: color-mix(in srgb, var(--active-player-color) 65%, white);
+  font-size: 0.74rem;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+}
+.turn-state-pill.is-your-turn {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--active-player-color);
+  color: #0b1120;
+  letter-spacing: 0.04em;
+  box-shadow: 0 0 10px color-mix(in srgb, var(--active-player-color) 55%, transparent);
+}
+.turn-wait-tag {
+  flex: 0 0 auto;
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.mini-score-chip {
+  transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+.mini-score-chip.is-active {
+  border-color: var(--chip-color, var(--active-player-color));
+  background: color-mix(in srgb, var(--chip-color, var(--active-player-color)) 20%, var(--bg-card));
+  box-shadow:
+    0 0 0 1px var(--chip-color, var(--active-player-color)),
+    0 0 14px color-mix(in srgb, var(--chip-color, var(--active-player-color)) 38%, transparent);
+  transform: translateY(-1px);
+}
+
+#confirm-move-btn:not(:disabled) {
+  box-shadow:
+    0 0 0 2px color-mix(in srgb, var(--active-player-color) 65%, transparent),
+    0 6px 16px rgba(245, 158, 11, 0.32);
+}
+
+.turn-spotlight.is-your-turn {
+  border-width: 2px;
+  border-top-width: 4px;
+  box-shadow:
+    0 18px 44px rgba(0, 0, 0, 0.56),
+    0 0 34px color-mix(in srgb, var(--spotlight-color) 48%, transparent);
+}
+.turn-spotlight.is-your-turn .spotlight-eyebrow {
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+}
+
+/* --- 2. Belirgin Geriye Sayım Rozeti & Tam Genişlikte Kart Süre Çubuğu --- */
+.active-question-card {
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.active-question-card.is-timer-warning {
+  border-color: rgba(245, 158, 11, 0.85);
+  box-shadow: 0 7px 22px rgba(245, 158, 11, 0.24), inset 0 0 0 1px rgba(245, 158, 11, 0.35);
+  animation: cardTimerWarningPulse 0.9s ease-in-out infinite alternate;
+}
+.active-question-card.is-timer-critical {
+  border-color: rgba(239, 68, 68, 0.95);
+  box-shadow: 0 7px 26px rgba(239, 68, 68, 0.38), inset 0 0 0 1px rgba(239, 68, 68, 0.55);
+  animation: cardTimerCriticalPulse 0.55s ease-in-out infinite alternate;
+}
+
+.card-timer-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 4;
+  height: 6px;
+  background: rgba(15, 23, 42, 0.88);
+  pointer-events: none;
+}
+.card-timer-bar-fill {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #2dd4bf, #10b981);
+  box-shadow: 0 0 12px rgba(45, 212, 191, 0.6);
+  transform: scaleX(1);
+  transform-origin: left center;
+  transition: transform 0.1s linear, background 0.2s ease, box-shadow 0.2s ease;
+}
+.card-timer-bar.is-timer-warning .card-timer-bar-fill {
+  background: linear-gradient(90deg, #f59e0b, #fbbf24);
+  box-shadow: 0 0 14px rgba(245, 158, 11, 0.72);
+}
+.card-timer-bar.is-timer-critical .card-timer-bar-fill {
+  background: linear-gradient(90deg, #dc2626, #ef4444);
+  box-shadow: 0 0 16px rgba(239, 68, 68, 0.9);
+}
+
+.turn-timer {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: auto;
+  margin-left: auto;
+  padding: 5px 12px;
+  border: 2px solid rgba(45, 212, 191, 0.62);
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.92);
+  color: #5eead4;
+  font-size: 1rem;
+  font-weight: 900;
+  line-height: 1;
+  box-shadow: 0 0 14px rgba(16, 185, 129, 0.22);
+  transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+.turn-timer-icon {
+  font-size: 0.98rem;
+  line-height: 1;
+}
+.turn-timer-readout {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 2px;
+  min-width: auto;
+  text-align: center;
+  font-size: 1.18rem;
+  letter-spacing: -0.02em;
+}
+.turn-timer-unit {
+  font-size: 0.72rem;
+  font-weight: 800;
+  opacity: 0.9;
+}
+.turn-timer-track {
+  width: 64px;
+  height: 6px;
+}
+.turn-timer.is-timer-warning,
+.turn-timer.is-warning {
+  border-color: #f59e0b;
+  background: rgba(120, 53, 15, 0.55);
+  color: #fde68a;
+  box-shadow: 0 0 16px rgba(245, 158, 11, 0.42);
+  animation: timerBadgeWarningPulse 0.85s ease-in-out infinite alternate;
+}
+.turn-timer.is-timer-warning .turn-timer-progress,
+.turn-timer.is-warning .turn-timer-progress {
+  background: #fbbf24;
+}
+.turn-timer.is-timer-critical,
+.turn-timer.is-danger {
+  border-color: #ef4444;
+  background: rgba(153, 27, 27, 0.72);
+  color: #ffffff;
+  box-shadow: 0 0 22px rgba(239, 68, 68, 0.65);
+  animation: timerBadgeCriticalPulse 0.52s ease-in-out infinite alternate;
+}
+.turn-timer.is-timer-critical .turn-timer-progress,
+.turn-timer.is-danger .turn-timer-progress {
+  background: #ef4444;
+}
+
+@keyframes cardTimerWarningPulse {
+  from { box-shadow: 0 7px 18px rgba(245, 158, 11, 0.16), inset 0 0 0 1px rgba(245, 158, 11, 0.25); }
+  to { box-shadow: 0 7px 26px rgba(245, 158, 11, 0.36), inset 0 0 0 1px rgba(245, 158, 11, 0.6); }
+}
+@keyframes cardTimerCriticalPulse {
+  from { box-shadow: 0 7px 20px rgba(239, 68, 68, 0.26), inset 0 0 0 1px rgba(239, 68, 68, 0.4); }
+  to { box-shadow: 0 7px 32px rgba(239, 68, 68, 0.6), inset 0 0 0 1.5px rgba(248, 113, 113, 0.85); }
+}
+@keyframes timerBadgeWarningPulse {
+  from { transform: scale(1); box-shadow: 0 0 12px rgba(245, 158, 11, 0.32); }
+  to { transform: scale(1.04); box-shadow: 0 0 20px rgba(245, 158, 11, 0.65); }
+}
+@keyframes timerBadgeCriticalPulse {
+  from { transform: scale(1); box-shadow: 0 0 14px rgba(239, 68, 68, 0.48); }
+  to { transform: scale(1.08); box-shadow: 0 0 26px rgba(239, 68, 68, 0.92); }
+}
+
+/* --- 3. Dikey Mobil (<= 768px) Sıfır-Kaydırmalı (100dvh) Sayısal Ekran & Kompakt HUD --- */
+@media (max-width: 768px) {
+  #game-screen {
+    height: 100vh;
+    height: 100dvh;
+    max-height: 100dvh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .top-hud {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 5px;
+    padding:
+      calc(6px + env(safe-area-inset-top, 0px))
+      calc(8px + env(safe-area-inset-right, 0px))
+      6px
+      calc(8px + env(safe-area-inset-left, 0px));
+  }
+  .hud-left {
+    width: 100%;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .round-badge {
+    flex: 0 0 auto;
+    padding: 4px 7px;
+    font-size: 0.74rem;
+    white-space: nowrap;
+  }
+  .active-player-banner {
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: none;
+    gap: 6px;
+    padding: 4px 9px;
+    font-size: 0.8rem;
+  }
+  .active-player-name {
+    max-width: none;
+    flex: 0 1 auto;
+  }
+  .turn-wait-tag {
+    display: none;
+  }
+  .token-pill {
+    margin-left: auto;
+    padding: 1px 6px;
+    font-size: 0.72rem;
+    flex: 0 0 auto;
+  }
+  .hud-right {
+    width: 100%;
+    flex: none;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    gap: 6px;
+  }
+  .mini-scoreboard {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: flex-start;
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+    gap: 4px;
+    padding-bottom: 1px;
+  }
+  .mini-scoreboard::-webkit-scrollbar {
+    display: none;
+  }
+  .scoreboard-heading,
+  .score-gain {
+    display: none;
+  }
+  .mini-score-chip {
+    flex: 0 0 auto;
+    padding: 3px 6px;
+    gap: 4px;
+    font-size: 0.7rem;
+  }
+  .score-player-name {
+    max-width: 58px;
+  }
+  .hud-actions {
+    flex: 0 0 auto;
+    gap: 4px;
+  }
+  .hud-actions .btn-secondary {
+    min-height: 30px;
+    padding: 4px 8px;
+    font-size: 0.72rem;
+  }
+  .btn-pause-match {
+    min-width: 30px;
+    padding: 4px 7px;
+  }
+  .pause-button-label {
+    display: none;
+  }
+  .btn-leave-lobby {
+    margin-left: 0;
+    padding: 4px 8px;
+    gap: 4px;
+  }
+  .lobby-button-icon {
+    width: 13px;
+    height: 13px;
+  }
+
+  .online-turn-status {
+    margin: 4px 8px 0;
+    padding: 5px 10px;
+    font-size: 0.76rem;
+    border-radius: 8px;
+  }
+
+  .turn-timer {
+    padding: 4px 9px;
+    gap: 5px;
+    font-size: 0.9rem;
+    flex: 0 0 auto;
+  }
+  .turn-timer-readout {
+    font-size: 1rem;
+  }
+  .turn-timer-track {
+    display: none;
+  }
+
+  /* Sayısal Aşama: Tam 100dvh Sıfır-Kaydırmalı 3x4 Düzen */
+  #game-screen.is-numeric-stage .question-banner.is-numeric-card {
+    padding: 5px 8px;
+  }
+  #game-screen.is-numeric-stage .is-numeric-card .active-question-card {
+    gap: 8px;
+    padding: 6px 8px 11px;
+    align-items: center;
+    border-radius: 10px;
+  }
+  #game-screen.is-numeric-stage .is-numeric-card .question-card-art {
+    flex: 0 0 38px;
+    width: 38px;
+    height: 38px;
+    min-height: 38px;
+    border-radius: 7px;
+  }
+  #game-screen.is-numeric-stage .is-numeric-card .card-difficulty-badge {
+    display: none;
+  }
+  #game-screen.is-numeric-stage .is-numeric-card .question-card-content {
+    gap: 4px;
+  }
+  #game-screen.is-numeric-stage .is-numeric-card .q-top-row {
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 6px;
+  }
+  #game-screen.is-numeric-stage .is-numeric-card .q-meta {
+    flex-direction: row;
+    align-items: center;
+    gap: 6px;
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+  #game-screen.is-numeric-stage .is-numeric-card .q-category {
+    display: none;
+  }
+  #game-screen.is-numeric-stage .is-numeric-card h2 {
+    font-size: 0.9rem;
+    line-height: 1.15;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  #game-screen.is-numeric-stage .is-numeric-card .stage-stepper {
+    flex: 0 0 auto;
+    gap: 3px;
+  }
+  #game-screen.is-numeric-stage .is-numeric-card .stage-pill {
+    padding: 2px 5px;
+    gap: 0;
+  }
+  #game-screen.is-numeric-stage .is-numeric-card .stage-pill .stage-label {
+    display: none;
+  }
+  #game-screen.is-numeric-stage .is-numeric-card .stage-pill .stage-num {
+    width: 17px;
+    height: 17px;
+    font-size: 0.68rem;
+  }
+  #game-screen.is-numeric-stage .is-numeric-card .active-question-strip {
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 7px;
+    border-radius: 8px;
+  }
+  #game-screen.is-numeric-stage .is-numeric-card .stage-badge {
+    display: none;
+  }
+  #game-screen.is-numeric-stage .is-numeric-card .active-question-text {
+    flex: 1 1 auto;
+    min-width: 0;
+    font-size: 0.8rem;
+    line-height: 1.24;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .board-workspace.stage-mode-bar {
+    flex: 1 1 0;
+    min-height: 0;
+    padding: 6px 8px;
+    overflow: hidden;
+  }
+  .board-workspace.stage-mode-bar .bars-panel {
+    flex: 1 1 0;
+    min-height: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    align-items: stretch;
+    justify-content: stretch;
+    gap: 0;
+  }
+  .board-workspace.stage-mode-bar .bar-card {
+    flex: 1 1 0;
+    min-height: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 8px 8px 6px;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .board-workspace.stage-mode-bar .bar-header {
+    flex: 0 0 auto;
+    margin-bottom: 4px;
+    gap: 6px;
+  }
+  .board-workspace.stage-mode-bar .bar-title {
+    min-width: 0;
+    font-size: 0.82rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .board-workspace.stage-mode-bar .bar-unit {
+    flex: 0 0 auto;
+    padding: 2px 7px;
+    font-size: 0.7rem;
+  }
+  .board-workspace.stage-mode-bar .ruler-direction {
+    flex: 0 0 auto;
+    margin: 0 2px 4px;
+    font-size: 0.6rem;
+  }
+  .board-workspace.stage-mode-bar .ruler-tick-scale {
+    display: none;
+  }
+  .board-workspace.stage-mode-bar .bar-cells {
+    flex: 1 1 0;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .board-workspace.stage-mode-bar .bar-cell {
+    min-height: 0;
+    height: 100%;
+    padding: 4px 5px;
+    font-size: clamp(12px, 3.4vw, 15px);
+    line-height: 1.15;
+    border-radius: 9px;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.28), 0 2px 0 #0b1423;
+  }
+  .board-workspace.stage-mode-bar .bar-cell .range-text {
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+  .board-workspace.stage-mode-bar .bar-cell .bar-token {
+    position: absolute;
+    top: 3px;
+    right: 3px;
+    margin-top: 0;
+    padding: 1px 5px;
+    font-size: 0.62rem;
+    line-height: 1.15;
+  }
+  .board-workspace.stage-mode-bar .bar-helper-note {
+    flex: 0 0 auto;
+    margin-top: 5px;
+    font-size: 0.68rem;
+    line-height: 1.2;
+  }
+
+  /* Mobilde Alt Aksiyon Çubuğu: Dar ve Sabit */
+  #game-screen.is-numeric-stage #play-action-dock {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    padding:
+      7px
+      calc(10px + env(safe-area-inset-right, 0px))
+      calc(7px + env(safe-area-inset-bottom, 0px))
+      calc(10px + env(safe-area-inset-left, 0px));
+  }
+  #game-screen.is-numeric-stage #play-action-dock:not(.has-selection) .dock-info {
+    display: none;
+  }
+  #game-screen.is-numeric-stage #play-action-dock.has-selection .dock-info {
+    font-size: 0.76rem;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  #game-screen.is-numeric-stage #play-action-dock .dock-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1.45fr;
+    gap: 8px;
+  }
+  #game-screen.is-numeric-stage #play-action-dock .dock-buttons button {
+    min-height: 40px;
+    padding: 8px 12px;
+    font-size: 0.88rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .active-question-card.is-timer-warning,
+  .active-question-card.is-timer-critical,
+  .turn-timer.is-timer-warning,
+  .turn-timer.is-timer-critical {
+    animation: none;
+  }
+}
