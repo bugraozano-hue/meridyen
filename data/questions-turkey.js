@@ -472,7 +472,7 @@ window.GAME_QUESTIONS.turkey = [
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Sumela_Showing_Location.JPG/960px-Sumela_Showing_Location.JPG?utm_source=tr.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "imageCredit": "Wikimedia Commons · attribution and license details",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Sumela_Showing_Location.JPG",
-    "mapQuestion": "Karadağ'ın sarp yamacına kurulu Sümela Manastırı hangi ilimizdedir?",
+    "mapQuestion": "Altındere Vadisi'ndeki sarp kayalıklara kurulu Sümela Manastırı hangi ilimizdedir?",
     "mapAnswers": [
       "TR-61"
     ],
